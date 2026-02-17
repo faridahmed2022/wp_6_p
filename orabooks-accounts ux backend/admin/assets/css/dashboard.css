@@ -1,0 +1,99 @@
+/***********************************/
+/*Accounting module dashboard left site collapsible menu*/
+body {
+  font-family: 'Inter', sans-serif;
+}
+#sidebar {
+  min-height: 100vh;
+}
+#sidebar.w-16 nav a {
+  text-align: center;
+}
+/***********************************/
+.orabooks-wrap { padding: 20px; font-family: Arial, sans-serif; background:#f3f6f9; min-height:600px; }
+.orabooks-cards { display:flex; flex-wrap:wrap; gap:18px; margin-bottom:18px; }
+.orabooks-card { flex:1 1 220px; min-width:210px; border-radius:8px; color:#fff; padding:18px; box-shadow:0 2px 6px rgba(0,0,0,0.06); position:relative; overflow:hidden; }
+.card-title { font-size:12px; text-transform:uppercase; opacity:0.9; margin-top:8px; }
+.card-value { font-size:30px; font-weight:700; }
+.card-icon { position:absolute; right:12px; top:12px; opacity:0.15; font-size:70px; }
+.card-purple { background:linear-gradient(90deg,#a75bd4,#d46ccf);}
+.card-red { background:linear-gradient(90deg,#ff6b6b,#ff4b4b);}
+.card-green { background:linear-gradient(90deg,#00c6a7,#5cc6a6);}
+.card-blue { background:linear-gradient(90deg,#2b8cff,#1d6ef1);}
+.orabooks-box { background:#fff; padding:14px; border-radius:8px; box-shadow:0 1px 3px rgba(0,0,0,0.04); color:#333; }
+table.orabooks-table { width:100%; border-collapse:collapse; margin-top:12px; font-size:13px; }
+table.orabooks-table th, table.orabooks-table td { padding:10px; border:1px solid #ececec; text-align:left; }
+table.widefat th {
+  background-color: #f7f9fb;
+  font-weight: 600;
+}
+.button-danger{
+    border: 1px solid #f58989 !important;
+    color: red !important;
+}
+
+/*===============================================*/
+.wp-list-table .my-button.my-button-small {
+    padding: 3px 6px !important;
+    margin: 0 3px !important;
+    border-radius: 4px !important;
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+}
+
+.wp-list-table .dashicons {
+    font-size: 18px !important;
+    line-height: 1.4 !important;
+    vertical-align: middle !important;
+}
+
+.my-ob-btn-primary {
+    background: #0073aa !important;
+    color: #fff !important;
+    padding: 3px 5px;
+    margin: 1px;
+}
+.my-ob-btn-primary:hover { background: #006799 !important; }
+
+.my-ob-btn-success {
+    background: #46b450 !important;
+    color: #fff !important;
+    padding: 3px 5px;
+    margin: 1px;
+}
+.my-ob-btn-success:hover { background: #3da743 !important; }
+
+.my-ob-btn-danger {
+    background: #dc3232 !important;
+    color: #fff !important;
+    padding: 3px 5px;
+    margin: 1px;
+}
+.my-ob-btn-danger:hover { background: #b22b2b !important; }
+
+.wp-list-table td {
+    vertical-align: middle !important;
+}
+
+.suppliers-table-wrapper {
+    overflow-x: auto;
+    width: 100%;
+    margin-top: 20px;
+}
+
+#suppliers-table {
+    width: 100%;
+    min-width: 1100px;
+}
+
+#suppliers-table th, #suppliers-table td {
+    white-space: nowrap;
+}
+
+@media (max-width: 1400px) {
+    #suppliers-table {
+        font-size: 13px;
+    }
+}
+/*===============================================*/

@@ -1,0 +1,83 @@
+@import "tailwindcss";
+
+@theme {
+    --color-wp-admin-dark: #1d2327;
+    --color-wp-admin-sidebar: #222222;
+    --color-wp-admin-bg: #f0f0f1;
+    --color-wp-admin-blue: #2271b1;
+    --color-wp-admin-blue-hover: #135e96;
+    --color-wp-admin-border: #dcdcde;
+}
+
+@layer base {
+    body {
+        background-color: var(--color-wp-admin-bg);
+        color: #2c3338;
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen-Sans, Ubuntu, Cantarell, "Helvetica Neue", sans-serif;
+    }
+}
+
+@layer components {
+
+    /* WordPress Style Buttons */
+    .wp-button-primary {
+        @apply px-4 py-1.5 bg-[var(--color-wp-admin-blue)] text-white rounded-md text-sm font-medium hover:bg-[var(--color-wp-admin-blue-hover)] transition-colors border border-[var(--color-wp-admin-blue-hover)] shadow-sm;
+    }
+
+    .wp-button-secondary {
+        @apply px-4 py-1.5 bg-white text-[var(--color-wp-admin-blue)] border border-[var(--color-wp-admin-blue)] rounded-md text-sm font-medium hover:bg-blue-50 transition-colors shadow-sm;
+    }
+
+    /* Admin Content Card */
+    .wp-card {
+        @apply bg-white border border-[var(--color-wp-admin-border)] shadow-sm overflow-hidden;
+    }
+
+    /* Form Table Layout */
+    .wp-form-table {
+        @apply w-full border-separate border-spacing-y-4;
+    }
+
+    .wp-form-table th {
+        @apply text-left w-1/4 align-top pt-2 pr-4 text-sm font-semibold text-slate-700 uppercase tracking-wider;
+    }
+
+    .wp-form-table td {
+        @apply align-top;
+    }
+
+    /* Custom Scrollbar */
+    .custom-scrollbar::-webkit-scrollbar {
+        width: 6px;
+    }
+
+    .custom-scrollbar::-webkit-scrollbar-track {
+        background: transparent;
+    }
+
+    .custom-scrollbar::-webkit-scrollbar-thumb {
+        background: rgba(255, 255, 255, 0.1);
+        border-radius: 10px;
+    }
+
+    .custom-scrollbar::-webkit-scrollbar-thumb:hover {
+        background: rgba(255, 255, 255, 0.2);
+    }
+}
+    /* Focus visible styles for keyboard navigation */
+    *:focus-visible {
+        @apply outline-2 outline-offset-2 outline-blue-500 rounded;
+    }
+
+    /* Button utility classes */
+    .btn-primary {
+        @apply px-4 py-2.5 bg-gradient-to-r from-blue-600 to-indigo-600 hover:from-blue-500 hover:to-indigo-500 text-white rounded-xl font-semibold text-sm transition-all shadow-lg shadow-blue-500/20 focus-visible:ring-2 focus-visible:ring-blue-500 focus-visible:ring-offset-2 active:scale-95 disabled:opacity-50 disabled:cursor-not-allowed;
+    }
+
+    .btn-secondary {
+        @apply px-4 py-2.5 bg-slate-100 hover:bg-slate-200 text-slate-700 rounded-xl font-semibold text-sm transition-all focus-visible:ring-2 focus-visible:ring-slate-400 focus-visible:ring-offset-2 active:scale-95 disabled:opacity-50 disabled:cursor-not-allowed;
+    }
+
+    .btn-danger {
+        @apply px-4 py-2.5 bg-red-100 hover:bg-red-200 text-red-700 rounded-xl font-semibold text-sm transition-all focus-visible:ring-2 focus-visible:ring-red-500 focus-visible:ring-offset-2 active:scale-95 disabled:opacity-50 disabled:cursor-not-allowed;
+    }

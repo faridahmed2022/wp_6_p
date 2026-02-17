@@ -1,0 +1,446 @@
+/* TaxOra User Pages Styles */
+.taxora-user-page {
+    min-height: 100vh;
+    background: #f5f7fa;
+    padding: 80px 20px 40px;
+}
+
+.taxora-page-container {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.taxora-page-header {
+    margin-bottom: 40px;
+}
+
+.taxora-page-header h1 {
+    font-size: 32px;
+    font-weight: 700;
+    color: #1a202c;
+    margin: 0 0 8px;
+}
+
+.taxora-page-header p {
+    font-size: 16px;
+    color: #718096;
+    margin: 0;
+}
+
+/* Messages */
+.taxora-message {
+    padding: 16px 20px;
+    border-radius: 8px;
+    margin-bottom: 24px;
+    font-size: 14px;
+}
+
+.taxora-message.success {
+    background: #d1fae5;
+    color: #065f46;
+    border-left: 4px solid #10b981;
+}
+
+.taxora-message.error {
+    background: #fee2e2;
+    color: #991b1b;
+    border-left: 4px solid #ef4444;
+}
+
+/* Profile Page */
+.taxora-profile-grid {
+    display: grid;
+    grid-template-columns: 350px 1fr;
+    gap: 24px;
+}
+
+@media (max-width: 968px) {
+    .taxora-profile-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+.taxora-profile-card {
+    background: white;
+    border-radius: 12px;
+    padding: 32px;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+    text-align: center;
+}
+
+.taxora-profile-avatar {
+    position: relative;
+    width: 150px;
+    height: 150px;
+    margin: 0 auto 20px;
+    border-radius: 50%;
+    overflow: hidden;
+    cursor: pointer;
+}
+
+.taxora-profile-avatar img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.taxora-avatar-overlay {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    background: rgba(0,0,0,0.7);
+    padding: 12px;
+    transform: translateY(100%);
+    transition: transform 0.3s;
+}
+
+.taxora-profile-avatar:hover .taxora-avatar-overlay {
+    transform: translateY(0);
+}
+
+.taxora-avatar-label {
+    color: white;
+    font-size: 12px;
+    cursor: pointer;
+    margin: 0;
+}
+
+.taxora-profile-info h2 {
+    font-size: 24px;
+    font-weight: 700;
+    color: #1a202c;
+    margin: 0 0 8px;
+}
+
+.taxora-user-email {
+    color: #718096;
+    font-size: 14px;
+    margin-bottom: 16px;
+}
+
+.taxora-user-meta {
+    display: flex;
+    gap: 8px;
+    justify-content: center;
+    margin-bottom: 24px;
+}
+
+.taxora-badge {
+    display: inline-block;
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 600;
+    text-transform: uppercase;
+}
+
+.taxora-badge.free {
+    background: #e2e8f0;
+    color: #475569;
+}
+
+.taxora-badge.pro {
+    background: #dbeafe;
+    color: #1e40af;
+}
+
+.taxora-badge.enterprise {
+    background: #fce7f3;
+    color: #9f1239;
+}
+
+.taxora-status {
+    display: inline-block;
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.taxora-status.active {
+    background: #d1fae5;
+    color: #065f46;
+}
+
+.taxora-status.inactive {
+    background: #fee2e2;
+    color: #991b1b;
+}
+
+.taxora-user-stats {
+    border-top: 1px solid #e2e8f0;
+    padding-top: 20px;
+    margin-top: 20px;
+    display: grid;
+    gap: 16px;
+}
+
+.taxora-stat {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.taxora-stat strong {
+    font-size: 12px;
+    color: #718096;
+    font-weight: 600;
+    text-transform: uppercase;
+}
+
+.taxora-stat span {
+    font-size: 14px;
+    color: #1a202c;
+}
+
+/* Profile Form */
+.taxora-profile-form {
+    background: white;
+    border-radius: 12px;
+    padding: 32px;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+}
+
+.taxora-form-section {
+    margin-bottom: 32px;
+}
+
+.taxora-form-section h3 {
+    font-size: 18px;
+    font-weight: 700;
+    color: #1a202c;
+    margin: 0 0 20px;
+    padding-bottom: 12px;
+    border-bottom: 2px solid #e2e8f0;
+}
+
+.taxora-form-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+}
+
+@media (max-width: 768px) {
+    .taxora-form-row {
+        grid-template-columns: 1fr;
+    }
+}
+
+.taxora-form-group {
+    margin-bottom: 20px;
+}
+
+.taxora-form-group label {
+    display: block;
+    font-size: 14px;
+    font-weight: 600;
+    color: #374151;
+    margin-bottom: 8px;
+}
+
+.taxora-input,
+.taxora-textarea {
+    width: 100%;
+    padding: 10px 12px;
+    border: 1px solid #d1d5db;
+    border-radius: 6px;
+    font-size: 14px;
+    transition: all 0.2s;
+}
+
+.taxora-input:focus,
+.taxora-textarea:focus {
+    outline: none;
+    border-color: #43a62d;
+    box-shadow: 0 0 0 3px rgba(67, 166, 45, 0.1);
+}
+
+.taxora-textarea {
+    resize: vertical;
+    font-family: inherit;
+}
+
+.taxora-form-actions {
+    display: flex;
+    gap: 12px;
+    margin-top: 32px;
+}
+
+.taxora-btn {
+    padding: 12px 24px;
+    border-radius: 6px;
+    font-size: 14px;
+    font-weight: 600;
+    text-decoration: none;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: all 0.2s;
+    border: none;
+}
+
+.taxora-btn-primary {
+    background: #43a62d;
+    color: white;
+}
+
+.taxora-btn-primary:hover {
+    background: #2d7a1d;
+}
+
+.taxora-btn-secondary {
+    background: #e2e8f0;
+    color: #475569;
+}
+
+.taxora-btn-secondary:hover {
+    background: #cbd5e1;
+}
+
+/* Settings Page */
+.taxora-settings-layout {
+    display: grid;
+    grid-template-columns: 250px 1fr;
+    gap: 24px;
+    align-items: start;
+}
+
+@media (max-width: 968px) {
+    .taxora-settings-layout {
+        grid-template-columns: 1fr;
+    }
+}
+
+.taxora-settings-nav {
+    background: white;
+    border-radius: 12px;
+    padding: 16px;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+    position: sticky;
+    top: 80px;
+}
+
+@media (max-width: 968px) {
+    .taxora-settings-nav {
+        position: static;
+        display: flex;
+        overflow-x: auto;
+    }
+}
+
+.taxora-nav-item {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 12px 16px;
+    border-radius: 6px;
+    color: #64748b;
+    text-decoration: none;
+    transition: all 0.2s;
+    font-weight: 500;
+    font-size: 14px;
+    white-space: nowrap;
+}
+
+.taxora-nav-item:hover {
+    background: #f1f5f9;
+    color: #1e293b;
+}
+
+.taxora-nav-item.active {
+    background: #43a62d;
+    color: white;
+}
+
+.taxora-nav-item .taxora-icon {
+    font-size: 18px;
+}
+
+.taxora-settings-content {
+    background: white;
+    border-radius: 12px;
+    padding: 32px;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+}
+
+.taxora-settings-section {
+    display: none;
+}
+
+.taxora-settings-section.active {
+    display: block;
+}
+
+.taxora-settings-section h2 {
+    font-size: 24px;
+    font-weight: 700;
+    color: #1a202c;
+    margin: 0 0 24px;
+}
+
+.taxora-checkbox-label {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    cursor: pointer;
+}
+
+.taxora-checkbox-label input[type="checkbox"] {
+    width: 18px;
+    height: 18px;
+    cursor: pointer;
+}
+
+.taxora-checkbox-label span {
+    font-size: 14px;
+    color: #374151;
+}
+
+.taxora-help-text {
+    font-size: 13px;
+    color: #718096;
+    margin: 6px 0 0;
+}
+
+.taxora-security-info {
+    background: #f8fafc;
+    padding: 20px;
+    border-radius: 8px;
+    border-left: 4px solid #43a62d;
+    margin-top: 24px;
+}
+
+.taxora-security-info h3 {
+    font-size: 16px;
+    font-weight: 700;
+    color: #1a202c;
+    margin: 0 0 12px;
+}
+
+.taxora-security-info p {
+    font-size: 14px;
+    color: #475569;
+    margin: 8px 0;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .taxora-user-page {
+        padding: 70px 16px 20px;
+    }
+    
+    .taxora-page-header h1 {
+        font-size: 24px;
+    }
+    
+    .taxora-profile-card {
+        padding: 24px;
+    }
+    
+    .taxora-profile-form,
+    .taxora-settings-content {
+        padding: 24px;
+    }
+}

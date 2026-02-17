@@ -1,0 +1,1888 @@
+Update Role ID: 2
+Permissions Received: Array
+(
+    [tax] => Array
+        (
+            [add] => 1
+            [edit] => 1
+            [delete] => 1
+            [view] => 1
+        )
+
+    [units] => Array
+        (
+            [add] => 1
+            [edit] => 1
+            [delete] => 1
+            [view] => 1
+        )
+
+    [payment_types] => Array
+        (
+            [add] => 1
+            [edit] => 1
+            [delete] => 1
+            [view] => 1
+        )
+
+    [warehouse] => Array
+        (
+            [add] => 1
+            [edit] => 1
+            [delete] => 1
+            [view] => 1
+        )
+
+    [dashboard] => Array
+        (
+            [view] => 1
+        )
+
+)
+
+Encoded Data: {"tax":{"add":"1","edit":"1","delete":"1","view":"1"},"units":{"add":"1","edit":"1","delete":"1","view":"1"},"payment_types":{"add":"1","edit":"1","delete":"1","view":"1"},"warehouse":{"add":"1","edit":"1","delete":"1","view":"1"},"dashboard":{"view":"1"}}
+Insert Result: 1 | Error: 
+Update Role ID: 2
+Permissions Received: Array
+(
+    [tax] => Array
+        (
+            [add] => 1
+            [edit] => 1
+            [delete] => 1
+            [view] => 1
+        )
+
+    [units] => Array
+        (
+            [add] => 1
+            [edit] => 1
+            [delete] => 1
+            [view] => 1
+        )
+
+    [payment_types] => Array
+        (
+            [add] => 1
+            [edit] => 1
+            [delete] => 1
+            [view] => 1
+        )
+
+    [warehouse] => Array
+        (
+            [add] => 1
+            [edit] => 1
+            [delete] => 1
+            [view] => 1
+        )
+
+    [dashboard] => Array
+        (
+            [view] => 1
+        )
+
+    [accounts] => Array
+        (
+            [add] => 1
+            [edit] => 1
+            [delete] => 1
+            [view] => 1
+        )
+
+    [expenses] => Array
+        (
+            [add] => 1
+            [edit] => 1
+            [delete] => 1
+            [view] => 1
+        )
+
+    [items] => Array
+        (
+            [add] => 1
+            [edit] => 1
+            [delete] => 1
+            [view] => 1
+        )
+
+    [services] => Array
+        (
+            [add] => 1
+            [edit] => 1
+            [delete] => 1
+            [view] => 1
+        )
+
+    [brands] => Array
+        (
+            [add] => 1
+            [edit] => 1
+            [delete] => 1
+            [view] => 1
+        )
+
+    [variants] => Array
+        (
+            [add] => 1
+            [edit] => 1
+            [delete] => 1
+            [view] => 1
+        )
+
+    [suppliers] => Array
+        (
+            [add] => 1
+            [edit] => 1
+            [delete] => 1
+            [view] => 1
+        )
+
+    [customers] => Array
+        (
+            [add] => 1
+            [edit] => 1
+            [delete] => 1
+            [view] => 1
+        )
+
+    [cust_adv_payments] => Array
+        (
+            [add] => 1
+            [edit] => 1
+            [delete] => 1
+            [view] => 1
+        )
+
+    [sales] => Array
+        (
+            [add] => 1
+            [edit] => 1
+            [delete] => 1
+            [view] => 1
+        )
+
+    [quotation] => Array
+        (
+            [add] => 1
+            [edit] => 1
+            [delete] => 1
+            [view] => 1
+        )
+
+    [sales_return] => Array
+        (
+            [add] => 1
+            [edit] => 1
+            [delete] => 1
+            [view] => 1
+        )
+
+    [sms] => Array
+        (
+            [add] => 1
+            [edit] => 1
+            [delete] => 1
+            [view] => 1
+        )
+
+    [smtp] => Array
+        (
+            [add] => 1
+            [edit] => 1
+            [delete] => 1
+            [view] => 1
+        )
+
+    [reports] => Array
+        (
+            [add] => 1
+            [edit] => 1
+            [delete] => 1
+            [view] => 1
+        )
+
+    [help_document] => Array
+        (
+            [add] => 1
+            [edit] => 1
+            [delete] => 1
+            [view] => 1
+        )
+
+)
+
+Encoded Data: {"tax":{"add":"1","edit":"1","delete":"1","view":"1"},"units":{"add":"1","edit":"1","delete":"1","view":"1"},"payment_types":{"add":"1","edit":"1","delete":"1","view":"1"},"warehouse":{"add":"1","edit":"1","delete":"1","view":"1"},"dashboard":{"view":"1"},"accounts":{"add":"1","edit":"1","delete":"1","view":"1"},"expenses":{"add":"1","edit":"1","delete":"1","view":"1"},"items":{"add":"1","edit":"1","delete":"1","view":"1"},"services":{"add":"1","edit":"1","delete":"1","view":"1"},"brands":{"add":"1","edit":"1","delete":"1","view":"1"},"variants":{"add":"1","edit":"1","delete":"1","view":"1"},"suppliers":{"add":"1","edit":"1","delete":"1","view":"1"},"customers":{"add":"1","edit":"1","delete":"1","view":"1"},"cust_adv_payments":{"add":"1","edit":"1","delete":"1","view":"1"},"sales":{"add":"1","edit":"1","delete":"1","view":"1"},"quotation":{"add":"1","edit":"1","delete":"1","view":"1"},"sales_return":{"add":"1","edit":"1","delete":"1","view":"1"},"sms":{"add":"1","edit":"1","delete":"1","view":"1"},"smtp":{"add":"1","edit":"1","delete":"1","view":"1"},"reports":{"add":"1","edit":"1","delete":"1","view":"1"},"help_document":{"add":"1","edit":"1","delete":"1","view":"1"}}
+Update Result: 1 | Error: 
+Update Role ID: 2
+Permissions Received: Array
+(
+    [tax] => Array
+        (
+            [add] => 1
+            [edit] => 1
+            [delete] => 1
+            [view] => 1
+        )
+
+    [units] => Array
+        (
+            [add] => 1
+            [edit] => 1
+            [delete] => 1
+            [view] => 1
+        )
+
+    [payment_types] => Array
+        (
+            [add] => 1
+            [edit] => 1
+            [delete] => 1
+            [view] => 1
+        )
+
+    [warehouse] => Array
+        (
+            [add] => 1
+            [edit] => 1
+            [delete] => 1
+            [view] => 1
+        )
+
+    [dashboard] => Array
+        (
+            [view] => 1
+        )
+
+    [accounts] => Array
+        (
+            [add] => 1
+            [edit] => 1
+            [delete] => 1
+            [view] => 1
+        )
+
+    [expenses] => Array
+        (
+            [add] => 1
+            [edit] => 1
+            [delete] => 1
+            [view] => 1
+        )
+
+    [items] => Array
+        (
+            [add] => 1
+            [edit] => 1
+            [delete] => 1
+            [view] => 1
+        )
+
+    [services] => Array
+        (
+            [add] => 1
+            [edit] => 1
+            [delete] => 1
+            [view] => 1
+        )
+
+    [brands] => Array
+        (
+            [add] => 1
+            [edit] => 1
+            [delete] => 1
+            [view] => 1
+        )
+
+    [variants] => Array
+        (
+            [add] => 1
+            [edit] => 1
+            [delete] => 1
+            [view] => 1
+        )
+
+    [suppliers] => Array
+        (
+            [add] => 1
+            [edit] => 1
+            [delete] => 1
+            [view] => 1
+        )
+
+    [customers] => Array
+        (
+            [add] => 1
+            [edit] => 1
+            [delete] => 1
+            [view] => 1
+        )
+
+    [cust_adv_payments] => Array
+        (
+            [add] => 1
+            [edit] => 1
+            [delete] => 1
+            [view] => 1
+        )
+
+    [sales] => Array
+        (
+            [add] => 1
+            [edit] => 1
+            [delete] => 1
+            [view] => 1
+        )
+
+    [quotation] => Array
+        (
+            [add] => 1
+            [edit] => 1
+            [delete] => 1
+            [view] => 1
+        )
+
+    [sales_return] => Array
+        (
+            [add] => 1
+            [edit] => 1
+            [delete] => 1
+            [view] => 1
+        )
+
+    [sms] => Array
+        (
+            [add] => 1
+            [edit] => 1
+            [delete] => 1
+            [view] => 1
+        )
+
+    [smtp] => Array
+        (
+            [add] => 1
+            [edit] => 1
+            [delete] => 1
+            [view] => 1
+        )
+
+    [reports] => Array
+        (
+            [add] => 1
+            [edit] => 1
+            [delete] => 1
+            [view] => 1
+        )
+
+    [help_document] => Array
+        (
+            [add] => 1
+            [edit] => 1
+            [delete] => 1
+            [view] => 1
+        )
+
+)
+
+Encoded Data: {"tax":{"add":"1","edit":"1","delete":"1","view":"1"},"units":{"add":"1","edit":"1","delete":"1","view":"1"},"payment_types":{"add":"1","edit":"1","delete":"1","view":"1"},"warehouse":{"add":"1","edit":"1","delete":"1","view":"1"},"dashboard":{"view":"1"},"accounts":{"add":"1","edit":"1","delete":"1","view":"1"},"expenses":{"add":"1","edit":"1","delete":"1","view":"1"},"items":{"add":"1","edit":"1","delete":"1","view":"1"},"services":{"add":"1","edit":"1","delete":"1","view":"1"},"brands":{"add":"1","edit":"1","delete":"1","view":"1"},"variants":{"add":"1","edit":"1","delete":"1","view":"1"},"suppliers":{"add":"1","edit":"1","delete":"1","view":"1"},"customers":{"add":"1","edit":"1","delete":"1","view":"1"},"cust_adv_payments":{"add":"1","edit":"1","delete":"1","view":"1"},"sales":{"add":"1","edit":"1","delete":"1","view":"1"},"quotation":{"add":"1","edit":"1","delete":"1","view":"1"},"sales_return":{"add":"1","edit":"1","delete":"1","view":"1"},"sms":{"add":"1","edit":"1","delete":"1","view":"1"},"smtp":{"add":"1","edit":"1","delete":"1","view":"1"},"reports":{"add":"1","edit":"1","delete":"1","view":"1"},"help_document":{"add":"1","edit":"1","delete":"1","view":"1"}}
+Update Result: 0 | Error: 
+Update Role ID: 1
+Permissions Received: Array
+(
+    [users] => Array
+        (
+            [add] => 1
+            [edit] => 1
+            [delete] => 1
+            [view] => 1
+        )
+
+    [roles] => Array
+        (
+            [add] => 1
+            [edit] => 1
+            [delete] => 1
+            [view] => 1
+        )
+
+    [tax] => Array
+        (
+            [add] => 1
+            [edit] => 1
+            [delete] => 1
+            [view] => 1
+        )
+
+    [units] => Array
+        (
+            [add] => 1
+            [edit] => 1
+            [delete] => 1
+            [view] => 1
+        )
+
+    [payment_types] => Array
+        (
+            [add] => 1
+            [edit] => 1
+            [delete] => 1
+            [view] => 1
+        )
+
+    [warehouse] => Array
+        (
+            [add] => 1
+            [edit] => 1
+            [delete] => 1
+            [view] => 1
+        )
+
+    [store] => Array
+        (
+            [add] => 1
+            [edit] => 1
+            [delete] => 1
+            [view] => 1
+        )
+
+    [dashboard] => Array
+        (
+            [view] => 1
+        )
+
+    [accounts] => Array
+        (
+            [add] => 1
+            [edit] => 1
+            [delete] => 1
+            [view] => 1
+        )
+
+    [expenses] => Array
+        (
+            [add] => 1
+            [edit] => 1
+            [delete] => 1
+            [view] => 1
+        )
+
+    [items] => Array
+        (
+            [add] => 1
+            [edit] => 1
+            [delete] => 1
+            [view] => 1
+        )
+
+    [services] => Array
+        (
+            [add] => 1
+            [edit] => 1
+            [delete] => 1
+            [view] => 1
+        )
+
+    [stock_transfer] => Array
+        (
+            [add] => 1
+            [edit] => 1
+            [delete] => 1
+            [view] => 1
+        )
+
+    [stock_adjustment] => Array
+        (
+            [add] => 1
+            [edit] => 1
+            [delete] => 1
+            [view] => 1
+        )
+
+    [brands] => Array
+        (
+            [add] => 1
+            [edit] => 1
+            [delete] => 1
+            [view] => 1
+        )
+
+    [variants] => Array
+        (
+            [add] => 1
+            [edit] => 1
+            [delete] => 1
+            [view] => 1
+        )
+
+    [suppliers] => Array
+        (
+            [add] => 1
+            [edit] => 1
+            [delete] => 1
+            [view] => 1
+        )
+
+    [customers] => Array
+        (
+            [add] => 1
+            [edit] => 1
+            [delete] => 1
+            [view] => 1
+        )
+
+    [cust_adv_payments] => Array
+        (
+            [add] => 1
+            [edit] => 1
+            [delete] => 1
+            [view] => 1
+        )
+
+    [purchase] => Array
+        (
+            [add] => 1
+            [edit] => 1
+            [delete] => 1
+            [view] => 1
+        )
+
+    [purchase_return] => Array
+        (
+            [add] => 1
+            [edit] => 1
+            [delete] => 1
+            [view] => 1
+        )
+
+    [sales] => Array
+        (
+            [add] => 1
+            [edit] => 1
+            [delete] => 1
+            [view] => 1
+        )
+
+    [discount_coupon] => Array
+        (
+            [add] => 1
+            [edit] => 1
+            [delete] => 1
+            [view] => 1
+        )
+
+    [customer_coupon] => Array
+        (
+            [add] => 1
+            [edit] => 1
+            [delete] => 1
+            [view] => 1
+        )
+
+    [quotation] => Array
+        (
+            [add] => 1
+            [edit] => 1
+            [delete] => 1
+            [view] => 1
+        )
+
+    [sales_return] => Array
+        (
+            [add] => 1
+            [edit] => 1
+            [delete] => 1
+            [view] => 1
+        )
+
+    [sms] => Array
+        (
+            [add] => 1
+            [edit] => 1
+            [delete] => 1
+            [view] => 1
+        )
+
+    [smtp] => Array
+        (
+            [add] => 1
+            [edit] => 1
+            [delete] => 1
+            [view] => 1
+        )
+
+    [subscription] => Array
+        (
+            [add] => 1
+            [edit] => 1
+            [delete] => 1
+            [view] => 1
+        )
+
+    [reports] => Array
+        (
+            [add] => 1
+            [edit] => 1
+            [delete] => 1
+            [view] => 1
+        )
+
+    [help_document] => Array
+        (
+            [add] => 1
+            [edit] => 1
+            [delete] => 1
+            [view] => 1
+        )
+
+)
+
+Encoded Data: {"users":{"add":"1","edit":"1","delete":"1","view":"1"},"roles":{"add":"1","edit":"1","delete":"1","view":"1"},"tax":{"add":"1","edit":"1","delete":"1","view":"1"},"units":{"add":"1","edit":"1","delete":"1","view":"1"},"payment_types":{"add":"1","edit":"1","delete":"1","view":"1"},"warehouse":{"add":"1","edit":"1","delete":"1","view":"1"},"store":{"add":"1","edit":"1","delete":"1","view":"1"},"dashboard":{"view":"1"},"accounts":{"add":"1","edit":"1","delete":"1","view":"1"},"expenses":{"add":"1","edit":"1","delete":"1","view":"1"},"items":{"add":"1","edit":"1","delete":"1","view":"1"},"services":{"add":"1","edit":"1","delete":"1","view":"1"},"stock_transfer":{"add":"1","edit":"1","delete":"1","view":"1"},"stock_adjustment":{"add":"1","edit":"1","delete":"1","view":"1"},"brands":{"add":"1","edit":"1","delete":"1","view":"1"},"variants":{"add":"1","edit":"1","delete":"1","view":"1"},"suppliers":{"add":"1","edit":"1","delete":"1","view":"1"},"customers":{"add":"1","edit":"1","delete":"1","view":"1"},"cust_adv_payments":{"add":"1","edit":"1","delete":"1","view":"1"},"purchase":{"add":"1","edit":"1","delete":"1","view":"1"},"purchase_return":{"add":"1","edit":"1","delete":"1","view":"1"},"sales":{"add":"1","edit":"1","delete":"1","view":"1"},"discount_coupon":{"add":"1","edit":"1","delete":"1","view":"1"},"customer_coupon":{"add":"1","edit":"1","delete":"1","view":"1"},"quotation":{"add":"1","edit":"1","delete":"1","view":"1"},"sales_return":{"add":"1","edit":"1","delete":"1","view":"1"},"sms":{"add":"1","edit":"1","delete":"1","view":"1"},"smtp":{"add":"1","edit":"1","delete":"1","view":"1"},"subscription":{"add":"1","edit":"1","delete":"1","view":"1"},"reports":{"add":"1","edit":"1","delete":"1","view":"1"},"help_document":{"add":"1","edit":"1","delete":"1","view":"1"}}
+Insert Result: 1 | Error: 
+Update Role ID: 1
+Permissions Received: Array
+(
+    [users] => Array
+        (
+            [add] => 1
+            [edit] => 1
+            [delete] => 1
+            [view] => 1
+        )
+
+    [roles] => Array
+        (
+            [add] => 1
+            [edit] => 1
+            [delete] => 1
+            [view] => 1
+        )
+
+    [tax] => Array
+        (
+            [add] => 1
+            [edit] => 1
+            [delete] => 1
+            [view] => 1
+        )
+
+    [units] => Array
+        (
+            [add] => 1
+            [edit] => 1
+            [delete] => 1
+            [view] => 1
+        )
+
+    [payment_types] => Array
+        (
+            [add] => 1
+            [edit] => 1
+            [delete] => 1
+            [view] => 1
+        )
+
+    [warehouse] => Array
+        (
+            [add] => 1
+            [edit] => 1
+            [delete] => 1
+            [view] => 1
+        )
+
+    [store] => Array
+        (
+            [add] => 1
+            [edit] => 1
+            [delete] => 1
+            [view] => 1
+        )
+
+    [dashboard] => Array
+        (
+            [view] => 1
+        )
+
+    [accounts] => Array
+        (
+            [add] => 1
+            [edit] => 1
+            [delete] => 1
+            [view] => 1
+        )
+
+    [expenses] => Array
+        (
+            [add] => 1
+            [edit] => 1
+            [delete] => 1
+            [view] => 1
+        )
+
+    [items] => Array
+        (
+            [add] => 1
+            [edit] => 1
+            [delete] => 1
+            [view] => 1
+        )
+
+    [services] => Array
+        (
+            [add] => 1
+            [edit] => 1
+            [delete] => 1
+            [view] => 1
+        )
+
+    [stock_transfer] => Array
+        (
+            [add] => 1
+            [edit] => 1
+            [delete] => 1
+            [view] => 1
+        )
+
+    [stock_adjustment] => Array
+        (
+            [add] => 1
+            [edit] => 1
+            [delete] => 1
+            [view] => 1
+        )
+
+    [brands] => Array
+        (
+            [add] => 1
+            [edit] => 1
+            [delete] => 1
+            [view] => 1
+        )
+
+    [variants] => Array
+        (
+            [add] => 1
+            [edit] => 1
+            [delete] => 1
+            [view] => 1
+        )
+
+    [suppliers] => Array
+        (
+            [add] => 1
+            [edit] => 1
+            [delete] => 1
+            [view] => 1
+        )
+
+    [customers] => Array
+        (
+            [add] => 1
+            [edit] => 1
+            [delete] => 1
+            [view] => 1
+        )
+
+    [cust_adv_payments] => Array
+        (
+            [add] => 1
+            [edit] => 1
+            [delete] => 1
+            [view] => 1
+        )
+
+    [purchase] => Array
+        (
+            [add] => 1
+            [edit] => 1
+            [delete] => 1
+            [view] => 1
+        )
+
+    [purchase_return] => Array
+        (
+            [add] => 1
+            [edit] => 1
+            [delete] => 1
+            [view] => 1
+        )
+
+    [sales] => Array
+        (
+            [add] => 1
+            [edit] => 1
+            [delete] => 1
+            [view] => 1
+        )
+
+    [discount_coupon] => Array
+        (
+            [add] => 1
+            [edit] => 1
+            [delete] => 1
+            [view] => 1
+        )
+
+    [customer_coupon] => Array
+        (
+            [add] => 1
+            [edit] => 1
+            [delete] => 1
+            [view] => 1
+        )
+
+    [quotation] => Array
+        (
+            [add] => 1
+            [edit] => 1
+            [delete] => 1
+            [view] => 1
+        )
+
+    [sales_return] => Array
+        (
+            [add] => 1
+            [edit] => 1
+            [delete] => 1
+            [view] => 1
+        )
+
+    [sms] => Array
+        (
+            [add] => 1
+            [edit] => 1
+            [delete] => 1
+            [view] => 1
+        )
+
+    [smtp] => Array
+        (
+            [add] => 1
+            [edit] => 1
+            [delete] => 1
+            [view] => 1
+        )
+
+    [subscription] => Array
+        (
+            [add] => 1
+            [edit] => 1
+            [delete] => 1
+            [view] => 1
+        )
+
+    [reports] => Array
+        (
+            [add] => 1
+            [edit] => 1
+            [delete] => 1
+            [view] => 1
+        )
+
+    [help_document] => Array
+        (
+            [add] => 1
+            [edit] => 1
+            [delete] => 1
+            [view] => 1
+        )
+
+)
+
+Encoded Data: {"users":{"add":"1","edit":"1","delete":"1","view":"1"},"roles":{"add":"1","edit":"1","delete":"1","view":"1"},"tax":{"add":"1","edit":"1","delete":"1","view":"1"},"units":{"add":"1","edit":"1","delete":"1","view":"1"},"payment_types":{"add":"1","edit":"1","delete":"1","view":"1"},"warehouse":{"add":"1","edit":"1","delete":"1","view":"1"},"store":{"add":"1","edit":"1","delete":"1","view":"1"},"dashboard":{"view":"1"},"accounts":{"add":"1","edit":"1","delete":"1","view":"1"},"expenses":{"add":"1","edit":"1","delete":"1","view":"1"},"items":{"add":"1","edit":"1","delete":"1","view":"1"},"services":{"add":"1","edit":"1","delete":"1","view":"1"},"stock_transfer":{"add":"1","edit":"1","delete":"1","view":"1"},"stock_adjustment":{"add":"1","edit":"1","delete":"1","view":"1"},"brands":{"add":"1","edit":"1","delete":"1","view":"1"},"variants":{"add":"1","edit":"1","delete":"1","view":"1"},"suppliers":{"add":"1","edit":"1","delete":"1","view":"1"},"customers":{"add":"1","edit":"1","delete":"1","view":"1"},"cust_adv_payments":{"add":"1","edit":"1","delete":"1","view":"1"},"purchase":{"add":"1","edit":"1","delete":"1","view":"1"},"purchase_return":{"add":"1","edit":"1","delete":"1","view":"1"},"sales":{"add":"1","edit":"1","delete":"1","view":"1"},"discount_coupon":{"add":"1","edit":"1","delete":"1","view":"1"},"customer_coupon":{"add":"1","edit":"1","delete":"1","view":"1"},"quotation":{"add":"1","edit":"1","delete":"1","view":"1"},"sales_return":{"add":"1","edit":"1","delete":"1","view":"1"},"sms":{"add":"1","edit":"1","delete":"1","view":"1"},"smtp":{"add":"1","edit":"1","delete":"1","view":"1"},"subscription":{"add":"1","edit":"1","delete":"1","view":"1"},"reports":{"add":"1","edit":"1","delete":"1","view":"1"},"help_document":{"add":"1","edit":"1","delete":"1","view":"1"}}
+Update Result: 0 | Error: 
+Insert Role: 
+Permissions Received: Array
+(
+    [users] => Array
+        (
+            [add] => 1
+            [edit] => 1
+            [delete] => 1
+            [view] => 1
+        )
+
+    [roles] => Array
+        (
+            [add] => 1
+            [edit] => 1
+            [delete] => 1
+            [view] => 1
+        )
+
+    [tax] => Array
+        (
+            [edit] => 1
+            [delete] => 1
+            [view] => 1
+        )
+
+    [units] => Array
+        (
+            [edit] => 1
+            [delete] => 1
+            [view] => 1
+        )
+
+    [payment_types] => Array
+        (
+            [edit] => 1
+            [delete] => 1
+            [view] => 1
+        )
+
+    [warehouse] => Array
+        (
+            [edit] => 1
+            [delete] => 1
+            [view] => 1
+        )
+
+    [store] => Array
+        (
+            [add] => 1
+            [edit] => 1
+            [delete] => 1
+            [view] => 1
+        )
+
+    [dashboard] => Array
+        (
+            [view] => 1
+        )
+
+    [accounts] => Array
+        (
+            [edit] => 1
+            [delete] => 1
+            [view] => 1
+        )
+
+    [expenses] => Array
+        (
+            [add] => 1
+            [edit] => 1
+            [delete] => 1
+            [view] => 1
+        )
+
+    [items] => Array
+        (
+            [add] => 1
+            [edit] => 1
+            [delete] => 1
+            [view] => 1
+        )
+
+    [services] => Array
+        (
+            [add] => 1
+            [edit] => 1
+            [delete] => 1
+            [view] => 1
+        )
+
+    [stock_transfer] => Array
+        (
+            [add] => 1
+            [edit] => 1
+            [delete] => 1
+            [view] => 1
+        )
+
+    [stock_adjustment] => Array
+        (
+            [add] => 1
+            [edit] => 1
+            [delete] => 1
+            [view] => 1
+        )
+
+    [brands] => Array
+        (
+            [add] => 1
+            [edit] => 1
+            [delete] => 1
+            [view] => 1
+        )
+
+    [variants] => Array
+        (
+            [add] => 1
+            [edit] => 1
+            [delete] => 1
+            [view] => 1
+        )
+
+    [suppliers] => Array
+        (
+            [add] => 1
+            [edit] => 1
+            [delete] => 1
+            [view] => 1
+        )
+
+    [customers] => Array
+        (
+            [add] => 1
+            [edit] => 1
+            [delete] => 1
+            [view] => 1
+        )
+
+    [cust_adv_payments] => Array
+        (
+            [add] => 1
+            [edit] => 1
+            [delete] => 1
+            [view] => 1
+        )
+
+    [purchase] => Array
+        (
+            [add] => 1
+            [edit] => 1
+            [delete] => 1
+            [view] => 1
+        )
+
+    [purchase_return] => Array
+        (
+            [add] => 1
+            [edit] => 1
+            [delete] => 1
+            [view] => 1
+        )
+
+    [sales] => Array
+        (
+            [edit] => 1
+            [delete] => 1
+            [view] => 1
+        )
+
+    [discount_coupon] => Array
+        (
+            [add] => 1
+            [edit] => 1
+            [delete] => 1
+            [view] => 1
+        )
+
+    [customer_coupon] => Array
+        (
+            [add] => 1
+            [edit] => 1
+            [delete] => 1
+            [view] => 1
+        )
+
+    [quotation] => Array
+        (
+            [add] => 1
+            [edit] => 1
+            [delete] => 1
+            [view] => 1
+        )
+
+    [sales_return] => Array
+        (
+            [add] => 1
+            [edit] => 1
+            [delete] => 1
+            [view] => 1
+        )
+
+    [sms] => Array
+        (
+            [add] => 1
+            [edit] => 1
+            [delete] => 1
+            [view] => 1
+        )
+
+    [smtp] => Array
+        (
+            [add] => 1
+            [edit] => 1
+            [delete] => 1
+            [view] => 1
+        )
+
+    [subscription] => Array
+        (
+            [add] => 1
+            [edit] => 1
+            [delete] => 1
+            [view] => 1
+        )
+
+    [reports] => Array
+        (
+            [add] => 1
+            [edit] => 1
+            [delete] => 1
+            [view] => 1
+        )
+
+    [help_document] => Array
+        (
+            [add] => 1
+            [edit] => 1
+            [delete] => 1
+            [view] => 1
+        )
+
+)
+
+Role ID Created: 3
+Permissions Insert Result: 1 | Error: 
+Insert Role: Manager
+Permissions Received: Array
+(
+    [users] => Array
+        (
+            [add] => 1
+            [edit] => 1
+            [delete] => 1
+            [view] => 1
+        )
+
+    [roles] => Array
+        (
+            [add] => 1
+            [edit] => 1
+            [delete] => 1
+            [view] => 1
+        )
+
+    [tax] => Array
+        (
+            [edit] => 1
+            [delete] => 1
+            [view] => 1
+        )
+
+    [units] => Array
+        (
+            [edit] => 1
+            [delete] => 1
+            [view] => 1
+        )
+
+    [payment_types] => Array
+        (
+            [edit] => 1
+            [delete] => 1
+            [view] => 1
+        )
+
+    [warehouse] => Array
+        (
+            [edit] => 1
+            [delete] => 1
+            [view] => 1
+        )
+
+    [store] => Array
+        (
+            [add] => 1
+            [edit] => 1
+            [delete] => 1
+            [view] => 1
+        )
+
+    [dashboard] => Array
+        (
+            [view] => 1
+        )
+
+    [accounts] => Array
+        (
+            [edit] => 1
+            [delete] => 1
+            [view] => 1
+        )
+
+    [expenses] => Array
+        (
+            [add] => 1
+            [edit] => 1
+            [delete] => 1
+            [view] => 1
+        )
+
+    [items] => Array
+        (
+            [add] => 1
+            [edit] => 1
+            [delete] => 1
+            [view] => 1
+        )
+
+    [services] => Array
+        (
+            [add] => 1
+            [edit] => 1
+            [delete] => 1
+            [view] => 1
+        )
+
+    [stock_transfer] => Array
+        (
+            [add] => 1
+            [edit] => 1
+            [delete] => 1
+            [view] => 1
+        )
+
+    [stock_adjustment] => Array
+        (
+            [add] => 1
+            [edit] => 1
+            [delete] => 1
+            [view] => 1
+        )
+
+    [brands] => Array
+        (
+            [add] => 1
+            [edit] => 1
+            [delete] => 1
+            [view] => 1
+        )
+
+    [variants] => Array
+        (
+            [add] => 1
+            [edit] => 1
+            [delete] => 1
+            [view] => 1
+        )
+
+    [suppliers] => Array
+        (
+            [add] => 1
+            [edit] => 1
+            [delete] => 1
+            [view] => 1
+        )
+
+    [customers] => Array
+        (
+            [add] => 1
+            [edit] => 1
+            [delete] => 1
+            [view] => 1
+        )
+
+    [cust_adv_payments] => Array
+        (
+            [add] => 1
+            [edit] => 1
+            [delete] => 1
+            [view] => 1
+        )
+
+    [purchase] => Array
+        (
+            [add] => 1
+            [edit] => 1
+            [delete] => 1
+            [view] => 1
+        )
+
+    [purchase_return] => Array
+        (
+            [add] => 1
+            [edit] => 1
+            [delete] => 1
+            [view] => 1
+        )
+
+    [sales] => Array
+        (
+            [edit] => 1
+            [delete] => 1
+            [view] => 1
+        )
+
+    [discount_coupon] => Array
+        (
+            [add] => 1
+            [edit] => 1
+            [delete] => 1
+            [view] => 1
+        )
+
+    [customer_coupon] => Array
+        (
+            [add] => 1
+            [edit] => 1
+            [delete] => 1
+            [view] => 1
+        )
+
+    [quotation] => Array
+        (
+            [add] => 1
+            [edit] => 1
+            [delete] => 1
+            [view] => 1
+        )
+
+    [sales_return] => Array
+        (
+            [add] => 1
+            [edit] => 1
+            [delete] => 1
+            [view] => 1
+        )
+
+    [sms] => Array
+        (
+            [add] => 1
+            [edit] => 1
+            [delete] => 1
+            [view] => 1
+        )
+
+    [smtp] => Array
+        (
+            [add] => 1
+            [edit] => 1
+            [delete] => 1
+            [view] => 1
+        )
+
+    [subscription] => Array
+        (
+            [add] => 1
+            [edit] => 1
+            [delete] => 1
+            [view] => 1
+        )
+
+    [reports] => Array
+        (
+            [add] => 1
+            [edit] => 1
+            [delete] => 1
+            [view] => 1
+        )
+
+    [help_document] => Array
+        (
+            [add] => 1
+            [edit] => 1
+            [delete] => 1
+            [view] => 1
+        )
+
+)
+
+Role ID Created: 4
+Permissions Insert Result: 1 | Error: 
+Insert Role: Super Admin
+Permissions Received: Array
+(
+    [users] => Array
+        (
+            [add] => 1
+            [edit] => 1
+            [delete] => 1
+            [view] => 1
+        )
+
+    [roles] => Array
+        (
+            [add] => 1
+            [edit] => 1
+            [delete] => 1
+            [view] => 1
+        )
+
+    [tax] => Array
+        (
+            [add] => 1
+            [edit] => 1
+            [delete] => 1
+            [view] => 1
+        )
+
+    [units] => Array
+        (
+            [add] => 1
+            [edit] => 1
+            [delete] => 1
+            [view] => 1
+        )
+
+    [payment_types] => Array
+        (
+            [add] => 1
+            [edit] => 1
+            [delete] => 1
+            [view] => 1
+        )
+
+    [warehouse] => Array
+        (
+            [add] => 1
+            [edit] => 1
+            [delete] => 1
+            [view] => 1
+        )
+
+    [store] => Array
+        (
+            [add] => 1
+            [edit] => 1
+            [delete] => 1
+            [view] => 1
+        )
+
+    [dashboard] => Array
+        (
+            [view] => 1
+        )
+
+    [accounts] => Array
+        (
+            [add] => 1
+            [edit] => 1
+            [delete] => 1
+            [view] => 1
+        )
+
+    [expenses] => Array
+        (
+            [add] => 1
+            [edit] => 1
+            [delete] => 1
+            [view] => 1
+        )
+
+    [items] => Array
+        (
+            [add] => 1
+            [edit] => 1
+            [delete] => 1
+            [view] => 1
+        )
+
+    [services] => Array
+        (
+            [add] => 1
+            [edit] => 1
+            [delete] => 1
+            [view] => 1
+        )
+
+    [stock_transfer] => Array
+        (
+            [add] => 1
+            [edit] => 1
+            [delete] => 1
+            [view] => 1
+        )
+
+    [stock_adjustment] => Array
+        (
+            [add] => 1
+            [edit] => 1
+            [delete] => 1
+            [view] => 1
+        )
+
+    [brands] => Array
+        (
+            [add] => 1
+            [edit] => 1
+            [delete] => 1
+            [view] => 1
+        )
+
+    [variants] => Array
+        (
+            [add] => 1
+            [edit] => 1
+            [delete] => 1
+            [view] => 1
+        )
+
+    [suppliers] => Array
+        (
+            [add] => 1
+            [edit] => 1
+            [delete] => 1
+            [view] => 1
+        )
+
+    [customers] => Array
+        (
+            [add] => 1
+            [edit] => 1
+            [delete] => 1
+            [view] => 1
+        )
+
+    [cust_adv_payments] => Array
+        (
+            [add] => 1
+            [edit] => 1
+            [delete] => 1
+            [view] => 1
+        )
+
+    [purchase] => Array
+        (
+            [add] => 1
+            [edit] => 1
+            [delete] => 1
+            [view] => 1
+        )
+
+    [purchase_return] => Array
+        (
+            [add] => 1
+            [edit] => 1
+            [delete] => 1
+            [view] => 1
+        )
+
+    [sales] => Array
+        (
+            [add] => 1
+            [edit] => 1
+            [delete] => 1
+            [view] => 1
+        )
+
+    [discount_coupon] => Array
+        (
+            [add] => 1
+            [edit] => 1
+            [delete] => 1
+            [view] => 1
+        )
+
+    [customer_coupon] => Array
+        (
+            [add] => 1
+            [edit] => 1
+            [delete] => 1
+            [view] => 1
+        )
+
+    [quotation] => Array
+        (
+            [add] => 1
+            [edit] => 1
+            [delete] => 1
+            [view] => 1
+        )
+
+    [sales_return] => Array
+        (
+            [add] => 1
+            [edit] => 1
+            [delete] => 1
+            [view] => 1
+        )
+
+    [sms] => Array
+        (
+            [add] => 1
+            [edit] => 1
+            [delete] => 1
+            [view] => 1
+        )
+
+    [smtp] => Array
+        (
+            [add] => 1
+            [edit] => 1
+            [delete] => 1
+            [view] => 1
+        )
+
+    [subscription] => Array
+        (
+            [add] => 1
+            [edit] => 1
+            [delete] => 1
+            [view] => 1
+        )
+
+    [reports] => Array
+        (
+            [add] => 1
+            [edit] => 1
+            [delete] => 1
+            [view] => 1
+        )
+
+    [help_document] => Array
+        (
+            [add] => 1
+            [edit] => 1
+            [delete] => 1
+            [view] => 1
+        )
+
+)
+
+Role ID Created: 1
+Permissions Insert Result: 1 | Error: 
+Update Role ID: 1
+Permissions Received: Array
+(
+    [users] => Array
+        (
+            [add] => 1
+            [edit] => 1
+            [delete] => 1
+            [view] => 1
+        )
+
+    [roles] => Array
+        (
+            [add] => 1
+            [edit] => 1
+            [delete] => 1
+            [view] => 1
+        )
+
+    [tax] => Array
+        (
+            [add] => 1
+            [edit] => 1
+            [delete] => 1
+            [view] => 1
+        )
+
+    [units] => Array
+        (
+            [add] => 1
+            [edit] => 1
+            [delete] => 1
+            [view] => 1
+        )
+
+    [payment_types] => Array
+        (
+            [add] => 1
+            [edit] => 1
+            [delete] => 1
+            [view] => 1
+        )
+
+    [warehouse] => Array
+        (
+            [add] => 1
+            [edit] => 1
+            [delete] => 1
+            [view] => 1
+        )
+
+    [store] => Array
+        (
+            [add] => 1
+            [edit] => 1
+            [delete] => 1
+            [view] => 1
+        )
+
+    [dashboard] => Array
+        (
+            [view] => 1
+        )
+
+    [accounts] => Array
+        (
+            [add] => 1
+            [edit] => 1
+            [delete] => 1
+            [view] => 1
+        )
+
+    [expenses] => Array
+        (
+            [add] => 1
+            [edit] => 1
+            [delete] => 1
+            [view] => 1
+        )
+
+    [items] => Array
+        (
+            [add] => 1
+            [edit] => 1
+            [delete] => 1
+            [view] => 1
+        )
+
+    [services] => Array
+        (
+            [add] => 1
+            [edit] => 1
+            [delete] => 1
+            [view] => 1
+        )
+
+    [stock_transfer] => Array
+        (
+            [add] => 1
+            [edit] => 1
+            [delete] => 1
+            [view] => 1
+        )
+
+    [stock_adjustment] => Array
+        (
+            [add] => 1
+            [edit] => 1
+            [delete] => 1
+            [view] => 1
+        )
+
+    [brands] => Array
+        (
+            [add] => 1
+            [edit] => 1
+            [delete] => 1
+            [view] => 1
+        )
+
+    [variants] => Array
+        (
+            [add] => 1
+            [edit] => 1
+            [delete] => 1
+            [view] => 1
+        )
+
+    [suppliers] => Array
+        (
+            [add] => 1
+            [edit] => 1
+            [delete] => 1
+            [view] => 1
+        )
+
+    [customers] => Array
+        (
+            [add] => 1
+            [edit] => 1
+            [delete] => 1
+            [view] => 1
+        )
+
+    [cust_adv_payments] => Array
+        (
+            [add] => 1
+            [edit] => 1
+            [delete] => 1
+            [view] => 1
+        )
+
+    [purchase] => Array
+        (
+            [add] => 1
+            [edit] => 1
+            [delete] => 1
+            [view] => 1
+        )
+
+    [purchase_return] => Array
+        (
+            [add] => 1
+            [edit] => 1
+            [delete] => 1
+            [view] => 1
+        )
+
+    [sales] => Array
+        (
+            [add] => 1
+            [edit] => 1
+            [delete] => 1
+            [view] => 1
+        )
+
+    [discount_coupon] => Array
+        (
+            [add] => 1
+            [edit] => 1
+            [delete] => 1
+            [view] => 1
+        )
+
+    [customer_coupon] => Array
+        (
+            [add] => 1
+            [edit] => 1
+            [delete] => 1
+            [view] => 1
+        )
+
+    [quotation] => Array
+        (
+            [add] => 1
+            [edit] => 1
+            [delete] => 1
+            [view] => 1
+        )
+
+    [sales_return] => Array
+        (
+            [add] => 1
+            [edit] => 1
+            [delete] => 1
+            [view] => 1
+        )
+
+    [sms] => Array
+        (
+            [add] => 1
+            [edit] => 1
+            [delete] => 1
+            [view] => 1
+        )
+
+    [smtp] => Array
+        (
+            [add] => 1
+            [edit] => 1
+            [delete] => 1
+            [view] => 1
+        )
+
+    [subscription] => Array
+        (
+            [add] => 1
+            [edit] => 1
+            [delete] => 1
+            [view] => 1
+        )
+
+    [reports] => Array
+        (
+            [add] => 1
+            [edit] => 1
+            [delete] => 1
+            [view] => 1
+        )
+
+    [help_document] => Array
+        (
+            [add] => 1
+            [edit] => 1
+            [delete] => 1
+            [view] => 1
+        )
+
+)
+
+Encoded Data: {"users":{"add":"1","edit":"1","delete":"1","view":"1"},"roles":{"add":"1","edit":"1","delete":"1","view":"1"},"tax":{"add":"1","edit":"1","delete":"1","view":"1"},"units":{"add":"1","edit":"1","delete":"1","view":"1"},"payment_types":{"add":"1","edit":"1","delete":"1","view":"1"},"warehouse":{"add":"1","edit":"1","delete":"1","view":"1"},"store":{"add":"1","edit":"1","delete":"1","view":"1"},"dashboard":{"view":"1"},"accounts":{"add":"1","edit":"1","delete":"1","view":"1"},"expenses":{"add":"1","edit":"1","delete":"1","view":"1"},"items":{"add":"1","edit":"1","delete":"1","view":"1"},"services":{"add":"1","edit":"1","delete":"1","view":"1"},"stock_transfer":{"add":"1","edit":"1","delete":"1","view":"1"},"stock_adjustment":{"add":"1","edit":"1","delete":"1","view":"1"},"brands":{"add":"1","edit":"1","delete":"1","view":"1"},"variants":{"add":"1","edit":"1","delete":"1","view":"1"},"suppliers":{"add":"1","edit":"1","delete":"1","view":"1"},"customers":{"add":"1","edit":"1","delete":"1","view":"1"},"cust_adv_payments":{"add":"1","edit":"1","delete":"1","view":"1"},"purchase":{"add":"1","edit":"1","delete":"1","view":"1"},"purchase_return":{"add":"1","edit":"1","delete":"1","view":"1"},"sales":{"add":"1","edit":"1","delete":"1","view":"1"},"discount_coupon":{"add":"1","edit":"1","delete":"1","view":"1"},"customer_coupon":{"add":"1","edit":"1","delete":"1","view":"1"},"quotation":{"add":"1","edit":"1","delete":"1","view":"1"},"sales_return":{"add":"1","edit":"1","delete":"1","view":"1"},"sms":{"add":"1","edit":"1","delete":"1","view":"1"},"smtp":{"add":"1","edit":"1","delete":"1","view":"1"},"subscription":{"add":"1","edit":"1","delete":"1","view":"1"},"reports":{"add":"1","edit":"1","delete":"1","view":"1"},"help_document":{"add":"1","edit":"1","delete":"1","view":"1"}}
+Update Result: 0 | Error: 

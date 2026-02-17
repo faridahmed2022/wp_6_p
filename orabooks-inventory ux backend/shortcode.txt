@@ -1,0 +1,99 @@
+# Shortcodes.php - Reorganized Structure
+
+## Organization Pattern
+All shortcodes are now organized sequentially by page name following the pattern:
+**List → Add → Edit**
+
+This makes it much easier to find and maintain related functions.
+
+## File Structure
+
+### SETTINGS (4 pages, 12 shortcodes)
+
+#### Warehouse
+10. `orabooks_warehouse_list_shortcode()`
+11. `orabooks_add_warehouse_shortcode()`
+12. `orabooks_edit_warehouse_shortcode($atts)`
+
+---
+
+### ITEMS (4 pages, 6 shortcodes)
+
+#### Items
+13. `orabooks_items_list_shortcode()`
+14. `orabooks_add_item_shortcode()`
+15. `orabooks_edit_item_shortcode($atts)`
+
+#### Categories
+16. `orabooks_categories_list_shortcode()` (List only)
+
+#### Brands
+17. `orabooks_brands_list_shortcode()` (List only)
+
+#### Units
+18. `orabooks_units_list_shortcode()` (List only)
+
+---
+
+### CONTACT (2 pages, 6 shortcodes)
+
+#### Customers
+19. `orabooks_customers_list_shortcode()`
+20. `orabooks_add_customer_shortcode()`
+21. `orabooks_edit_customer_shortcode($atts)`
+
+#### Suppliers
+22. `orabooks_suppliers_list_shortcode()`
+23. `orabooks_add_supplier_shortcode()`
+24. `orabooks_edit_supplier_shortcode($atts)`
+
+---
+
+### SALES (1 page, 3 shortcodes)
+
+25. `orabooks_add_sale_shortcode()`
+26. `orabooks_edit_sale_shortcode($atts)`
+27. `orabooks_sales_invoice_shortcode($atts)`
+
+---
+
+### PURCHASE (1 page, 3 shortcodes)
+
+35. `orabooks_add_purchase_shortcode()`
+36. `orabooks_edit_purchase_shortcode($atts)`
+37. `orabooks_purchase_invoice_shortcode($atts)`
+
+---
+
+### REPORTS (2 shortcodes)
+
+46. `orabooks_sales_report_shortcode()`
+47. `orabooks_purchase_report_shortcode()`
+
+---
+
+### USERS (1 page, 3 shortcodes)
+
+48. `orabooks_users_list_shortcode()`
+49. `orabooks_add_user_shortcode()`
+50. `orabooks_edit_user_shortcode($atts)`
+
+---
+
+## Benefits of This Organization
+
+1. ✅ **Easy to Find**: Related functions are grouped together
+2. ✅ **Consistent Pattern**: List → Add → Edit (when applicable)
+3. ✅ **Better Maintainability**: Changes to a page's shortcodes are in one place
+4. ✅ **Clear Structure**: Categories clearly separated with comment headers
+5. ✅ **Scalable**: Easy to add new pages following the same pattern
+
+## Total: 50 Functions
+
+- List/View functions: 17
+- Add/Create functions: 15
+- Edit functions: 14  
+- Invoice functions: 3
+- Report functions: 2
+
+**File**: `include/shortcodes.php` - Completely reorganized and optimized!

@@ -1,0 +1,16 @@
+# OraBooks Language Switcher Rewrite Rules
+# Add these rules to your .htaccess file BEFORE the WordPress rules
+
+<IfModule mod_rewrite.c>
+RewriteEngine On
+RewriteBase /
+
+# Skip rewrite for actual files and directories
+RewriteCond %{REQUEST_FILENAME} -f [OR]
+RewriteCond %{REQUEST_FILENAME} -d
+RewriteRule ^ - [L]
+
+# Language rewrites
+RewriteRule ^(bn|fr|es|ar|de|hi|zh|pt|ru|ja)/(.*)$ wp-content/plugins/orabooks-wpmu-language-switcher/url_addon/wpmu-tob-febinv.php?glang=$1&gurl=$2 [L,QSA]
+RewriteRule ^(bn|fr|es|ar|de|hi|zh|pt|ru|ja)/?$ wp-content/plugins/orabooks-wpmu-language-switcher/url_addon/wpmu-tob-febinv.php?glang=$1&gurl= [L,QSA]
+</IfModule>

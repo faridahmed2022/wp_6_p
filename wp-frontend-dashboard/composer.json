@@ -1,0 +1,17 @@
+{
+    "name": "taxora/wp-frontend-dashboard",
+    "description": "WordPress Frontend Dashboard Plugin",
+    "type": "wordpress-plugin",
+    "license": "GPL-2.0-or-later",
+    "autoload": {
+        "psr-4": {
+            "WPFD\\": "app/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Your Name"
+        }
+    ],
+    "require": {}
+}

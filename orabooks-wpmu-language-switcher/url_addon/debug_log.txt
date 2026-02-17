@@ -1,0 +1,2430 @@
+[2026-01-27 13:29:58] Request received: GLANG=fr GURL=inventory-dashboard/
+[2026-01-27 13:29:58] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-01-27 13:29:58] Adjusted REQUEST_URI to: /wp_6_9/inventory-dashboard/?view=view-sales
+[2026-01-27 13:29:58] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-01-27 13:29:58] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-01-27 12:29:58] Proxy execution finished
+[2026-01-27 13:30:00] Request received: GLANG=fr GURL=inventory-dashboard/
+[2026-01-27 13:30:00] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-01-27 13:30:00] Adjusted REQUEST_URI to: /wp_6_9/inventory-dashboard/?view=view-sales
+[2026-01-27 13:30:00] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-01-27 13:30:00] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-01-27 12:30:00] Proxy execution finished
+[2026-01-27 13:30:17] Request received: GLANG=pt GURL=inventory-dashboard/
+[2026-01-27 13:30:17] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-01-27 13:30:17] Adjusted REQUEST_URI to: /wp_6_9/inventory-dashboard/?view=view-sales
+[2026-01-27 13:30:17] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-01-27 13:30:17] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-01-27 12:30:18] Proxy execution finished
+[2026-01-27 13:30:19] Request received: GLANG=pt GURL=inventory-dashboard/
+[2026-01-27 13:30:19] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-01-27 13:30:19] Adjusted REQUEST_URI to: /wp_6_9/inventory-dashboard/?view=view-sales
+[2026-01-27 13:30:19] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-01-27 13:30:19] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-01-27 13:30:19] Request received: GLANG=pt GURL=inventory-dashboard/
+[2026-01-27 13:30:19] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-01-27 13:30:19] Adjusted REQUEST_URI to: /wp_6_9/inventory-dashboard/?view=view-sales
+[2026-01-27 13:30:19] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-01-27 13:30:19] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-01-27 12:30:19] Proxy execution finished
+[2026-01-27 12:30:19] Proxy execution finished
+[2026-01-27 13:30:34] Request received: GLANG=pt GURL=inventory-dashboard/
+[2026-01-27 13:30:34] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-01-27 13:30:34] Adjusted REQUEST_URI to: /wp_6_9/inventory-dashboard/?view=view-sales
+[2026-01-27 13:30:34] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-01-27 13:30:34] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-01-27 12:30:35] Proxy execution finished
+[2026-01-27 13:30:36] Request received: GLANG=pt GURL=inventory-dashboard/
+[2026-01-27 13:30:36] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-01-27 13:30:36] Adjusted REQUEST_URI to: /wp_6_9/inventory-dashboard/?view=view-sales
+[2026-01-27 13:30:36] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-01-27 13:30:36] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-01-27 12:30:37] Proxy execution finished
+[2026-01-27 13:30:46] Request received: GLANG=bn GURL=inventory-dashboard/
+[2026-01-27 13:30:46] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-01-27 13:30:46] Adjusted REQUEST_URI to: /wp_6_9/inventory-dashboard/?view=view-sales
+[2026-01-27 13:30:46] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-01-27 13:30:46] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-01-27 12:30:47] Proxy execution finished
+[2026-01-27 13:30:47] Request received: GLANG=bn GURL=inventory-dashboard/
+[2026-01-27 13:30:47] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-01-27 13:30:47] Adjusted REQUEST_URI to: /wp_6_9/inventory-dashboard/?view=view-sales
+[2026-01-27 13:30:47] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-01-27 13:30:47] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-01-27 13:30:47] Request received: GLANG=bn GURL=inventory-dashboard/
+[2026-01-27 13:30:47] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-01-27 13:30:47] Adjusted REQUEST_URI to: /wp_6_9/inventory-dashboard/?view=view-sales
+[2026-01-27 13:30:47] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-01-27 13:30:47] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-01-27 12:30:48] Proxy execution finished
+[2026-01-27 12:30:48] Proxy execution finished
+[2026-01-27 13:31:22] Request received: GLANG=hi GURL=inventory-dashboard/
+[2026-01-27 13:31:22] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-01-27 13:31:22] Adjusted REQUEST_URI to: /wp_6_9/inventory-dashboard/?view=view-sales
+[2026-01-27 13:31:22] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-01-27 13:31:22] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-01-27 12:31:22] Proxy execution finished
+[2026-01-27 13:31:23] Request received: GLANG=hi GURL=inventory-dashboard/
+[2026-01-27 13:31:23] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-01-27 13:31:23] Adjusted REQUEST_URI to: /wp_6_9/inventory-dashboard/?view=view-sales
+[2026-01-27 13:31:23] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-01-27 13:31:23] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-01-27 13:31:23] Request received: GLANG=hi GURL=inventory-dashboard/
+[2026-01-27 13:31:23] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-01-27 13:31:23] Adjusted REQUEST_URI to: /wp_6_9/inventory-dashboard/?view=view-sales
+[2026-01-27 13:31:23] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-01-27 13:31:23] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-01-27 12:31:23] Proxy execution finished
+[2026-01-27 12:31:23] Proxy execution finished
+[2026-01-27 13:31:38] Request received: GLANG=bn GURL=inventory-dashboard/
+[2026-01-27 13:31:38] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-01-27 13:31:38] Adjusted REQUEST_URI to: /wp_6_9/inventory-dashboard/?view=view-sales
+[2026-01-27 13:31:38] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-01-27 13:31:38] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-01-27 12:31:39] Proxy execution finished
+[2026-01-27 13:31:39] Request received: GLANG=bn GURL=inventory-dashboard/
+[2026-01-27 13:31:39] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-01-27 13:31:39] Adjusted REQUEST_URI to: /wp_6_9/inventory-dashboard/?view=view-sales
+[2026-01-27 13:31:39] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-01-27 13:31:39] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-01-27 13:31:39] Request received: GLANG=bn GURL=inventory-dashboard/
+[2026-01-27 13:31:39] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-01-27 13:31:39] Adjusted REQUEST_URI to: /wp_6_9/inventory-dashboard/?view=view-sales
+[2026-01-27 13:31:39] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-01-27 13:31:39] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-01-27 12:31:40] Proxy execution finished
+[2026-01-27 12:31:40] Proxy execution finished
+[2026-01-27 13:32:35] Request received: GLANG=bn GURL=inventory-dashboard/
+[2026-01-27 13:32:35] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-01-27 13:32:35] Adjusted REQUEST_URI to: /wp_6_9/inventory-dashboard/?view=view-sales
+[2026-01-27 13:32:35] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-01-27 13:32:35] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-01-27 12:32:36] Proxy execution finished
+[2026-01-27 13:32:38] Request received: GLANG=bn GURL=inventory-dashboard/
+[2026-01-27 13:32:38] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-01-27 13:32:38] Adjusted REQUEST_URI to: /wp_6_9/inventory-dashboard/?view=view-sales
+[2026-01-27 13:32:38] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-01-27 13:32:38] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-01-27 12:32:39] Proxy execution finished
+[2026-01-27 13:32:54] Request received: GLANG=pt GURL=inventory-dashboard/
+[2026-01-27 13:32:54] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-01-27 13:32:54] Adjusted REQUEST_URI to: /wp_6_9/inventory-dashboard/?view=view-sales
+[2026-01-27 13:32:54] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-01-27 13:32:54] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-01-27 12:32:54] Proxy execution finished
+[2026-01-27 13:32:55] Request received: GLANG=pt GURL=inventory-dashboard/
+[2026-01-27 13:32:55] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-01-27 13:32:55] Adjusted REQUEST_URI to: /wp_6_9/inventory-dashboard/?view=view-sales
+[2026-01-27 13:32:55] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-01-27 13:32:55] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-01-27 13:32:55] Request received: GLANG=pt GURL=inventory-dashboard/
+[2026-01-27 13:32:55] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-01-27 13:32:55] Adjusted REQUEST_URI to: /wp_6_9/inventory-dashboard/?view=view-sales
+[2026-01-27 13:32:55] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-01-27 13:32:55] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-01-27 12:32:55] Proxy execution finished
+[2026-01-27 12:32:56] Proxy execution finished
+[2026-01-27 13:33:00] Request received: GLANG=fr GURL=inventory-dashboard/
+[2026-01-27 13:33:00] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-01-27 13:33:00] Adjusted REQUEST_URI to: /wp_6_9/inventory-dashboard/?view=view-sales
+[2026-01-27 13:33:00] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-01-27 13:33:00] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-01-27 12:33:00] Proxy execution finished
+[2026-01-27 13:33:01] Request received: GLANG=fr GURL=inventory-dashboard/
+[2026-01-27 13:33:01] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-01-27 13:33:01] Adjusted REQUEST_URI to: /wp_6_9/inventory-dashboard/?view=view-sales
+[2026-01-27 13:33:01] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-01-27 13:33:01] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-01-27 13:33:01] Request received: GLANG=fr GURL=inventory-dashboard/
+[2026-01-27 13:33:01] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-01-27 13:33:01] Adjusted REQUEST_URI to: /wp_6_9/inventory-dashboard/?view=view-sales
+[2026-01-27 13:33:01] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-01-27 13:33:01] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-01-27 12:33:01] Proxy execution finished
+[2026-01-27 12:33:01] Proxy execution finished
+[2026-01-27 13:33:07] Request received: GLANG=ru GURL=inventory-dashboard/
+[2026-01-27 13:33:07] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-01-27 13:33:07] Adjusted REQUEST_URI to: /wp_6_9/inventory-dashboard/?view=view-sales
+[2026-01-27 13:33:07] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-01-27 13:33:07] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-01-27 12:33:08] Proxy execution finished
+[2026-01-27 13:33:09] Request received: GLANG=ru GURL=inventory-dashboard/
+[2026-01-27 13:33:09] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-01-27 13:33:09] Adjusted REQUEST_URI to: /wp_6_9/inventory-dashboard/?view=view-sales
+[2026-01-27 13:33:09] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-01-27 13:33:09] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-01-27 13:33:09] Request received: GLANG=ru GURL=inventory-dashboard/
+[2026-01-27 13:33:09] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-01-27 13:33:09] Adjusted REQUEST_URI to: /wp_6_9/inventory-dashboard/?view=view-sales
+[2026-01-27 13:33:09] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-01-27 13:33:09] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-01-27 12:33:09] Proxy execution finished
+[2026-01-27 12:33:09] Proxy execution finished
+[2026-01-27 13:33:31] Request received: GLANG=bn GURL=inventory-dashboard/
+[2026-01-27 13:33:31] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-01-27 13:33:31] Adjusted REQUEST_URI to: /wp_6_9/inventory-dashboard/?view=view-sales
+[2026-01-27 13:33:31] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-01-27 13:33:31] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-01-27 12:33:31] Proxy execution finished
+[2026-01-27 13:33:32] Request received: GLANG=bn GURL=inventory-dashboard/
+[2026-01-27 13:33:32] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-01-27 13:33:32] Adjusted REQUEST_URI to: /wp_6_9/inventory-dashboard/?view=view-sales
+[2026-01-27 13:33:32] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-01-27 13:33:32] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-01-27 13:33:32] Request received: GLANG=bn GURL=inventory-dashboard/
+[2026-01-27 13:33:32] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-01-27 13:33:32] Adjusted REQUEST_URI to: /wp_6_9/inventory-dashboard/?view=view-sales
+[2026-01-27 13:33:32] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-01-27 13:33:32] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-01-27 12:33:33] Proxy execution finished
+[2026-01-27 12:33:33] Proxy execution finished
+[2026-01-27 13:33:37] Request received: GLANG=ja GURL=inventory-dashboard/
+[2026-01-27 13:33:37] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-01-27 13:33:37] Adjusted REQUEST_URI to: /wp_6_9/inventory-dashboard/?view=view-sales
+[2026-01-27 13:33:37] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-01-27 13:33:37] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-01-27 12:33:37] Proxy execution finished
+[2026-01-27 13:33:38] Request received: GLANG=ja GURL=inventory-dashboard/
+[2026-01-27 13:33:38] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-01-27 13:33:38] Adjusted REQUEST_URI to: /wp_6_9/inventory-dashboard/?view=view-sales
+[2026-01-27 13:33:38] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-01-27 13:33:38] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-01-27 13:33:38] Request received: GLANG=ja GURL=inventory-dashboard/
+[2026-01-27 13:33:38] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-01-27 13:33:38] Adjusted REQUEST_URI to: /wp_6_9/inventory-dashboard/?view=view-sales
+[2026-01-27 13:33:38] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-01-27 13:33:38] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-01-27 12:33:38] Proxy execution finished
+[2026-01-27 12:33:38] Proxy execution finished
+[2026-01-27 13:43:44] Request received: GLANG=bn GURL=inventory-dashboard/
+[2026-01-27 13:43:44] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-01-27 13:43:44] Adjusted REQUEST_URI to: /wp_6_9/inventory-dashboard/?view=view-sales
+[2026-01-27 13:43:44] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-01-27 13:43:44] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-01-27 12:43:44] Proxy execution finished
+[2026-01-27 13:43:45] Request received: GLANG=bn GURL=inventory-dashboard/
+[2026-01-27 13:43:45] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-01-27 13:43:45] Adjusted REQUEST_URI to: /wp_6_9/inventory-dashboard/?view=view-sales
+[2026-01-27 13:43:45] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-01-27 13:43:45] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-01-27 13:43:45] Request received: GLANG=bn GURL=inventory-dashboard/
+[2026-01-27 13:43:45] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-01-27 13:43:45] Adjusted REQUEST_URI to: /wp_6_9/inventory-dashboard/?view=view-sales
+[2026-01-27 13:43:45] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-01-27 13:43:45] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-01-27 12:43:45] Proxy execution finished
+[2026-01-27 12:43:45] Proxy execution finished
+[2026-01-27 13:43:57] Request received: GLANG=es GURL=inventory-dashboard/
+[2026-01-27 13:43:57] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-01-27 13:43:57] Adjusted REQUEST_URI to: /wp_6_9/inventory-dashboard/?view=view-sales
+[2026-01-27 13:43:57] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-01-27 13:43:57] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-01-27 12:43:57] Proxy execution finished
+[2026-01-27 13:43:57] Request received: GLANG=es GURL=inventory-dashboard/
+[2026-01-27 13:43:57] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-01-27 13:43:57] Adjusted REQUEST_URI to: /wp_6_9/inventory-dashboard/?view=view-sales
+[2026-01-27 13:43:57] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-01-27 13:43:57] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-01-27 13:43:58] Request received: GLANG=es GURL=inventory-dashboard/
+[2026-01-27 13:43:58] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-01-27 13:43:58] Adjusted REQUEST_URI to: /wp_6_9/inventory-dashboard/?view=view-sales
+[2026-01-27 13:43:58] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-01-27 13:43:58] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-01-27 12:43:58] Proxy execution finished
+[2026-01-27 12:43:58] Proxy execution finished
+[2026-01-27 13:44:24] Request received: GLANG=fr GURL=inventory-dashboard/
+[2026-01-27 13:44:24] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-01-27 13:44:24] Adjusted REQUEST_URI to: /wp_6_9/inventory-dashboard/?view=view-sales
+[2026-01-27 13:44:24] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-01-27 13:44:24] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-01-27 12:44:24] Proxy execution finished
+[2026-01-27 13:44:25] Request received: GLANG=fr GURL=inventory-dashboard/
+[2026-01-27 13:44:25] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-01-27 13:44:25] Adjusted REQUEST_URI to: /wp_6_9/inventory-dashboard/?view=view-sales
+[2026-01-27 13:44:25] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-01-27 13:44:25] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-01-27 13:44:25] Request received: GLANG=fr GURL=inventory-dashboard/
+[2026-01-27 13:44:25] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-01-27 13:44:25] Adjusted REQUEST_URI to: /wp_6_9/inventory-dashboard/?view=view-sales
+[2026-01-27 13:44:25] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-01-27 13:44:25] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-01-27 12:44:25] Proxy execution finished
+[2026-01-27 12:44:25] Proxy execution finished
+[2026-01-27 13:44:31] Request received: GLANG=ar GURL=inventory-dashboard/
+[2026-01-27 13:44:31] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-01-27 13:44:31] Adjusted REQUEST_URI to: /wp_6_9/inventory-dashboard/?view=view-sales
+[2026-01-27 13:44:31] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-01-27 13:44:31] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-01-27 12:44:31] Proxy execution finished
+[2026-01-27 13:44:31] Request received: GLANG=ar GURL=inventory-dashboard/
+[2026-01-27 13:44:31] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-01-27 13:44:31] Adjusted REQUEST_URI to: /wp_6_9/inventory-dashboard/?view=view-sales
+[2026-01-27 13:44:31] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-01-27 13:44:31] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-01-27 13:44:32] Request received: GLANG=ar GURL=inventory-dashboard/
+[2026-01-27 13:44:32] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-01-27 13:44:32] Adjusted REQUEST_URI to: /wp_6_9/inventory-dashboard/?view=view-sales
+[2026-01-27 13:44:32] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-01-27 13:44:32] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-01-27 12:44:32] Proxy execution finished
+[2026-01-27 12:44:32] Proxy execution finished
+[2026-01-27 13:44:39] Request received: GLANG=bn GURL=inventory-dashboard/
+[2026-01-27 13:44:39] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-01-27 13:44:39] Adjusted REQUEST_URI to: /wp_6_9/inventory-dashboard/?view=view-sales
+[2026-01-27 13:44:39] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-01-27 13:44:39] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-01-27 12:44:40] Proxy execution finished
+[2026-01-27 13:44:41] Request received: GLANG=bn GURL=inventory-dashboard/
+[2026-01-27 13:44:41] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-01-27 13:44:41] Adjusted REQUEST_URI to: /wp_6_9/inventory-dashboard/?view=view-sales
+[2026-01-27 13:44:41] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-01-27 13:44:41] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-01-27 13:44:41] Request received: GLANG=bn GURL=inventory-dashboard/
+[2026-01-27 13:44:41] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-01-27 13:44:41] Adjusted REQUEST_URI to: /wp_6_9/inventory-dashboard/?view=view-sales
+[2026-01-27 13:44:41] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-01-27 13:44:41] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-01-27 12:44:41] Proxy execution finished
+[2026-01-27 12:44:41] Proxy execution finished
+[2026-01-27 13:44:44] Request received: GLANG=ar GURL=inventory-dashboard/
+[2026-01-27 13:44:44] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-01-27 13:44:44] Adjusted REQUEST_URI to: /wp_6_9/inventory-dashboard/?view=view-sales
+[2026-01-27 13:44:44] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-01-27 13:44:44] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-01-27 12:44:45] Proxy execution finished
+[2026-01-27 13:44:45] Request received: GLANG=ar GURL=inventory-dashboard/
+[2026-01-27 13:44:45] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-01-27 13:44:45] Adjusted REQUEST_URI to: /wp_6_9/inventory-dashboard/?view=view-sales
+[2026-01-27 13:44:45] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-01-27 13:44:45] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-01-27 13:44:45] Request received: GLANG=ar GURL=inventory-dashboard/
+[2026-01-27 13:44:45] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-01-27 13:44:45] Adjusted REQUEST_URI to: /wp_6_9/inventory-dashboard/?view=view-sales
+[2026-01-27 13:44:45] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-01-27 13:44:45] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-01-27 12:44:45] Proxy execution finished
+[2026-01-27 12:44:46] Proxy execution finished
+[2026-01-27 13:45:04] Request received: GLANG=ja GURL=inventory-dashboard/
+[2026-01-27 13:45:04] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-01-27 13:45:04] Adjusted REQUEST_URI to: /wp_6_9/inventory-dashboard/?view=view-sales
+[2026-01-27 13:45:04] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-01-27 13:45:04] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-01-27 12:45:04] Proxy execution finished
+[2026-01-27 13:45:05] Request received: GLANG=ja GURL=inventory-dashboard/
+[2026-01-27 13:45:05] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-01-27 13:45:05] Adjusted REQUEST_URI to: /wp_6_9/inventory-dashboard/?view=view-sales
+[2026-01-27 13:45:05] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-01-27 13:45:05] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-01-27 12:45:05] Proxy execution finished
+[2026-01-27 13:45:11] Request received: GLANG=bn GURL=inventory-dashboard/
+[2026-01-27 13:45:11] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-01-27 13:45:11] Adjusted REQUEST_URI to: /wp_6_9/inventory-dashboard/?view=view-sales
+[2026-01-27 13:45:11] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-01-27 13:45:11] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-01-27 12:45:12] Proxy execution finished
+[2026-01-27 13:45:12] Request received: GLANG=bn GURL=inventory-dashboard/
+[2026-01-27 13:45:12] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-01-27 13:45:12] Adjusted REQUEST_URI to: /wp_6_9/inventory-dashboard/?view=view-sales
+[2026-01-27 13:45:12] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-01-27 13:45:12] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-01-27 12:45:13] Proxy execution finished
+[2026-01-27 13:48:01] Request received: GLANG=bn GURL=inventory-dashboard/
+[2026-01-27 13:48:01] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-01-27 13:48:01] Adjusted REQUEST_URI to: /wp_6_9/inventory-dashboard/?view=view-sales
+[2026-01-27 13:48:01] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-01-27 13:48:01] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-01-27 12:48:02] Proxy execution finished
+[2026-01-27 13:48:03] Request received: GLANG=bn GURL=inventory-dashboard/
+[2026-01-27 13:48:03] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-01-27 13:48:03] Adjusted REQUEST_URI to: /wp_6_9/inventory-dashboard/?view=view-sales
+[2026-01-27 13:48:03] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-01-27 13:48:03] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-01-27 12:48:03] Proxy execution finished
+[2026-01-27 13:48:23] Request received: GLANG=bn GURL=inventory-dashboard/
+[2026-01-27 13:48:23] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-01-27 13:48:23] Adjusted REQUEST_URI to: /wp_6_9/inventory-dashboard/?view=view-sales
+[2026-01-27 13:48:23] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-01-27 13:48:23] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-01-27 12:48:24] Proxy execution finished
+[2026-01-27 13:48:25] Request received: GLANG=bn GURL=inventory-dashboard/
+[2026-01-27 13:48:25] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-01-27 13:48:25] Adjusted REQUEST_URI to: /wp_6_9/inventory-dashboard/?view=view-sales
+[2026-01-27 13:48:25] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-01-27 13:48:25] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-01-27 12:48:26] Proxy execution finished
+[2026-01-27 13:48:35] Request received: GLANG=ja GURL=inventory-dashboard/
+[2026-01-27 13:48:35] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-01-27 13:48:35] Adjusted REQUEST_URI to: /wp_6_9/inventory-dashboard/?view=view-sales
+[2026-01-27 13:48:35] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-01-27 13:48:35] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-01-27 12:48:35] Proxy execution finished
+[2026-01-27 13:48:36] Request received: GLANG=ja GURL=inventory-dashboard/
+[2026-01-27 13:48:36] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-01-27 13:48:36] Adjusted REQUEST_URI to: /wp_6_9/inventory-dashboard/?view=view-sales
+[2026-01-27 13:48:36] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-01-27 13:48:36] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-01-27 13:48:36] Request received: GLANG=ja GURL=inventory-dashboard/
+[2026-01-27 13:48:36] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-01-27 13:48:36] Adjusted REQUEST_URI to: /wp_6_9/inventory-dashboard/?view=view-sales
+[2026-01-27 13:48:36] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-01-27 13:48:36] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-01-27 12:48:36] Proxy execution finished
+[2026-01-27 12:48:36] Proxy execution finished
+[2026-01-27 13:48:46] Request received: GLANG=ar GURL=inventory-dashboard/
+[2026-01-27 13:48:46] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-01-27 13:48:46] Adjusted REQUEST_URI to: /wp_6_9/inventory-dashboard/?view=view-sales
+[2026-01-27 13:48:46] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-01-27 13:48:46] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-01-27 12:48:46] Proxy execution finished
+[2026-01-27 13:48:47] Request received: GLANG=ar GURL=inventory-dashboard/
+[2026-01-27 13:48:47] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-01-27 13:48:47] Adjusted REQUEST_URI to: /wp_6_9/inventory-dashboard/?view=view-sales
+[2026-01-27 13:48:47] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-01-27 13:48:47] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-01-27 13:48:47] Request received: GLANG=ar GURL=inventory-dashboard/
+[2026-01-27 13:48:47] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-01-27 13:48:47] Adjusted REQUEST_URI to: /wp_6_9/inventory-dashboard/?view=view-sales
+[2026-01-27 13:48:47] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-01-27 13:48:47] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-01-27 12:48:47] Proxy execution finished
+[2026-01-27 12:48:47] Proxy execution finished
+[2026-01-27 13:48:54] Request received: GLANG=zh-CN GURL=inventory-dashboard/
+[2026-01-27 13:48:54] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-01-27 13:48:54] Adjusted REQUEST_URI to: /wp_6_9/inventory-dashboard/?view=view-sales
+[2026-01-27 13:48:54] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-01-27 13:48:54] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-01-27 12:48:55] Proxy execution finished
+[2026-01-27 13:48:55] Request received: GLANG=zh-CN GURL=inventory-dashboard/
+[2026-01-27 13:48:55] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-01-27 13:48:55] Adjusted REQUEST_URI to: /wp_6_9/inventory-dashboard/?view=view-sales
+[2026-01-27 13:48:55] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-01-27 13:48:55] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-01-27 13:48:55] Request received: GLANG=zh-CN GURL=inventory-dashboard/
+[2026-01-27 13:48:55] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-01-27 13:48:55] Adjusted REQUEST_URI to: /wp_6_9/inventory-dashboard/?view=view-sales
+[2026-01-27 13:48:55] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-01-27 13:48:55] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-01-27 12:48:56] Proxy execution finished
+[2026-01-27 12:48:56] Proxy execution finished
+[2026-01-27 13:48:59] Request received: GLANG=hi GURL=inventory-dashboard/
+[2026-01-27 13:48:59] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-01-27 13:48:59] Adjusted REQUEST_URI to: /wp_6_9/inventory-dashboard/?view=view-sales
+[2026-01-27 13:48:59] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-01-27 13:48:59] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-01-27 12:49:00] Proxy execution finished
+[2026-01-27 13:49:00] Request received: GLANG=hi GURL=inventory-dashboard/
+[2026-01-27 13:49:00] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-01-27 13:49:00] Adjusted REQUEST_URI to: /wp_6_9/inventory-dashboard/?view=view-sales
+[2026-01-27 13:49:00] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-01-27 13:49:00] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-01-27 13:49:00] Request received: GLANG=hi GURL=inventory-dashboard/
+[2026-01-27 13:49:00] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-01-27 13:49:00] Adjusted REQUEST_URI to: /wp_6_9/inventory-dashboard/?view=view-sales
+[2026-01-27 13:49:00] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-01-27 13:49:00] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-01-27 12:49:00] Proxy execution finished
+[2026-01-27 12:49:01] Proxy execution finished
+[2026-01-27 13:49:06] Request received: GLANG=fr GURL=inventory-dashboard/
+[2026-01-27 13:49:06] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-01-27 13:49:06] Adjusted REQUEST_URI to: /wp_6_9/inventory-dashboard/?view=view-sales
+[2026-01-27 13:49:06] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-01-27 13:49:06] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-01-27 12:49:06] Proxy execution finished
+[2026-01-27 13:49:07] Request received: GLANG=fr GURL=inventory-dashboard/
+[2026-01-27 13:49:07] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-01-27 13:49:07] Adjusted REQUEST_URI to: /wp_6_9/inventory-dashboard/?view=view-sales
+[2026-01-27 13:49:07] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-01-27 13:49:07] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-01-27 13:49:07] Request received: GLANG=fr GURL=inventory-dashboard/
+[2026-01-27 13:49:07] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-01-27 13:49:07] Adjusted REQUEST_URI to: /wp_6_9/inventory-dashboard/?view=view-sales
+[2026-01-27 13:49:07] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-01-27 13:49:07] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-01-27 12:49:07] Proxy execution finished
+[2026-01-27 12:49:07] Proxy execution finished
+[2026-01-27 13:49:34] Request received: GLANG=bn GURL=inventory-dashboard/
+[2026-01-27 13:49:34] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-01-27 13:49:34] Adjusted REQUEST_URI to: /wp_6_9/inventory-dashboard/?view=view-sales
+[2026-01-27 13:49:34] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-01-27 13:49:34] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-01-27 12:49:34] Proxy execution finished
+[2026-01-27 13:49:35] Request received: GLANG=bn GURL=inventory-dashboard/
+[2026-01-27 13:49:35] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-01-27 13:49:35] Adjusted REQUEST_URI to: /wp_6_9/inventory-dashboard/?view=view-sales
+[2026-01-27 13:49:35] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-01-27 13:49:35] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-01-27 12:49:35] Proxy execution finished
+[2026-01-27 13:51:30] Request received: GLANG=de GURL=inventory-dashboard/
+[2026-01-27 13:51:30] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-01-27 13:51:30] Adjusted REQUEST_URI to: /wp_6_9/inventory-dashboard/?view=view-sales
+[2026-01-27 13:51:30] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-01-27 13:51:30] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-01-27 12:51:31] Proxy execution finished
+[2026-01-27 13:51:31] Request received: GLANG=de GURL=inventory-dashboard/
+[2026-01-27 13:51:31] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-01-27 13:51:31] Adjusted REQUEST_URI to: /wp_6_9/inventory-dashboard/?view=view-sales
+[2026-01-27 13:51:31] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-01-27 13:51:31] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-01-27 13:51:31] Request received: GLANG=de GURL=inventory-dashboard/
+[2026-01-27 13:51:31] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-01-27 13:51:31] Adjusted REQUEST_URI to: /wp_6_9/inventory-dashboard/?view=view-sales
+[2026-01-27 13:51:31] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-01-27 13:51:31] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-01-27 12:51:32] Proxy execution finished
+[2026-01-27 12:51:32] Proxy execution finished
+[2026-01-27 13:51:38] Request received: GLANG=hi GURL=inventory-dashboard/
+[2026-01-27 13:51:38] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-01-27 13:51:38] Adjusted REQUEST_URI to: /wp_6_9/inventory-dashboard/?view=view-sales
+[2026-01-27 13:51:38] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-01-27 13:51:38] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-01-27 12:51:38] Proxy execution finished
+[2026-01-27 13:51:38] Request received: GLANG=hi GURL=inventory-dashboard/
+[2026-01-27 13:51:38] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-01-27 13:51:38] Adjusted REQUEST_URI to: /wp_6_9/inventory-dashboard/?view=view-sales
+[2026-01-27 13:51:38] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-01-27 13:51:38] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-01-27 13:51:39] Request received: GLANG=hi GURL=inventory-dashboard/
+[2026-01-27 13:51:39] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-01-27 13:51:39] Adjusted REQUEST_URI to: /wp_6_9/inventory-dashboard/?view=view-sales
+[2026-01-27 13:51:39] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-01-27 13:51:39] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-01-27 12:51:39] Proxy execution finished
+[2026-01-27 12:51:39] Proxy execution finished
+[2026-01-27 13:51:43] Request received: GLANG=zh-CN GURL=inventory-dashboard/
+[2026-01-27 13:51:43] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-01-27 13:51:43] Adjusted REQUEST_URI to: /wp_6_9/inventory-dashboard/?view=view-sales
+[2026-01-27 13:51:43] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-01-27 13:51:43] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-01-27 12:51:43] Proxy execution finished
+[2026-01-27 13:51:44] Request received: GLANG=zh-CN GURL=inventory-dashboard/
+[2026-01-27 13:51:44] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-01-27 13:51:44] Adjusted REQUEST_URI to: /wp_6_9/inventory-dashboard/?view=view-sales
+[2026-01-27 13:51:44] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-01-27 13:51:44] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-01-27 12:51:44] Proxy execution finished
+[2026-01-27 13:51:49] Request received: GLANG=ja GURL=inventory-dashboard/
+[2026-01-27 13:51:49] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-01-27 13:51:49] Adjusted REQUEST_URI to: /wp_6_9/inventory-dashboard/?view=view-sales
+[2026-01-27 13:51:49] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-01-27 13:51:49] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-01-27 12:51:49] Proxy execution finished
+[2026-01-27 13:51:50] Request received: GLANG=ja GURL=inventory-dashboard/
+[2026-01-27 13:51:50] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-01-27 13:51:50] Adjusted REQUEST_URI to: /wp_6_9/inventory-dashboard/?view=view-sales
+[2026-01-27 13:51:50] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-01-27 13:51:50] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-01-27 13:51:50] Request received: GLANG=ja GURL=inventory-dashboard/
+[2026-01-27 13:51:50] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-01-27 13:51:50] Adjusted REQUEST_URI to: /wp_6_9/inventory-dashboard/?view=view-sales
+[2026-01-27 13:51:50] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-01-27 13:51:50] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-01-27 12:51:50] Proxy execution finished
+[2026-01-27 12:51:51] Proxy execution finished
+[2026-01-27 13:51:55] Request received: GLANG=ru GURL=inventory-dashboard/
+[2026-01-27 13:51:55] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-01-27 13:51:55] Adjusted REQUEST_URI to: /wp_6_9/inventory-dashboard/?view=view-sales
+[2026-01-27 13:51:55] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-01-27 13:51:55] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-01-27 12:51:56] Proxy execution finished
+[2026-01-27 13:51:56] Request received: GLANG=ru GURL=inventory-dashboard/
+[2026-01-27 13:51:56] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-01-27 13:51:56] Adjusted REQUEST_URI to: /wp_6_9/inventory-dashboard/?view=view-sales
+[2026-01-27 13:51:56] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-01-27 13:51:56] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-01-27 13:51:56] Request received: GLANG=ru GURL=inventory-dashboard/
+[2026-01-27 13:51:56] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-01-27 13:51:56] Adjusted REQUEST_URI to: /wp_6_9/inventory-dashboard/?view=view-sales
+[2026-01-27 13:51:56] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-01-27 13:51:56] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-01-27 12:51:57] Proxy execution finished
+[2026-01-27 12:51:57] Proxy execution finished
+[2026-01-27 13:52:04] Request received: GLANG=fr GURL=inventory-dashboard/
+[2026-01-27 13:52:04] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-01-27 13:52:04] Adjusted REQUEST_URI to: /wp_6_9/inventory-dashboard/?view=view-sales
+[2026-01-27 13:52:04] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-01-27 13:52:04] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-01-27 12:52:04] Proxy execution finished
+[2026-01-27 13:52:05] Request received: GLANG=fr GURL=inventory-dashboard/
+[2026-01-27 13:52:05] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-01-27 13:52:05] Adjusted REQUEST_URI to: /wp_6_9/inventory-dashboard/?view=view-sales
+[2026-01-27 13:52:05] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-01-27 13:52:05] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-01-27 13:52:05] Request received: GLANG=fr GURL=inventory-dashboard/
+[2026-01-27 13:52:05] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-01-27 13:52:05] Adjusted REQUEST_URI to: /wp_6_9/inventory-dashboard/?view=view-sales
+[2026-01-27 13:52:05] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-01-27 13:52:05] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-01-27 12:52:05] Proxy execution finished
+[2026-01-27 12:52:05] Proxy execution finished
+[2026-01-27 13:52:10] Request received: GLANG=bn GURL=inventory-dashboard/
+[2026-01-27 13:52:10] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-01-27 13:52:10] Adjusted REQUEST_URI to: /wp_6_9/inventory-dashboard/?view=view-sales
+[2026-01-27 13:52:10] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-01-27 13:52:10] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-01-27 12:52:10] Proxy execution finished
+[2026-01-27 13:52:11] Request received: GLANG=bn GURL=inventory-dashboard/
+[2026-01-27 13:52:11] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-01-27 13:52:11] Adjusted REQUEST_URI to: /wp_6_9/inventory-dashboard/?view=view-sales
+[2026-01-27 13:52:11] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-01-27 13:52:11] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-01-27 13:52:11] Request received: GLANG=bn GURL=inventory-dashboard/
+[2026-01-27 13:52:11] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-01-27 13:52:11] Adjusted REQUEST_URI to: /wp_6_9/inventory-dashboard/?view=view-sales
+[2026-01-27 13:52:11] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-01-27 13:52:11] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-01-27 12:52:11] Proxy execution finished
+[2026-01-27 12:52:11] Proxy execution finished
+[2026-01-27 13:52:15] Request received: GLANG=ar GURL=inventory-dashboard/
+[2026-01-27 13:52:15] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-01-27 13:52:15] Adjusted REQUEST_URI to: /wp_6_9/inventory-dashboard/?view=view-sales
+[2026-01-27 13:52:15] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-01-27 13:52:15] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-01-27 12:52:15] Proxy execution finished
+[2026-01-27 13:52:16] Request received: GLANG=ar GURL=inventory-dashboard/
+[2026-01-27 13:52:16] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-01-27 13:52:16] Adjusted REQUEST_URI to: /wp_6_9/inventory-dashboard/?view=view-sales
+[2026-01-27 13:52:16] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-01-27 13:52:16] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-01-27 13:52:16] Request received: GLANG=ar GURL=inventory-dashboard/
+[2026-01-27 13:52:16] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-01-27 13:52:16] Adjusted REQUEST_URI to: /wp_6_9/inventory-dashboard/?view=view-sales
+[2026-01-27 13:52:16] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-01-27 13:52:16] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-01-27 12:52:16] Proxy execution finished
+[2026-01-27 12:52:16] Proxy execution finished
+[2026-01-27 13:52:29] Request received: GLANG=en GURL=inventory-dashboard/
+[2026-01-27 13:52:29] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-01-27 13:52:29] Adjusted REQUEST_URI to: /wp_6_9/inventory-dashboard/?view=view-sales
+[2026-01-27 13:52:29] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-01-27 13:52:29] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-01-27 12:52:29] Proxy execution finished
+[2026-01-27 14:00:41] Request received: GLANG=en GURL=inventory-dashboard/
+[2026-01-27 14:00:41] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-01-27 14:00:41] Adjusted REQUEST_URI to: /wp_6_9/inventory-dashboard/?view=view-sales
+[2026-01-27 14:00:41] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-01-27 14:00:41] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-01-27 13:00:42] Proxy execution finished
+[2026-01-27 14:00:47] Request received: GLANG=bn GURL=inventory-dashboard/
+[2026-01-27 14:00:47] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-01-27 14:00:47] Adjusted REQUEST_URI to: /wp_6_9/inventory-dashboard/?view=view-sales
+[2026-01-27 14:00:47] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-01-27 14:00:47] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-01-27 13:00:48] Proxy execution finished
+[2026-01-27 14:00:48] Request received: GLANG=bn GURL=inventory-dashboard/
+[2026-01-27 14:00:48] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-01-27 14:00:48] Adjusted REQUEST_URI to: /wp_6_9/inventory-dashboard/?view=view-sales
+[2026-01-27 14:00:48] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-01-27 14:00:48] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-01-27 14:00:48] Request received: GLANG=bn GURL=inventory-dashboard/
+[2026-01-27 14:00:48] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-01-27 14:00:48] Adjusted REQUEST_URI to: /wp_6_9/inventory-dashboard/?view=view-sales
+[2026-01-27 14:00:48] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-01-27 14:00:48] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-01-27 13:00:48] Proxy execution finished
+[2026-01-27 13:00:49] Proxy execution finished
+[2026-01-27 14:00:55] Request received: GLANG=bn GURL=inventory-dashboard/
+[2026-01-27 14:00:55] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-01-27 14:00:55] Adjusted REQUEST_URI to: /wp_6_9/inventory-dashboard/?view=view-sales
+[2026-01-27 14:00:55] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-01-27 14:00:55] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-01-27 13:00:55] Proxy execution finished
+[2026-01-27 14:00:56] Request received: GLANG=bn GURL=inventory-dashboard/
+[2026-01-27 14:00:56] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-01-27 14:00:56] Adjusted REQUEST_URI to: /wp_6_9/inventory-dashboard/?view=view-sales
+[2026-01-27 14:00:56] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-01-27 14:00:56] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-01-27 14:00:56] Request received: GLANG=bn GURL=inventory-dashboard/
+[2026-01-27 14:00:56] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-01-27 14:00:56] Adjusted REQUEST_URI to: /wp_6_9/inventory-dashboard/?view=view-sales
+[2026-01-27 14:00:56] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-01-27 14:00:56] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-01-27 13:00:56] Proxy execution finished
+[2026-01-27 13:00:56] Proxy execution finished
+[2026-01-27 14:01:00] Request received: GLANG=bn GURL=inventory-dashboard/
+[2026-01-27 14:01:00] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-01-27 14:01:00] Adjusted REQUEST_URI to: /wp_6_9/inventory-dashboard/?view=view-sales
+[2026-01-27 14:01:00] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-01-27 14:01:00] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-01-27 13:01:01] Proxy execution finished
+[2026-01-27 14:01:01] Request received: GLANG=bn GURL=inventory-dashboard/
+[2026-01-27 14:01:01] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-01-27 14:01:01] Adjusted REQUEST_URI to: /wp_6_9/inventory-dashboard/?view=view-sales
+[2026-01-27 14:01:01] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-01-27 14:01:01] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-01-27 14:01:01] Request received: GLANG=bn GURL=inventory-dashboard/
+[2026-01-27 14:01:01] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-01-27 14:01:01] Adjusted REQUEST_URI to: /wp_6_9/inventory-dashboard/?view=view-sales
+[2026-01-27 14:01:01] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-01-27 14:01:01] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-01-27 13:01:02] Proxy execution finished
+[2026-01-27 13:01:02] Proxy execution finished
+[2026-01-27 14:03:05] Request received: GLANG=ar GURL=
+[2026-01-27 14:03:05] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-01-27 14:03:05] Adjusted REQUEST_URI to: /wp_6_9/
+[2026-01-27 14:03:05] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-01-27 14:03:05] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-01-27 13:03:06] Proxy execution finished
+[2026-01-27 14:03:06] Request received: GLANG=ar GURL=
+[2026-01-27 14:03:06] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-01-27 14:03:06] Adjusted REQUEST_URI to: /wp_6_9/
+[2026-01-27 14:03:06] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-01-27 14:03:06] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-01-27 14:03:06] Request received: GLANG=ar GURL=
+[2026-01-27 14:03:06] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-01-27 14:03:06] Adjusted REQUEST_URI to: /wp_6_9/
+[2026-01-27 14:03:06] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-01-27 14:03:06] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-01-27 13:03:06] Proxy execution finished
+[2026-01-27 13:03:07] Proxy execution finished
+[2026-01-27 14:03:16] Request received: GLANG=bn GURL=
+[2026-01-27 14:03:16] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-01-27 14:03:16] Adjusted REQUEST_URI to: /wp_6_9/
+[2026-01-27 14:03:16] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-01-27 14:03:16] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-01-27 13:03:16] Proxy execution finished
+[2026-01-27 14:03:17] Request received: GLANG=bn GURL=
+[2026-01-27 14:03:17] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-01-27 14:03:17] Adjusted REQUEST_URI to: /wp_6_9/
+[2026-01-27 14:03:17] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-01-27 14:03:17] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-01-27 14:03:17] Request received: GLANG=bn GURL=
+[2026-01-27 14:03:17] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-01-27 14:03:17] Adjusted REQUEST_URI to: /wp_6_9/
+[2026-01-27 14:03:17] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-01-27 14:03:17] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-01-27 13:03:17] Proxy execution finished
+[2026-01-27 13:03:17] Proxy execution finished
+[2026-01-27 14:03:29] Request received: GLANG=de GURL=
+[2026-01-27 14:03:29] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-01-27 14:03:29] Adjusted REQUEST_URI to: /wp_6_9/
+[2026-01-27 14:03:29] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-01-27 14:03:29] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-01-27 13:03:30] Proxy execution finished
+[2026-01-27 14:03:30] Request received: GLANG=de GURL=
+[2026-01-27 14:03:30] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-01-27 14:03:30] Adjusted REQUEST_URI to: /wp_6_9/
+[2026-01-27 14:03:30] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-01-27 14:03:30] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-01-27 14:03:30] Request received: GLANG=de GURL=
+[2026-01-27 14:03:30] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-01-27 14:03:30] Adjusted REQUEST_URI to: /wp_6_9/
+[2026-01-27 14:03:30] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-01-27 14:03:30] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-01-27 13:03:31] Proxy execution finished
+[2026-01-27 13:03:31] Proxy execution finished
+[2026-01-27 14:03:40] Request received: GLANG=hi GURL=
+[2026-01-27 14:03:40] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-01-27 14:03:40] Adjusted REQUEST_URI to: /wp_6_9/
+[2026-01-27 14:03:40] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-01-27 14:03:40] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-01-27 13:03:41] Proxy execution finished
+[2026-01-27 14:03:41] Request received: GLANG=hi GURL=
+[2026-01-27 14:03:41] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-01-27 14:03:41] Adjusted REQUEST_URI to: /wp_6_9/
+[2026-01-27 14:03:41] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-01-27 14:03:41] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-01-27 14:03:41] Request received: GLANG=hi GURL=
+[2026-01-27 14:03:41] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-01-27 14:03:41] Adjusted REQUEST_URI to: /wp_6_9/
+[2026-01-27 14:03:41] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-01-27 14:03:41] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-01-27 13:03:41] Proxy execution finished
+[2026-01-27 13:03:42] Proxy execution finished
+[2026-01-27 14:03:44] Request received: GLANG=fr GURL=
+[2026-01-27 14:03:44] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-01-27 14:03:44] Adjusted REQUEST_URI to: /wp_6_9/
+[2026-01-27 14:03:44] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-01-27 14:03:44] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-01-27 13:03:44] Proxy execution finished
+[2026-01-27 14:03:45] Request received: GLANG=fr GURL=
+[2026-01-27 14:03:45] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-01-27 14:03:45] Adjusted REQUEST_URI to: /wp_6_9/
+[2026-01-27 14:03:45] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-01-27 14:03:45] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-01-27 14:03:45] Request received: GLANG=fr GURL=
+[2026-01-27 14:03:45] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-01-27 14:03:45] Adjusted REQUEST_URI to: /wp_6_9/
+[2026-01-27 14:03:45] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-01-27 14:03:45] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-01-27 13:03:45] Proxy execution finished
+[2026-01-27 13:03:45] Proxy execution finished
+[2026-01-27 14:03:52] Request received: GLANG=bn GURL=
+[2026-01-27 14:03:52] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-01-27 14:03:52] Adjusted REQUEST_URI to: /wp_6_9/
+[2026-01-27 14:03:52] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-01-27 14:03:52] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-01-27 13:03:53] Proxy execution finished
+[2026-01-27 14:03:53] Request received: GLANG=bn GURL=
+[2026-01-27 14:03:53] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-01-27 14:03:53] Adjusted REQUEST_URI to: /wp_6_9/
+[2026-01-27 14:03:53] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-01-27 14:03:53] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-01-27 14:03:53] Request received: GLANG=bn GURL=
+[2026-01-27 14:03:53] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-01-27 14:03:53] Adjusted REQUEST_URI to: /wp_6_9/
+[2026-01-27 14:03:53] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-01-27 14:03:53] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-01-27 13:03:54] Proxy execution finished
+[2026-01-27 13:03:54] Proxy execution finished
+[2026-01-27 14:04:00] Request received: GLANG=ar GURL=
+[2026-01-27 14:04:00] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-01-27 14:04:00] Adjusted REQUEST_URI to: /wp_6_9/
+[2026-01-27 14:04:00] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-01-27 14:04:00] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-01-27 13:04:00] Proxy execution finished
+[2026-01-27 14:04:00] Request received: GLANG=ar GURL=
+[2026-01-27 14:04:00] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-01-27 14:04:00] Adjusted REQUEST_URI to: /wp_6_9/
+[2026-01-27 14:04:00] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-01-27 14:04:00] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-01-27 14:04:00] Request received: GLANG=ar GURL=
+[2026-01-27 14:04:00] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-01-27 14:04:00] Adjusted REQUEST_URI to: /wp_6_9/
+[2026-01-27 14:04:00] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-01-27 14:04:00] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-01-27 13:04:01] Proxy execution finished
+[2026-01-27 13:04:01] Proxy execution finished
+[2026-01-27 14:04:14] Request received: GLANG=bn GURL=
+[2026-01-27 14:04:14] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-01-27 14:04:14] Adjusted REQUEST_URI to: /wp_6_9/
+[2026-01-27 14:04:14] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-01-27 14:04:14] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-01-27 13:04:15] Proxy execution finished
+[2026-01-27 14:04:15] Request received: GLANG=bn GURL=
+[2026-01-27 14:04:15] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-01-27 14:04:15] Adjusted REQUEST_URI to: /wp_6_9/
+[2026-01-27 14:04:15] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-01-27 14:04:15] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-01-27 14:04:15] Request received: GLANG=bn GURL=
+[2026-01-27 14:04:15] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-01-27 14:04:15] Adjusted REQUEST_URI to: /wp_6_9/
+[2026-01-27 14:04:15] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-01-27 14:04:15] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-01-27 13:04:16] Proxy execution finished
+[2026-01-27 13:04:16] Proxy execution finished
+[2026-01-27 14:04:37] Request received: GLANG=fr GURL=
+[2026-01-27 14:04:37] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-01-27 14:04:37] Adjusted REQUEST_URI to: /wp_6_9/
+[2026-01-27 14:04:37] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-01-27 14:04:37] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-01-27 13:04:38] Proxy execution finished
+[2026-01-27 14:04:38] Request received: GLANG=fr GURL=
+[2026-01-27 14:04:38] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-01-27 14:04:38] Adjusted REQUEST_URI to: /wp_6_9/
+[2026-01-27 14:04:38] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-01-27 14:04:38] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-01-27 14:04:38] Request received: GLANG=fr GURL=
+[2026-01-27 14:04:38] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-01-27 14:04:38] Adjusted REQUEST_URI to: /wp_6_9/
+[2026-01-27 14:04:38] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-01-27 14:04:38] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-01-27 13:04:39] Proxy execution finished
+[2026-01-27 13:04:39] Proxy execution finished
+[2026-01-27 14:04:46] Request received: GLANG=bn GURL=
+[2026-01-27 14:04:46] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-01-27 14:04:46] Adjusted REQUEST_URI to: /wp_6_9/
+[2026-01-27 14:04:46] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-01-27 14:04:46] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-01-27 13:04:46] Proxy execution finished
+[2026-01-27 14:04:47] Request received: GLANG=bn GURL=
+[2026-01-27 14:04:47] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-01-27 14:04:47] Adjusted REQUEST_URI to: /wp_6_9/
+[2026-01-27 14:04:47] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-01-27 14:04:47] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-01-27 14:04:47] Request received: GLANG=bn GURL=
+[2026-01-27 14:04:47] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-01-27 14:04:47] Adjusted REQUEST_URI to: /wp_6_9/
+[2026-01-27 14:04:47] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-01-27 14:04:47] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-01-27 13:04:47] Proxy execution finished
+[2026-01-27 13:04:47] Proxy execution finished
+[2026-01-28 05:57:50] Request received: GLANG=es GURL=
+[2026-01-28 05:57:50] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-01-28 05:57:50] Adjusted REQUEST_URI to: /wp_6_9/
+[2026-01-28 05:57:50] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-01-28 05:57:50] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-01-28 04:57:51] Proxy execution finished
+[2026-01-28 05:57:52] Request received: GLANG=es GURL=
+[2026-01-28 05:57:52] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-01-28 05:57:52] Adjusted REQUEST_URI to: /wp_6_9/
+[2026-01-28 05:57:52] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-01-28 05:57:52] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-01-28 04:57:53] Proxy execution finished
+[2026-01-28 07:19:16] Request received: GLANG=hi GURL=accounting/
+[2026-01-28 07:19:16] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-01-28 07:19:16] Adjusted REQUEST_URI to: /wp_6_9/accounting/
+[2026-01-28 07:19:16] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-01-28 07:19:16] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-01-28 06:19:17] Proxy execution finished
+[2026-01-28 07:19:18] Request received: GLANG=hi GURL=accounting/
+[2026-01-28 07:19:18] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-01-28 07:19:18] Adjusted REQUEST_URI to: /wp_6_9/accounting/
+[2026-01-28 07:19:18] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-01-28 07:19:18] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-01-28 06:19:18] Proxy execution finished
+[2026-01-28 07:19:39] Request received: GLANG=ar GURL=accounting/
+[2026-01-28 07:19:39] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-01-28 07:19:39] Adjusted REQUEST_URI to: /wp_6_9/accounting/
+[2026-01-28 07:19:39] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-01-28 07:19:39] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-01-28 06:19:40] Proxy execution finished
+[2026-01-28 07:19:40] Request received: GLANG=ar GURL=accounting/
+[2026-01-28 07:19:40] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-01-28 07:19:40] Adjusted REQUEST_URI to: /wp_6_9/accounting/
+[2026-01-28 07:19:40] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-01-28 07:19:40] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-01-28 06:19:41] Proxy execution finished
+[2026-01-28 07:19:45] Request received: GLANG=bn GURL=accounting/
+[2026-01-28 07:19:45] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-01-28 07:19:45] Adjusted REQUEST_URI to: /wp_6_9/accounting/
+[2026-01-28 07:19:45] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-01-28 07:19:45] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-01-28 06:19:46] Proxy execution finished
+[2026-01-28 07:19:46] Request received: GLANG=bn GURL=accounting/
+[2026-01-28 07:19:46] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-01-28 07:19:46] Adjusted REQUEST_URI to: /wp_6_9/accounting/
+[2026-01-28 07:19:46] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-01-28 07:19:46] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-01-28 06:19:47] Proxy execution finished
+[2026-01-28 07:28:52] Request received: GLANG=bn GURL=accounting/
+[2026-01-28 07:28:52] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-01-28 07:28:52] Adjusted REQUEST_URI to: /wp_6_9/accounting/
+[2026-01-28 07:28:52] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-01-28 07:28:52] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-01-28 06:28:52] Proxy execution finished
+[2026-01-28 07:28:53] Request received: GLANG=bn GURL=accounting/
+[2026-01-28 07:28:53] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-01-28 07:28:53] Adjusted REQUEST_URI to: /wp_6_9/accounting/
+[2026-01-28 07:28:53] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-01-28 07:28:53] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-01-28 07:28:53] Request received: GLANG=bn GURL=accounting/
+[2026-01-28 07:28:53] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-01-28 07:28:53] Adjusted REQUEST_URI to: /wp_6_9/accounting/
+[2026-01-28 07:28:53] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-01-28 07:28:53] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-01-28 06:28:54] Proxy execution finished
+[2026-01-28 06:28:54] Proxy execution finished
+[2026-01-28 07:28:55] Request received: GLANG=bn GURL=accounting/
+[2026-01-28 07:28:55] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-01-28 07:28:55] Adjusted REQUEST_URI to: /wp_6_9/accounting/
+[2026-01-28 07:28:55] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-01-28 07:28:55] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-01-28 06:28:55] Proxy execution finished
+[2026-01-28 07:28:57] Request received: GLANG=bn GURL=accounting/
+[2026-01-28 07:28:57] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-01-28 07:28:57] Adjusted REQUEST_URI to: /wp_6_9/accounting/
+[2026-01-28 07:28:57] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-01-28 07:28:57] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-01-28 06:28:57] Proxy execution finished
+[2026-01-28 07:49:25] Request received: GLANG=hi GURL=accounting/
+[2026-01-28 07:49:25] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-01-28 07:49:25] Adjusted REQUEST_URI to: /wp_6_9/accounting/
+[2026-01-28 07:49:25] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-01-28 07:49:25] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-01-28 06:49:26] Proxy execution finished
+[2026-01-28 07:49:26] Request received: GLANG=hi GURL=accounting/
+[2026-01-28 07:49:26] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-01-28 07:49:26] Adjusted REQUEST_URI to: /wp_6_9/accounting/
+[2026-01-28 07:49:26] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-01-28 07:49:26] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-01-28 06:49:27] Proxy execution finished
+[2026-01-28 07:49:39] Request received: GLANG=ar GURL=accounting/
+[2026-01-28 07:49:39] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-01-28 07:49:39] Adjusted REQUEST_URI to: /wp_6_9/accounting/
+[2026-01-28 07:49:39] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-01-28 07:49:39] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-01-28 06:49:39] Proxy execution finished
+[2026-01-28 07:49:40] Request received: GLANG=ar GURL=accounting/
+[2026-01-28 07:49:40] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-01-28 07:49:40] Adjusted REQUEST_URI to: /wp_6_9/accounting/
+[2026-01-28 07:49:40] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-01-28 07:49:40] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-01-28 06:49:41] Proxy execution finished
+[2026-01-28 07:49:55] Request received: GLANG=bn GURL=accounting/
+[2026-01-28 07:49:55] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-01-28 07:49:55] Adjusted REQUEST_URI to: /wp_6_9/accounting/
+[2026-01-28 07:49:55] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-01-28 07:49:55] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-01-28 06:49:55] Proxy execution finished
+[2026-01-28 07:49:56] Request received: GLANG=bn GURL=accounting/
+[2026-01-28 07:49:56] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-01-28 07:49:56] Adjusted REQUEST_URI to: /wp_6_9/accounting/
+[2026-01-28 07:49:56] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-01-28 07:49:56] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-01-28 06:49:56] Proxy execution finished
+[2026-01-28 07:52:47] Request received: GLANG=en GURL=accounting/
+[2026-01-28 07:52:47] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-01-28 07:52:47] Adjusted REQUEST_URI to: /wp_6_9/accounting/
+[2026-01-28 07:52:47] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-01-28 07:52:47] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-01-28 06:52:47] Proxy execution finished
+[2026-01-28 09:23:59] Request received: GLANG=en GURL=accounting/
+[2026-01-28 09:23:59] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-01-28 09:23:59] Adjusted REQUEST_URI to: /wp_6_9/accounting/
+[2026-01-28 09:23:59] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-01-28 09:23:59] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-01-28 08:23:59] Proxy execution finished
+[2026-01-28 09:24:02] Request received: GLANG=en GURL=accounting/
+[2026-01-28 09:24:02] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-01-28 09:24:02] Adjusted REQUEST_URI to: /wp_6_9/accounting/
+[2026-01-28 09:24:02] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-01-28 09:24:02] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-01-28 08:24:02] Proxy execution finished
+[2026-01-28 09:32:40] Request received: GLANG=en GURL=accounting/
+[2026-01-28 09:32:40] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-01-28 09:32:40] Adjusted REQUEST_URI to: /wp_6_9/accounting/
+[2026-01-28 09:32:40] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-01-28 09:32:40] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-01-28 08:32:40] Proxy execution finished
+[2026-01-28 09:32:54] Request received: GLANG=en GURL=accounting/
+[2026-01-28 09:32:54] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-01-28 09:32:54] Adjusted REQUEST_URI to: /wp_6_9/accounting/
+[2026-01-28 09:32:54] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-01-28 09:32:54] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-01-28 08:32:55] Proxy execution finished
+[2026-01-28 09:33:04] Request received: GLANG=en GURL=accounting/
+[2026-01-28 09:33:04] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-01-28 09:33:04] Adjusted REQUEST_URI to: /wp_6_9/accounting/
+[2026-01-28 09:33:04] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-01-28 09:33:04] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-01-28 08:33:05] Proxy execution finished
+[2026-01-28 09:33:51] Request received: GLANG=en GURL=accounting/
+[2026-01-28 09:33:51] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-01-28 09:33:51] Adjusted REQUEST_URI to: /wp_6_9/accounting/
+[2026-01-28 09:33:51] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-01-28 09:33:51] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-01-28 08:33:51] Proxy execution finished
+[2026-01-28 09:34:32] Request received: GLANG=en GURL=accounting/
+[2026-01-28 09:34:32] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-01-28 09:34:32] Adjusted REQUEST_URI to: /wp_6_9/accounting/
+[2026-01-28 09:34:32] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-01-28 09:34:32] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-01-28 08:34:33] Proxy execution finished
+[2026-01-28 09:34:40] Request received: GLANG=bn GURL=accounting/
+[2026-01-28 09:34:40] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-01-28 09:34:40] Adjusted REQUEST_URI to: /wp_6_9/accounting/
+[2026-01-28 09:34:40] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-01-28 09:34:40] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-01-28 08:34:40] Proxy execution finished
+[2026-01-28 09:34:41] Request received: GLANG=bn GURL=accounting/
+[2026-01-28 09:34:41] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-01-28 09:34:41] Adjusted REQUEST_URI to: /wp_6_9/accounting/
+[2026-01-28 09:34:41] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-01-28 09:34:41] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-01-28 08:34:42] Proxy execution finished
+[2026-01-28 09:35:03] Request received: GLANG=fr GURL=accounting/
+[2026-01-28 09:35:03] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-01-28 09:35:03] Adjusted REQUEST_URI to: /wp_6_9/accounting/
+[2026-01-28 09:35:03] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-01-28 09:35:03] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-01-28 08:35:04] Proxy execution finished
+[2026-01-28 09:35:05] Request received: GLANG=fr GURL=accounting/
+[2026-01-28 09:35:05] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-01-28 09:35:05] Adjusted REQUEST_URI to: /wp_6_9/accounting/
+[2026-01-28 09:35:05] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-01-28 09:35:05] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-01-28 08:35:05] Proxy execution finished
+[2026-01-28 09:35:20] Request received: GLANG=es GURL=accounting/
+[2026-01-28 09:35:20] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-01-28 09:35:20] Adjusted REQUEST_URI to: /wp_6_9/accounting/
+[2026-01-28 09:35:20] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-01-28 09:35:20] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-01-28 08:35:20] Proxy execution finished
+[2026-01-28 09:35:21] Request received: GLANG=es GURL=accounting/
+[2026-01-28 09:35:21] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-01-28 09:35:21] Adjusted REQUEST_URI to: /wp_6_9/accounting/
+[2026-01-28 09:35:21] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-01-28 09:35:21] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-01-28 08:35:22] Proxy execution finished
+[2026-01-28 09:35:32] Request received: GLANG=ar GURL=accounting/
+[2026-01-28 09:35:32] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-01-28 09:35:32] Adjusted REQUEST_URI to: /wp_6_9/accounting/
+[2026-01-28 09:35:32] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-01-28 09:35:32] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-01-28 08:35:33] Proxy execution finished
+[2026-01-28 09:35:34] Request received: GLANG=ar GURL=accounting/
+[2026-01-28 09:35:34] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-01-28 09:35:34] Adjusted REQUEST_URI to: /wp_6_9/accounting/
+[2026-01-28 09:35:34] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-01-28 09:35:34] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-01-28 08:35:34] Proxy execution finished
+[2026-01-28 09:35:42] Request received: GLANG=hi GURL=accounting/
+[2026-01-28 09:35:42] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-01-28 09:35:42] Adjusted REQUEST_URI to: /wp_6_9/accounting/
+[2026-01-28 09:35:42] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-01-28 09:35:42] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-01-28 08:35:43] Proxy execution finished
+[2026-01-28 09:35:44] Request received: GLANG=hi GURL=accounting/
+[2026-01-28 09:35:44] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-01-28 09:35:44] Adjusted REQUEST_URI to: /wp_6_9/accounting/
+[2026-01-28 09:35:44] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-01-28 09:35:44] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-01-28 08:35:44] Proxy execution finished
+[2026-01-28 09:36:07] Request received: GLANG=en GURL=accounting/
+[2026-01-28 09:36:07] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-01-28 09:36:07] Adjusted REQUEST_URI to: /wp_6_9/accounting/
+[2026-01-28 09:36:07] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-01-28 09:36:07] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-01-28 08:36:08] Proxy execution finished
+[2026-01-28 10:24:58] Request received: GLANG=bn GURL=accounting/
+[2026-01-28 10:24:58] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-01-28 10:24:58] Adjusted REQUEST_URI to: /wp_6_9/accounting/
+[2026-01-28 10:24:58] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-01-28 10:24:58] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-01-28 09:24:58] Proxy execution finished
+[2026-01-28 10:25:00] Request received: GLANG=bn GURL=accounting/
+[2026-01-28 10:25:00] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-01-28 10:25:00] Adjusted REQUEST_URI to: /wp_6_9/accounting/
+[2026-01-28 10:25:00] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-01-28 10:25:00] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-01-28 09:25:00] Proxy execution finished
+[2026-01-28 10:25:09] Request received: GLANG=es GURL=
+[2026-01-28 10:25:09] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-01-28 10:25:09] Adjusted REQUEST_URI to: /wp_6_9/
+[2026-01-28 10:25:09] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-01-28 10:25:09] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-01-28 09:25:10] Proxy execution finished
+[2026-01-28 10:25:10] Request received: GLANG=es GURL=
+[2026-01-28 10:25:10] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-01-28 10:25:10] Adjusted REQUEST_URI to: /wp_6_9/
+[2026-01-28 10:25:10] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-01-28 10:25:10] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-01-28 10:25:10] Request received: GLANG=es GURL=
+[2026-01-28 10:25:10] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-01-28 10:25:10] Adjusted REQUEST_URI to: /wp_6_9/
+[2026-01-28 10:25:10] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-01-28 10:25:10] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-01-28 09:25:11] Proxy execution finished
+[2026-01-28 09:25:11] Proxy execution finished
+[2026-01-28 10:25:13] Request received: GLANG=hi GURL=
+[2026-01-28 10:25:13] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-01-28 10:25:13] Adjusted REQUEST_URI to: /wp_6_9/
+[2026-01-28 10:25:13] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-01-28 10:25:13] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-01-28 09:25:13] Proxy execution finished
+[2026-01-28 10:25:14] Request received: GLANG=hi GURL=
+[2026-01-28 10:25:14] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-01-28 10:25:14] Adjusted REQUEST_URI to: /wp_6_9/
+[2026-01-28 10:25:14] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-01-28 10:25:14] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-01-28 10:25:14] Request received: GLANG=hi GURL=
+[2026-01-28 10:25:14] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-01-28 10:25:14] Adjusted REQUEST_URI to: /wp_6_9/
+[2026-01-28 10:25:14] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-01-28 10:25:14] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-01-28 09:25:14] Proxy execution finished
+[2026-01-28 09:25:14] Proxy execution finished
+[2026-01-28 10:25:16] Request received: GLANG=bn GURL=
+[2026-01-28 10:25:16] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-01-28 10:25:16] Adjusted REQUEST_URI to: /wp_6_9/
+[2026-01-28 10:25:16] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-01-28 10:25:16] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-01-28 09:25:17] Proxy execution finished
+[2026-01-28 10:25:17] Request received: GLANG=bn GURL=
+[2026-01-28 10:25:17] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-01-28 10:25:17] Adjusted REQUEST_URI to: /wp_6_9/
+[2026-01-28 10:25:17] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-01-28 10:25:17] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-01-28 10:25:17] Request received: GLANG=bn GURL=
+[2026-01-28 10:25:17] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-01-28 10:25:17] Adjusted REQUEST_URI to: /wp_6_9/
+[2026-01-28 10:25:17] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-01-28 10:25:17] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-01-28 09:25:17] Proxy execution finished
+[2026-01-28 09:25:18] Proxy execution finished
+[2026-01-28 10:25:37] Request received: GLANG=en GURL=accounting/
+[2026-01-28 10:25:37] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-01-28 10:25:37] Adjusted REQUEST_URI to: /wp_6_9/accounting/
+[2026-01-28 10:25:37] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-01-28 10:25:37] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-01-28 09:25:38] Proxy execution finished
+[2026-01-28 10:25:42] Request received: GLANG=en GURL=
+[2026-01-28 10:25:42] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-01-28 10:25:42] Adjusted REQUEST_URI to: /wp_6_9/
+[2026-01-28 10:25:42] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-01-28 10:25:42] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-01-28 09:25:42] Proxy execution finished
+[2026-01-28 10:34:09] Request received: GLANG=hi GURL=
+[2026-01-28 10:34:09] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-01-28 10:34:09] Adjusted REQUEST_URI to: /wp_6_9/
+[2026-01-28 10:34:09] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-01-28 10:34:09] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-01-28 09:34:09] Proxy execution finished
+[2026-01-28 10:34:10] Request received: GLANG=hi GURL=
+[2026-01-28 10:34:10] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-01-28 10:34:10] Adjusted REQUEST_URI to: /wp_6_9/
+[2026-01-28 10:34:10] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-01-28 10:34:10] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-01-28 10:34:10] Request received: GLANG=hi GURL=
+[2026-01-28 10:34:10] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-01-28 10:34:10] Adjusted REQUEST_URI to: /wp_6_9/
+[2026-01-28 10:34:10] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-01-28 10:34:10] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-01-28 09:34:10] Proxy execution finished
+[2026-01-28 09:34:10] Proxy execution finished
+[2026-01-28 10:34:14] Request received: GLANG=ar GURL=
+[2026-01-28 10:34:14] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-01-28 10:34:14] Adjusted REQUEST_URI to: /wp_6_9/
+[2026-01-28 10:34:14] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-01-28 10:34:14] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-01-28 09:34:14] Proxy execution finished
+[2026-01-28 10:34:15] Request received: GLANG=ar GURL=
+[2026-01-28 10:34:15] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-01-28 10:34:15] Adjusted REQUEST_URI to: /wp_6_9/
+[2026-01-28 10:34:15] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-01-28 10:34:15] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-01-28 10:34:15] Request received: GLANG=ar GURL=
+[2026-01-28 10:34:15] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-01-28 10:34:15] Adjusted REQUEST_URI to: /wp_6_9/
+[2026-01-28 10:34:15] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-01-28 10:34:15] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-01-28 09:34:15] Proxy execution finished
+[2026-01-28 09:34:15] Proxy execution finished
+[2026-01-28 10:34:18] Request received: GLANG=bn GURL=
+[2026-01-28 10:34:18] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-01-28 10:34:18] Adjusted REQUEST_URI to: /wp_6_9/
+[2026-01-28 10:34:18] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-01-28 10:34:18] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-01-28 09:34:18] Proxy execution finished
+[2026-01-28 10:34:19] Request received: GLANG=bn GURL=
+[2026-01-28 10:34:19] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-01-28 10:34:19] Adjusted REQUEST_URI to: /wp_6_9/
+[2026-01-28 10:34:19] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-01-28 10:34:19] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-01-28 10:34:19] Request received: GLANG=bn GURL=
+[2026-01-28 10:34:19] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-01-28 10:34:19] Adjusted REQUEST_URI to: /wp_6_9/
+[2026-01-28 10:34:19] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-01-28 10:34:19] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-01-28 09:34:19] Proxy execution finished
+[2026-01-28 09:34:19] Proxy execution finished
+[2026-01-28 10:51:57] Request received: GLANG=bn GURL=accounting/
+[2026-01-28 10:51:57] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-01-28 10:51:57] Adjusted REQUEST_URI to: /wp_6_9/accounting/
+[2026-01-28 10:51:57] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-01-28 10:51:57] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-01-28 09:51:57] Proxy execution finished
+[2026-01-28 10:51:58] Request received: GLANG=bn GURL=accounting/
+[2026-01-28 10:51:58] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-01-28 10:51:58] Adjusted REQUEST_URI to: /wp_6_9/accounting/
+[2026-01-28 10:51:58] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-01-28 10:51:58] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-01-28 09:51:59] Proxy execution finished
+[2026-01-28 10:52:01] Request received: GLANG=fr GURL=accounting/
+[2026-01-28 10:52:01] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-01-28 10:52:01] Adjusted REQUEST_URI to: /wp_6_9/accounting/
+[2026-01-28 10:52:01] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-01-28 10:52:01] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-01-28 09:52:02] Proxy execution finished
+[2026-01-28 10:52:02] Request received: GLANG=fr GURL=accounting/
+[2026-01-28 10:52:02] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-01-28 10:52:02] Adjusted REQUEST_URI to: /wp_6_9/accounting/
+[2026-01-28 10:52:02] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-01-28 10:52:02] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-01-28 09:52:03] Proxy execution finished
+[2026-01-28 10:52:05] Request received: GLANG=es GURL=accounting/
+[2026-01-28 10:52:05] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-01-28 10:52:05] Adjusted REQUEST_URI to: /wp_6_9/accounting/
+[2026-01-28 10:52:05] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-01-28 10:52:05] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-01-28 09:52:05] Proxy execution finished
+[2026-01-28 10:52:06] Request received: GLANG=es GURL=accounting/
+[2026-01-28 10:52:06] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-01-28 10:52:06] Adjusted REQUEST_URI to: /wp_6_9/accounting/
+[2026-01-28 10:52:06] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-01-28 10:52:06] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-01-28 09:52:07] Proxy execution finished
+[2026-01-28 10:52:09] Request received: GLANG=ar GURL=accounting/
+[2026-01-28 10:52:09] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-01-28 10:52:09] Adjusted REQUEST_URI to: /wp_6_9/accounting/
+[2026-01-28 10:52:09] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-01-28 10:52:09] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-01-28 09:52:09] Proxy execution finished
+[2026-01-28 10:52:10] Request received: GLANG=ar GURL=accounting/
+[2026-01-28 10:52:10] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-01-28 10:52:10] Adjusted REQUEST_URI to: /wp_6_9/accounting/
+[2026-01-28 10:52:10] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-01-28 10:52:10] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-01-28 09:52:11] Proxy execution finished
+[2026-01-28 10:52:12] Request received: GLANG=de GURL=accounting/
+[2026-01-28 10:52:12] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-01-28 10:52:12] Adjusted REQUEST_URI to: /wp_6_9/accounting/
+[2026-01-28 10:52:12] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-01-28 10:52:12] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-01-28 09:52:12] Proxy execution finished
+[2026-01-28 10:52:13] Request received: GLANG=de GURL=accounting/
+[2026-01-28 10:52:13] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-01-28 10:52:13] Adjusted REQUEST_URI to: /wp_6_9/accounting/
+[2026-01-28 10:52:13] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-01-28 10:52:13] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-01-28 09:52:14] Proxy execution finished
+[2026-01-28 10:52:15] Request received: GLANG=hi GURL=accounting/
+[2026-01-28 10:52:15] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-01-28 10:52:15] Adjusted REQUEST_URI to: /wp_6_9/accounting/
+[2026-01-28 10:52:15] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-01-28 10:52:15] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-01-28 09:52:16] Proxy execution finished
+[2026-01-28 10:52:17] Request received: GLANG=hi GURL=accounting/
+[2026-01-28 10:52:17] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-01-28 10:52:17] Adjusted REQUEST_URI to: /wp_6_9/accounting/
+[2026-01-28 10:52:17] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-01-28 10:52:17] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-01-28 09:52:17] Proxy execution finished
+[2026-01-28 11:11:05] Request received: GLANG=bn GURL=
+[2026-01-28 11:11:05] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-01-28 11:11:05] Adjusted REQUEST_URI to: /wp_6_9/
+[2026-01-28 11:11:05] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-01-28 11:11:05] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-01-28 10:11:06] Proxy execution finished
+[2026-01-28 11:11:06] Request received: GLANG=bn GURL=
+[2026-01-28 11:11:06] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-01-28 11:11:06] Adjusted REQUEST_URI to: /wp_6_9/
+[2026-01-28 11:11:06] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-01-28 11:11:06] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-01-28 11:11:06] Request received: GLANG=bn GURL=
+[2026-01-28 11:11:06] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-01-28 11:11:06] Adjusted REQUEST_URI to: /wp_6_9/
+[2026-01-28 11:11:06] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-01-28 11:11:06] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-01-28 10:11:07] Proxy execution finished
+[2026-01-28 10:11:07] Proxy execution finished
+[2026-01-28 11:11:50] Request received: GLANG=bn GURL=
+[2026-01-28 11:11:50] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-01-28 11:11:50] Adjusted REQUEST_URI to: /wp_6_9/
+[2026-01-28 11:11:50] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-01-28 11:11:50] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-01-28 10:11:51] Proxy execution finished
+[2026-01-28 11:11:51] Request received: GLANG=bn GURL=
+[2026-01-28 11:11:51] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-01-28 11:11:51] Adjusted REQUEST_URI to: /wp_6_9/
+[2026-01-28 11:11:51] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-01-28 11:11:51] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-01-28 11:11:51] Request received: GLANG=bn GURL=
+[2026-01-28 11:11:51] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-01-28 11:11:51] Adjusted REQUEST_URI to: /wp_6_9/
+[2026-01-28 11:11:51] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-01-28 11:11:51] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-01-28 10:11:52] Proxy execution finished
+[2026-01-28 10:11:52] Proxy execution finished
+[2026-01-28 11:12:04] Request received: GLANG=hi GURL=
+[2026-01-28 11:12:04] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-01-28 11:12:04] Adjusted REQUEST_URI to: /wp_6_9/
+[2026-01-28 11:12:04] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-01-28 11:12:04] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-01-28 10:12:04] Proxy execution finished
+[2026-01-28 11:12:05] Request received: GLANG=hi GURL=
+[2026-01-28 11:12:05] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-01-28 11:12:05] Adjusted REQUEST_URI to: /wp_6_9/
+[2026-01-28 11:12:05] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-01-28 11:12:05] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-01-28 11:12:05] Request received: GLANG=hi GURL=
+[2026-01-28 11:12:05] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-01-28 11:12:05] Adjusted REQUEST_URI to: /wp_6_9/
+[2026-01-28 11:12:05] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-01-28 11:12:05] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-01-28 10:12:05] Proxy execution finished
+[2026-01-28 10:12:05] Proxy execution finished
+[2026-01-28 11:12:16] Request received: GLANG=bn GURL=
+[2026-01-28 11:12:16] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-01-28 11:12:16] Adjusted REQUEST_URI to: /wp_6_9/
+[2026-01-28 11:12:16] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-01-28 11:12:16] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-01-28 10:12:17] Proxy execution finished
+[2026-01-28 11:12:17] Request received: GLANG=bn GURL=
+[2026-01-28 11:12:17] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-01-28 11:12:17] Adjusted REQUEST_URI to: /wp_6_9/
+[2026-01-28 11:12:17] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-01-28 11:12:17] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-01-28 11:12:17] Request received: GLANG=bn GURL=
+[2026-01-28 11:12:17] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-01-28 11:12:17] Adjusted REQUEST_URI to: /wp_6_9/
+[2026-01-28 11:12:17] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-01-28 11:12:17] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-01-28 10:12:18] Proxy execution finished
+[2026-01-28 10:12:18] Proxy execution finished
+[2026-01-28 11:12:33] Request received: GLANG=bn GURL=
+[2026-01-28 11:12:33] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-01-28 11:12:33] Adjusted REQUEST_URI to: /wp_6_9/
+[2026-01-28 11:12:33] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-01-28 11:12:33] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-01-28 10:12:34] Proxy execution finished
+[2026-01-28 11:12:34] Request received: GLANG=bn GURL=
+[2026-01-28 11:12:34] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-01-28 11:12:34] Adjusted REQUEST_URI to: /wp_6_9/
+[2026-01-28 11:12:34] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-01-28 11:12:34] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-01-28 11:12:34] Request received: GLANG=bn GURL=
+[2026-01-28 11:12:34] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-01-28 11:12:34] Adjusted REQUEST_URI to: /wp_6_9/
+[2026-01-28 11:12:34] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-01-28 11:12:34] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-01-28 10:12:35] Proxy execution finished
+[2026-01-28 10:12:35] Proxy execution finished
+[2026-01-28 11:12:35] Request received: GLANG=bn GURL=
+[2026-01-28 11:12:35] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-01-28 11:12:35] Adjusted REQUEST_URI to: /wp_6_9/
+[2026-01-28 11:12:35] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-01-28 11:12:35] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-01-28 10:12:35] Proxy execution finished
+[2026-01-28 11:12:36] Request received: GLANG=bn GURL=
+[2026-01-28 11:12:36] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-01-28 11:12:36] Adjusted REQUEST_URI to: /wp_6_9/
+[2026-01-28 11:12:36] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-01-28 11:12:36] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-01-28 10:12:37] Proxy execution finished
+[2026-01-28 11:13:38] Request received: GLANG=bn GURL=
+[2026-01-28 11:13:38] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-01-28 11:13:38] Adjusted REQUEST_URI to: /wp_6_9/
+[2026-01-28 11:13:38] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-01-28 11:13:38] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-01-28 10:13:39] Proxy execution finished
+[2026-01-28 11:13:39] Request received: GLANG=bn GURL=
+[2026-01-28 11:13:39] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-01-28 11:13:39] Adjusted REQUEST_URI to: /wp_6_9/
+[2026-01-28 11:13:39] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-01-28 11:13:39] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-01-28 11:13:39] Request received: GLANG=bn GURL=
+[2026-01-28 11:13:39] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-01-28 11:13:39] Adjusted REQUEST_URI to: /wp_6_9/
+[2026-01-28 11:13:39] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-01-28 11:13:39] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-01-28 10:13:40] Proxy execution finished
+[2026-01-28 10:13:40] Proxy execution finished
+[2026-01-28 11:13:40] Request received: GLANG=bn GURL=
+[2026-01-28 11:13:40] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-01-28 11:13:40] Adjusted REQUEST_URI to: /wp_6_9/
+[2026-01-28 11:13:40] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-01-28 11:13:40] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-01-28 11:13:40] Request received: GLANG=bn GURL=
+[2026-01-28 11:13:40] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-01-28 11:13:40] Adjusted REQUEST_URI to: /wp_6_9/
+[2026-01-28 11:13:40] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-01-28 11:13:40] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-01-28 10:13:40] Proxy execution finished
+[2026-01-28 11:13:40] Request received: GLANG=bn GURL=
+[2026-01-28 11:13:40] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-01-28 11:13:40] Adjusted REQUEST_URI to: /wp_6_9/
+[2026-01-28 11:13:40] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-01-28 11:13:40] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-01-28 10:13:41] Proxy execution finished
+[2026-01-28 10:13:41] Proxy execution finished
+[2026-01-28 11:13:41] Request received: GLANG=bn GURL=
+[2026-01-28 11:13:41] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-01-28 11:13:41] Adjusted REQUEST_URI to: /wp_6_9/
+[2026-01-28 11:13:41] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-01-28 11:13:41] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-01-28 11:13:41] Request received: GLANG=bn GURL=
+[2026-01-28 11:13:41] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-01-28 11:13:41] Adjusted REQUEST_URI to: /wp_6_9/
+[2026-01-28 11:13:41] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-01-28 11:13:41] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-01-28 10:13:42] Proxy execution finished
+[2026-01-28 10:13:42] Proxy execution finished
+[2026-01-28 11:14:05] Request received: GLANG=es GURL=
+[2026-01-28 11:14:05] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-01-28 11:14:05] Adjusted REQUEST_URI to: /wp_6_9/
+[2026-01-28 11:14:05] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-01-28 11:14:05] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-01-28 10:14:05] Proxy execution finished
+[2026-01-28 11:14:05] Request received: GLANG=es GURL=
+[2026-01-28 11:14:05] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-01-28 11:14:05] Adjusted REQUEST_URI to: /wp_6_9/
+[2026-01-28 11:14:05] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-01-28 11:14:05] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-01-28 11:14:05] Request received: GLANG=es GURL=
+[2026-01-28 11:14:05] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-01-28 11:14:05] Adjusted REQUEST_URI to: /wp_6_9/
+[2026-01-28 11:14:05] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-01-28 11:14:05] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-01-28 10:14:06] Proxy execution finished
+[2026-01-28 10:14:06] Proxy execution finished
+[2026-01-28 11:14:10] Request received: GLANG=ar GURL=
+[2026-01-28 11:14:10] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-01-28 11:14:10] Adjusted REQUEST_URI to: /wp_6_9/
+[2026-01-28 11:14:10] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-01-28 11:14:10] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-01-28 10:14:10] Proxy execution finished
+[2026-01-28 11:14:10] Request received: GLANG=ar GURL=
+[2026-01-28 11:14:10] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-01-28 11:14:10] Adjusted REQUEST_URI to: /wp_6_9/
+[2026-01-28 11:14:10] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-01-28 11:14:10] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-01-28 11:14:10] Request received: GLANG=ar GURL=
+[2026-01-28 11:14:10] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-01-28 11:14:10] Adjusted REQUEST_URI to: /wp_6_9/
+[2026-01-28 11:14:10] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-01-28 11:14:10] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-01-28 10:14:11] Proxy execution finished
+[2026-01-28 10:14:11] Proxy execution finished
+[2026-01-28 11:14:19] Request received: GLANG=bn GURL=
+[2026-01-28 11:14:19] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-01-28 11:14:19] Adjusted REQUEST_URI to: /wp_6_9/
+[2026-01-28 11:14:19] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-01-28 11:14:19] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-01-28 10:14:20] Proxy execution finished
+[2026-01-28 11:14:20] Request received: GLANG=bn GURL=
+[2026-01-28 11:14:20] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-01-28 11:14:20] Adjusted REQUEST_URI to: /wp_6_9/
+[2026-01-28 11:14:20] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-01-28 11:14:20] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-01-28 11:14:20] Request received: GLANG=bn GURL=
+[2026-01-28 11:14:20] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-01-28 11:14:20] Adjusted REQUEST_URI to: /wp_6_9/
+[2026-01-28 11:14:20] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-01-28 11:14:20] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-01-28 10:14:21] Proxy execution finished
+[2026-01-28 10:14:21] Proxy execution finished
+[2026-01-28 11:24:45] Request received: GLANG=bn GURL=
+[2026-01-28 11:24:45] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-01-28 11:24:45] Adjusted REQUEST_URI to: /
+[2026-01-28 11:24:45] Mimicking SCRIPT_NAME: /index.php
+[2026-01-28 11:24:45] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-01-28 10:24:45] Proxy execution finished
+[2026-01-28 11:24:46] Request received: GLANG=bn GURL=
+[2026-01-28 11:24:46] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-01-28 11:24:46] Adjusted REQUEST_URI to: /
+[2026-01-28 11:24:46] Mimicking SCRIPT_NAME: /index.php
+[2026-01-28 11:24:46] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-01-28 11:24:46] Request received: GLANG=bn GURL=
+[2026-01-28 11:24:46] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-01-28 11:24:46] Adjusted REQUEST_URI to: /
+[2026-01-28 11:24:46] Mimicking SCRIPT_NAME: /index.php
+[2026-01-28 11:24:46] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-01-28 10:24:46] Proxy execution finished
+[2026-01-28 10:24:46] Proxy execution finished
+[2026-01-28 11:24:56] Request received: GLANG=bn GURL=
+[2026-01-28 11:24:56] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-01-28 11:24:56] Adjusted REQUEST_URI to: /
+[2026-01-28 11:24:56] Mimicking SCRIPT_NAME: /index.php
+[2026-01-28 11:24:56] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-01-28 10:24:56] Proxy execution finished
+[2026-01-28 11:24:57] Request received: GLANG=bn GURL=
+[2026-01-28 11:24:57] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-01-28 11:24:57] Adjusted REQUEST_URI to: /
+[2026-01-28 11:24:57] Mimicking SCRIPT_NAME: /index.php
+[2026-01-28 11:24:57] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-01-28 11:24:57] Request received: GLANG=bn GURL=
+[2026-01-28 11:24:57] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-01-28 11:24:57] Adjusted REQUEST_URI to: /
+[2026-01-28 11:24:57] Mimicking SCRIPT_NAME: /index.php
+[2026-01-28 11:24:57] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-01-28 10:24:57] Proxy execution finished
+[2026-01-28 10:24:57] Proxy execution finished
+[2026-01-28 11:25:17] Request received: GLANG=bn GURL=
+[2026-01-28 11:25:17] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-01-28 11:25:17] Adjusted REQUEST_URI to: /wp_6_9/
+[2026-01-28 11:25:17] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-01-28 11:25:17] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-01-28 10:25:17] Proxy execution finished
+[2026-01-28 11:25:24] Request received: GLANG=bn GURL=
+[2026-01-28 11:25:24] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-01-28 11:25:24] Adjusted REQUEST_URI to: /wp_6_9/
+[2026-01-28 11:25:24] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-01-28 11:25:24] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-01-28 10:25:24] Proxy execution finished
+[2026-01-28 11:25:25] Request received: GLANG=bn GURL=
+[2026-01-28 11:25:25] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-01-28 11:25:25] Adjusted REQUEST_URI to: /wp_6_9/
+[2026-01-28 11:25:25] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-01-28 11:25:25] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-01-28 11:25:25] Request received: GLANG=bn GURL=
+[2026-01-28 11:25:25] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-01-28 11:25:25] Adjusted REQUEST_URI to: /wp_6_9/
+[2026-01-28 11:25:25] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-01-28 11:25:25] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-01-28 10:25:25] Proxy execution finished
+[2026-01-28 10:25:25] Proxy execution finished
+[2026-01-28 11:25:29] Request received: GLANG=fr GURL=
+[2026-01-28 11:25:29] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-01-28 11:25:29] Adjusted REQUEST_URI to: /wp_6_9/
+[2026-01-28 11:25:29] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-01-28 11:25:29] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-01-28 10:25:29] Proxy execution finished
+[2026-01-28 11:25:29] Request received: GLANG=fr GURL=
+[2026-01-28 11:25:29] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-01-28 11:25:29] Adjusted REQUEST_URI to: /wp_6_9/
+[2026-01-28 11:25:29] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-01-28 11:25:29] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-01-28 11:25:29] Request received: GLANG=fr GURL=
+[2026-01-28 11:25:29] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-01-28 11:25:29] Adjusted REQUEST_URI to: /wp_6_9/
+[2026-01-28 11:25:29] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-01-28 11:25:29] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-01-28 10:25:30] Proxy execution finished
+[2026-01-28 10:25:30] Proxy execution finished
+[2026-01-28 11:25:34] Request received: GLANG=ar GURL=
+[2026-01-28 11:25:34] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-01-28 11:25:34] Adjusted REQUEST_URI to: /wp_6_9/
+[2026-01-28 11:25:34] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-01-28 11:25:34] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-01-28 10:25:35] Proxy execution finished
+[2026-01-28 11:25:35] Request received: GLANG=ar GURL=
+[2026-01-28 11:25:35] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-01-28 11:25:35] Adjusted REQUEST_URI to: /wp_6_9/
+[2026-01-28 11:25:35] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-01-28 11:25:35] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-01-28 11:25:35] Request received: GLANG=ar GURL=
+[2026-01-28 11:25:35] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-01-28 11:25:35] Adjusted REQUEST_URI to: /wp_6_9/
+[2026-01-28 11:25:35] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-01-28 11:25:35] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-01-28 10:25:36] Proxy execution finished
+[2026-01-28 10:25:36] Proxy execution finished
+[2026-01-28 11:25:41] Request received: GLANG=bn GURL=
+[2026-01-28 11:25:41] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-01-28 11:25:41] Adjusted REQUEST_URI to: /wp_6_9/
+[2026-01-28 11:25:41] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-01-28 11:25:41] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-01-28 10:25:41] Proxy execution finished
+[2026-01-28 11:25:42] Request received: GLANG=bn GURL=
+[2026-01-28 11:25:42] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-01-28 11:25:42] Adjusted REQUEST_URI to: /wp_6_9/
+[2026-01-28 11:25:42] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-01-28 11:25:42] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-01-28 11:25:42] Request received: GLANG=bn GURL=
+[2026-01-28 11:25:42] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-01-28 11:25:42] Adjusted REQUEST_URI to: /wp_6_9/
+[2026-01-28 11:25:42] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-01-28 11:25:42] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-01-28 10:25:42] Proxy execution finished
+[2026-01-28 10:25:42] Proxy execution finished
+[2026-01-28 11:25:58] Request received: GLANG=bn GURL=accounting/
+[2026-01-28 11:25:58] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-01-28 11:25:58] Adjusted REQUEST_URI to: /wp_6_9/accounting/
+[2026-01-28 11:25:58] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-01-28 11:25:58] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-01-28 10:25:58] Proxy execution finished
+[2026-01-28 11:25:59] Request received: GLANG=bn GURL=accounting/
+[2026-01-28 11:25:59] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-01-28 11:25:59] Adjusted REQUEST_URI to: /wp_6_9/accounting/
+[2026-01-28 11:25:59] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-01-28 11:25:59] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-01-28 10:26:00] Proxy execution finished
+[2026-01-28 11:26:01] Request received: GLANG=fr GURL=accounting/
+[2026-01-28 11:26:01] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-01-28 11:26:01] Adjusted REQUEST_URI to: /wp_6_9/accounting/
+[2026-01-28 11:26:01] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-01-28 11:26:01] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-01-28 10:26:02] Proxy execution finished
+[2026-01-28 11:26:02] Request received: GLANG=fr GURL=accounting/
+[2026-01-28 11:26:02] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-01-28 11:26:02] Adjusted REQUEST_URI to: /wp_6_9/accounting/
+[2026-01-28 11:26:02] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-01-28 11:26:02] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-01-28 10:26:03] Proxy execution finished
+[2026-01-28 11:26:05] Request received: GLANG=bn GURL=accounting/
+[2026-01-28 11:26:05] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-01-28 11:26:05] Adjusted REQUEST_URI to: /wp_6_9/accounting/
+[2026-01-28 11:26:05] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-01-28 11:26:05] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-01-28 10:26:06] Proxy execution finished
+[2026-01-28 11:26:07] Request received: GLANG=bn GURL=accounting/
+[2026-01-28 11:26:07] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-01-28 11:26:07] Adjusted REQUEST_URI to: /wp_6_9/accounting/
+[2026-01-28 11:26:07] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-01-28 11:26:07] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-01-28 10:26:07] Proxy execution finished
+[2026-01-28 11:26:22] Request received: GLANG=zh-CN GURL=accounting/
+[2026-01-28 11:26:22] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-01-28 11:26:22] Adjusted REQUEST_URI to: /wp_6_9/accounting/
+[2026-01-28 11:26:22] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-01-28 11:26:22] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-01-28 10:26:22] Proxy execution finished
+[2026-01-28 11:26:23] Request received: GLANG=zh-CN GURL=accounting/
+[2026-01-28 11:26:23] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-01-28 11:26:23] Adjusted REQUEST_URI to: /wp_6_9/accounting/
+[2026-01-28 11:26:23] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-01-28 11:26:23] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-01-28 10:26:23] Proxy execution finished
+[2026-01-28 11:36:42] Request received: GLANG=fr GURL=accounting/
+[2026-01-28 11:36:42] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-01-28 11:36:42] Adjusted REQUEST_URI to: /wp_6_9/accounting/
+[2026-01-28 11:36:42] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-01-28 11:36:42] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-01-28 10:36:42] Proxy execution finished
+[2026-01-28 11:36:43] Request received: GLANG=fr GURL=accounting/
+[2026-01-28 11:36:43] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-01-28 11:36:43] Adjusted REQUEST_URI to: /wp_6_9/accounting/
+[2026-01-28 11:36:43] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-01-28 11:36:43] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-01-28 10:36:44] Proxy execution finished
+[2026-01-28 11:36:47] Request received: GLANG=bn GURL=accounting/
+[2026-01-28 11:36:47] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-01-28 11:36:47] Adjusted REQUEST_URI to: /wp_6_9/accounting/
+[2026-01-28 11:36:47] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-01-28 11:36:47] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-01-28 10:36:47] Proxy execution finished
+[2026-01-28 11:36:48] Request received: GLANG=bn GURL=accounting/
+[2026-01-28 11:36:48] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-01-28 11:36:48] Adjusted REQUEST_URI to: /wp_6_9/accounting/
+[2026-01-28 11:36:48] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-01-28 11:36:48] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-01-28 10:36:48] Proxy execution finished
+[2026-01-28 11:55:39] Request received: GLANG=ar GURL=accounting/
+[2026-01-28 11:55:39] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-01-28 11:55:39] Adjusted REQUEST_URI to: /wp_6_9/accounting/
+[2026-01-28 11:55:39] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-01-28 11:55:39] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-01-28 10:55:39] Proxy execution finished
+[2026-01-28 11:55:40] Request received: GLANG=ar GURL=accounting/
+[2026-01-28 11:55:40] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-01-28 11:55:40] Adjusted REQUEST_URI to: /wp_6_9/accounting/
+[2026-01-28 11:55:40] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-01-28 11:55:40] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-01-28 10:55:41] Proxy execution finished
+[2026-01-28 11:55:49] Request received: GLANG=bn GURL=accounting/
+[2026-01-28 11:55:49] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-01-28 11:55:49] Adjusted REQUEST_URI to: /wp_6_9/accounting/
+[2026-01-28 11:55:49] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-01-28 11:55:49] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-01-28 10:55:49] Proxy execution finished
+[2026-01-28 11:55:50] Request received: GLANG=bn GURL=accounting/
+[2026-01-28 11:55:50] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-01-28 11:55:50] Adjusted REQUEST_URI to: /wp_6_9/accounting/
+[2026-01-28 11:55:50] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-01-28 11:55:50] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-01-28 10:55:51] Proxy execution finished
+[2026-01-28 12:03:21] Request received: GLANG=bn GURL=accounting/
+[2026-01-28 12:03:21] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-01-28 12:03:21] Adjusted REQUEST_URI to: /wp_6_9/accounting/
+[2026-01-28 12:03:21] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-01-28 12:03:21] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-01-28 11:03:22] Proxy execution finished
+[2026-01-28 12:03:23] Request received: GLANG=bn GURL=accounting/
+[2026-01-28 12:03:23] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-01-28 12:03:23] Adjusted REQUEST_URI to: /wp_6_9/accounting/
+[2026-01-28 12:03:23] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-01-28 12:03:23] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-01-28 11:03:24] Proxy execution finished
+[2026-01-28 12:03:27] Request received: GLANG=th GURL=accounting/
+[2026-01-28 12:03:27] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-01-28 12:03:27] Adjusted REQUEST_URI to: /wp_6_9/accounting/
+[2026-01-28 12:03:27] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-01-28 12:03:27] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-01-28 11:03:28] Proxy execution finished
+[2026-01-28 12:03:29] Request received: GLANG=th GURL=accounting/
+[2026-01-28 12:03:29] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-01-28 12:03:29] Adjusted REQUEST_URI to: /wp_6_9/accounting/
+[2026-01-28 12:03:29] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-01-28 12:03:29] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-01-28 11:03:29] Proxy execution finished
+[2026-01-28 12:03:37] Request received: GLANG=sl GURL=accounting/
+[2026-01-28 12:03:37] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-01-28 12:03:37] Adjusted REQUEST_URI to: /wp_6_9/accounting/
+[2026-01-28 12:03:37] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-01-28 12:03:37] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-01-28 11:03:38] Proxy execution finished
+[2026-01-28 12:03:39] Request received: GLANG=sl GURL=accounting/
+[2026-01-28 12:03:39] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-01-28 12:03:39] Adjusted REQUEST_URI to: /wp_6_9/accounting/
+[2026-01-28 12:03:39] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-01-28 12:03:39] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-01-28 11:03:39] Proxy execution finished
+[2026-01-28 12:03:44] Request received: GLANG=vi GURL=accounting/
+[2026-01-28 12:03:44] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-01-28 12:03:44] Adjusted REQUEST_URI to: /wp_6_9/accounting/
+[2026-01-28 12:03:44] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-01-28 12:03:44] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-01-28 11:03:44] Proxy execution finished
+[2026-01-28 12:03:45] Request received: GLANG=vi GURL=accounting/
+[2026-01-28 12:03:45] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-01-28 12:03:45] Adjusted REQUEST_URI to: /wp_6_9/accounting/
+[2026-01-28 12:03:45] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-01-28 12:03:45] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-01-28 11:03:46] Proxy execution finished
+[2026-01-28 12:03:50] Request received: GLANG=gu GURL=accounting/
+[2026-01-28 12:03:50] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-01-28 12:03:50] Adjusted REQUEST_URI to: /wp_6_9/accounting/
+[2026-01-28 12:03:50] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-01-28 12:03:50] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-01-28 11:03:51] Proxy execution finished
+[2026-01-28 12:03:51] Request received: GLANG=gu GURL=accounting/
+[2026-01-28 12:03:51] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-01-28 12:03:51] Adjusted REQUEST_URI to: /wp_6_9/accounting/
+[2026-01-28 12:03:51] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-01-28 12:03:51] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-01-28 11:03:52] Proxy execution finished
+[2026-01-28 12:04:01] Request received: GLANG=mg GURL=accounting/
+[2026-01-28 12:04:01] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-01-28 12:04:01] Adjusted REQUEST_URI to: /wp_6_9/accounting/
+[2026-01-28 12:04:01] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-01-28 12:04:01] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-01-28 11:04:01] Proxy execution finished
+[2026-01-28 12:04:02] Request received: GLANG=mg GURL=accounting/
+[2026-01-28 12:04:02] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-01-28 12:04:02] Adjusted REQUEST_URI to: /wp_6_9/accounting/
+[2026-01-28 12:04:02] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-01-28 12:04:02] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-01-28 11:04:03] Proxy execution finished
+[2026-01-28 12:04:06] Request received: GLANG=ar GURL=accounting/
+[2026-01-28 12:04:06] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-01-28 12:04:06] Adjusted REQUEST_URI to: /wp_6_9/accounting/
+[2026-01-28 12:04:06] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-01-28 12:04:06] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-01-28 11:04:07] Proxy execution finished
+[2026-01-28 12:04:08] Request received: GLANG=ar GURL=accounting/
+[2026-01-28 12:04:08] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-01-28 12:04:08] Adjusted REQUEST_URI to: /wp_6_9/accounting/
+[2026-01-28 12:04:08] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-01-28 12:04:08] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-01-28 11:04:09] Proxy execution finished
+[2026-01-28 12:04:14] Request received: GLANG=bn GURL=accounting/
+[2026-01-28 12:04:14] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-01-28 12:04:14] Adjusted REQUEST_URI to: /wp_6_9/accounting/
+[2026-01-28 12:04:14] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-01-28 12:04:14] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-01-28 11:04:15] Proxy execution finished
+[2026-01-28 12:04:15] Request received: GLANG=bn GURL=accounting/
+[2026-01-28 12:04:15] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-01-28 12:04:15] Adjusted REQUEST_URI to: /wp_6_9/accounting/
+[2026-01-28 12:04:15] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-01-28 12:04:15] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-01-28 11:04:16] Proxy execution finished
+[2026-01-28 12:19:33] Request received: GLANG=mr GURL=accounting/
+[2026-01-28 12:19:33] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-01-28 12:19:33] Adjusted REQUEST_URI to: /wp_6_9/accounting/
+[2026-01-28 12:19:33] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-01-28 12:19:33] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-01-28 11:19:33] Proxy execution finished
+[2026-01-28 12:19:34] Request received: GLANG=mr GURL=accounting/
+[2026-01-28 12:19:34] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-01-28 12:19:34] Adjusted REQUEST_URI to: /wp_6_9/accounting/
+[2026-01-28 12:19:34] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-01-28 12:19:34] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-01-28 11:19:34] Proxy execution finished
+[2026-01-28 12:19:36] Request received: GLANG=mr GURL=accounting/
+[2026-01-28 12:19:36] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-01-28 12:19:36] Adjusted REQUEST_URI to: /wp_6_9/accounting/
+[2026-01-28 12:19:36] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-01-28 12:19:36] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-01-28 11:19:37] Proxy execution finished
+[2026-01-28 12:19:39] Request received: GLANG=mr GURL=accounting/
+[2026-01-28 12:19:39] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-01-28 12:19:39] Adjusted REQUEST_URI to: /wp_6_9/accounting/
+[2026-01-28 12:19:39] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-01-28 12:19:39] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-01-28 11:19:39] Proxy execution finished
+[2026-01-28 12:20:16] Request received: GLANG=en GURL=accounting/
+[2026-01-28 12:20:16] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-01-28 12:20:16] Adjusted REQUEST_URI to: /wp_6_9/accounting/
+[2026-01-28 12:20:16] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-01-28 12:20:16] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-01-28 11:20:16] Proxy execution finished
+[2026-01-28 12:20:59] Request received: GLANG=en GURL=accounting/
+[2026-01-28 12:20:59] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-01-28 12:20:59] Adjusted REQUEST_URI to: /wp_6_9/accounting/
+[2026-01-28 12:20:59] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-01-28 12:20:59] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-01-28 11:21:00] Proxy execution finished
+[2026-01-28 12:21:04] Request received: GLANG=en GURL=accounting/
+[2026-01-28 12:21:04] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-01-28 12:21:04] Adjusted REQUEST_URI to: /wp_6_9/accounting/
+[2026-01-28 12:21:04] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-01-28 12:21:04] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-01-28 11:21:05] Proxy execution finished
+[2026-01-29 10:49:19] Request received: GLANG=bn GURL=
+[2026-01-29 10:49:19] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-01-29 10:49:19] Adjusted REQUEST_URI to: /wp_6_9/
+[2026-01-29 10:49:19] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-01-29 10:49:19] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-01-29 09:49:21] Proxy execution finished
+[2026-01-29 10:49:21] Request received: GLANG=bn GURL=
+[2026-01-29 10:49:21] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-01-29 10:49:21] Adjusted REQUEST_URI to: /wp_6_9/
+[2026-01-29 10:49:21] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-01-29 10:49:21] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-01-29 09:49:22] Proxy execution finished
+[2026-01-29 10:49:22] Request received: GLANG=bn GURL=
+[2026-01-29 10:49:22] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-01-29 10:49:22] Adjusted REQUEST_URI to: /wp_6_9/
+[2026-01-29 10:49:22] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-01-29 10:49:22] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-01-29 09:49:23] Proxy execution finished
+[2026-01-29 10:49:23] Request received: GLANG=bn GURL=
+[2026-01-29 10:49:23] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-01-29 10:49:23] Adjusted REQUEST_URI to: /wp_6_9/
+[2026-01-29 10:49:23] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-01-29 10:49:23] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-01-29 09:49:24] Proxy execution finished
+[2026-01-29 10:49:24] Request received: GLANG=bn GURL=
+[2026-01-29 10:49:24] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-01-29 10:49:24] Adjusted REQUEST_URI to: /wp_6_9/
+[2026-01-29 10:49:24] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-01-29 10:49:24] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-01-29 09:49:24] Proxy execution finished
+[2026-02-02 14:23:31] Request received: GLANG=bn GURL=accounting/
+[2026-02-02 14:23:31] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-02-02 14:23:31] Adjusted REQUEST_URI to: /wp_6_9/accounting/
+[2026-02-02 14:23:31] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-02-02 14:23:31] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-02-02 13:23:32] Proxy execution finished
+[2026-02-02 14:23:33] Request received: GLANG=bn GURL=accounting/
+[2026-02-02 14:23:33] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-02-02 14:23:33] Adjusted REQUEST_URI to: /wp_6_9/accounting/
+[2026-02-02 14:23:33] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-02-02 14:23:33] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-02-02 13:23:33] Proxy execution finished
+[2026-02-02 14:24:19] Request received: GLANG=ar GURL=accounting/
+[2026-02-02 14:24:19] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-02-02 14:24:19] Adjusted REQUEST_URI to: /wp_6_9/accounting/
+[2026-02-02 14:24:19] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-02-02 14:24:19] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-02-02 13:24:20] Proxy execution finished
+[2026-02-02 14:24:21] Request received: GLANG=ar GURL=accounting/
+[2026-02-02 14:24:21] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-02-02 14:24:21] Adjusted REQUEST_URI to: /wp_6_9/accounting/
+[2026-02-02 14:24:21] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-02-02 14:24:21] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-02-02 13:24:21] Proxy execution finished
+[2026-02-02 14:25:00] Request received: GLANG=en GURL=accounting/
+[2026-02-02 14:25:00] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-02-02 14:25:00] Adjusted REQUEST_URI to: /wp_6_9/accounting/
+[2026-02-02 14:25:00] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-02-02 14:25:00] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-02-02 13:25:01] Proxy execution finished
+[2026-02-02 14:25:12] Request received: GLANG=en GURL=accounting/
+[2026-02-02 14:25:12] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-02-02 14:25:12] Adjusted REQUEST_URI to: /wp_6_9/accounting/
+[2026-02-02 14:25:12] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-02-02 14:25:12] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-02-02 13:25:13] Proxy execution finished
+[2026-02-02 14:28:27] Request received: GLANG=ar GURL=accounting/
+[2026-02-02 14:28:27] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-02-02 14:28:27] Adjusted REQUEST_URI to: /wp_6_9/accounting/
+[2026-02-02 14:28:27] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-02-02 14:28:27] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-02-02 13:28:27] Proxy execution finished
+[2026-02-02 14:28:28] Request received: GLANG=ar GURL=accounting/
+[2026-02-02 14:28:28] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-02-02 14:28:28] Adjusted REQUEST_URI to: /wp_6_9/accounting/
+[2026-02-02 14:28:28] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-02-02 14:28:28] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-02-02 14:28:28] Request received: GLANG=ar GURL=accounting/
+[2026-02-02 14:28:28] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-02-02 14:28:28] Adjusted REQUEST_URI to: /wp_6_9/accounting/
+[2026-02-02 14:28:28] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-02-02 14:28:28] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-02-02 14:28:28] Request received: GLANG=ar GURL=accounting/
+[2026-02-02 14:28:28] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-02-02 14:28:28] Adjusted REQUEST_URI to: /wp_6_9/accounting/
+[2026-02-02 14:28:28] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-02-02 14:28:28] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-02-02 13:28:29] Proxy execution finished
+[2026-02-02 13:28:29] Proxy execution finished
+[2026-02-02 13:28:30] Proxy execution finished
+[2026-02-02 14:28:43] Request received: GLANG=ar GURL=accounting/
+[2026-02-02 14:28:43] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-02-02 14:28:43] Adjusted REQUEST_URI to: /wp_6_9/accounting/
+[2026-02-02 14:28:43] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-02-02 14:28:43] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-02-02 13:28:44] Proxy execution finished
+[2026-02-02 14:28:45] Request received: GLANG=ar GURL=accounting/
+[2026-02-02 14:28:45] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-02-02 14:28:45] Adjusted REQUEST_URI to: /wp_6_9/accounting/
+[2026-02-02 14:28:45] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-02-02 14:28:45] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-02-02 13:28:46] Proxy execution finished
+[2026-02-02 15:05:04] Request received: GLANG=bn GURL=accounting/
+[2026-02-02 15:05:04] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-02-02 15:05:04] Adjusted REQUEST_URI to: /wp_6_9/accounting/
+[2026-02-02 15:05:04] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-02-02 15:05:04] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-02-02 14:05:05] Proxy execution finished
+[2026-02-02 15:05:06] Request received: GLANG=bn GURL=accounting/
+[2026-02-02 15:05:06] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-02-02 15:05:06] Adjusted REQUEST_URI to: /wp_6_9/accounting/
+[2026-02-02 15:05:06] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-02-02 15:05:06] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-02-02 14:05:07] Proxy execution finished
+[2026-02-02 15:05:13] Request received: GLANG=ar GURL=accounting/
+[2026-02-02 15:05:13] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-02-02 15:05:13] Adjusted REQUEST_URI to: /wp_6_9/accounting/
+[2026-02-02 15:05:13] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-02-02 15:05:13] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-02-02 14:05:13] Proxy execution finished
+[2026-02-02 15:05:14] Request received: GLANG=ar GURL=accounting/
+[2026-02-02 15:05:14] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-02-02 15:05:14] Adjusted REQUEST_URI to: /wp_6_9/accounting/
+[2026-02-02 15:05:14] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-02-02 15:05:14] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-02-02 14:05:15] Proxy execution finished
+[2026-02-02 15:05:27] Request received: GLANG=fr GURL=accounting/
+[2026-02-02 15:05:27] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-02-02 15:05:27] Adjusted REQUEST_URI to: /wp_6_9/accounting/
+[2026-02-02 15:05:27] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-02-02 15:05:27] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-02-02 14:05:27] Proxy execution finished
+[2026-02-02 15:05:28] Request received: GLANG=fr GURL=accounting/
+[2026-02-02 15:05:28] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-02-02 15:05:28] Adjusted REQUEST_URI to: /wp_6_9/accounting/
+[2026-02-02 15:05:28] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-02-02 15:05:28] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-02-02 14:05:29] Proxy execution finished
+[2026-02-02 15:05:33] Request received: GLANG=ru GURL=accounting/
+[2026-02-02 15:05:33] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-02-02 15:05:33] Adjusted REQUEST_URI to: /wp_6_9/accounting/
+[2026-02-02 15:05:33] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-02-02 15:05:33] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-02-02 14:05:34] Proxy execution finished
+[2026-02-02 15:05:34] Request received: GLANG=ru GURL=accounting/
+[2026-02-02 15:05:34] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-02-02 15:05:34] Adjusted REQUEST_URI to: /wp_6_9/accounting/
+[2026-02-02 15:05:34] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-02-02 15:05:34] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-02-02 14:05:35] Proxy execution finished
+[2026-02-02 15:05:51] Request received: GLANG=es GURL=accounting/
+[2026-02-02 15:05:51] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-02-02 15:05:51] Adjusted REQUEST_URI to: /wp_6_9/accounting/
+[2026-02-02 15:05:51] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-02-02 15:05:51] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-02-02 14:05:52] Proxy execution finished
+[2026-02-02 15:05:53] Request received: GLANG=es GURL=accounting/
+[2026-02-02 15:05:53] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-02-02 15:05:53] Adjusted REQUEST_URI to: /wp_6_9/accounting/
+[2026-02-02 15:05:53] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-02-02 15:05:53] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-02-02 14:05:53] Proxy execution finished
+[2026-02-02 15:06:00] Request received: GLANG=fr GURL=accounting/
+[2026-02-02 15:06:00] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-02-02 15:06:00] Adjusted REQUEST_URI to: /wp_6_9/accounting/
+[2026-02-02 15:06:00] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-02-02 15:06:00] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-02-02 14:06:01] Proxy execution finished
+[2026-02-02 15:06:02] Request received: GLANG=fr GURL=accounting/
+[2026-02-02 15:06:02] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-02-02 15:06:02] Adjusted REQUEST_URI to: /wp_6_9/accounting/
+[2026-02-02 15:06:02] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-02-02 15:06:02] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-02-02 14:06:02] Proxy execution finished
+[2026-02-02 15:06:17] Request received: GLANG=de GURL=accounting/
+[2026-02-02 15:06:17] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-02-02 15:06:17] Adjusted REQUEST_URI to: /wp_6_9/accounting/
+[2026-02-02 15:06:17] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-02-02 15:06:17] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-02-02 14:06:18] Proxy execution finished
+[2026-02-02 15:06:19] Request received: GLANG=de GURL=accounting/
+[2026-02-02 15:06:19] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-02-02 15:06:19] Adjusted REQUEST_URI to: /wp_6_9/accounting/
+[2026-02-02 15:06:19] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-02-02 15:06:19] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-02-02 14:06:20] Proxy execution finished
+[2026-02-02 15:11:21] Request received: GLANG=de GURL=accounting/
+[2026-02-02 15:11:21] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-02-02 15:11:21] Adjusted REQUEST_URI to: /wp_6_9/accounting/
+[2026-02-02 15:11:21] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-02-02 15:11:21] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-02-02 14:11:22] Proxy execution finished
+[2026-02-02 15:11:23] Request received: GLANG=de GURL=accounting/
+[2026-02-02 15:11:23] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-02-02 15:11:23] Adjusted REQUEST_URI to: /wp_6_9/accounting/
+[2026-02-02 15:11:23] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-02-02 15:11:23] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-02-02 14:11:24] Proxy execution finished
+[2026-02-02 15:11:50] Request received: GLANG=bn GURL=accounting/
+[2026-02-02 15:11:50] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-02-02 15:11:50] Adjusted REQUEST_URI to: /wp_6_9/accounting/
+[2026-02-02 15:11:50] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-02-02 15:11:50] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-02-02 14:11:50] Proxy execution finished
+[2026-02-02 15:11:52] Request received: GLANG=bn GURL=accounting/
+[2026-02-02 15:11:52] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-02-02 15:11:52] Adjusted REQUEST_URI to: /wp_6_9/accounting/
+[2026-02-02 15:11:52] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-02-02 15:11:52] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-02-02 14:11:52] Proxy execution finished
+[2026-02-02 15:14:41] Request received: GLANG=fr GURL=accounting/
+[2026-02-02 15:14:41] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-02-02 15:14:41] Adjusted REQUEST_URI to: /wp_6_9/accounting/
+[2026-02-02 15:14:41] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-02-02 15:14:41] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-02-02 14:14:42] Proxy execution finished
+[2026-02-02 15:14:43] Request received: GLANG=fr GURL=accounting/
+[2026-02-02 15:14:43] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-02-02 15:14:43] Adjusted REQUEST_URI to: /wp_6_9/accounting/
+[2026-02-02 15:14:43] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-02-02 15:14:43] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-02-02 14:14:44] Proxy execution finished
+[2026-02-02 15:14:53] Request received: GLANG=gu GURL=accounting/
+[2026-02-02 15:14:53] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-02-02 15:14:53] Adjusted REQUEST_URI to: /wp_6_9/accounting/
+[2026-02-02 15:14:53] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-02-02 15:14:53] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-02-02 14:14:53] Proxy execution finished
+[2026-02-02 15:14:54] Request received: GLANG=gu GURL=accounting/
+[2026-02-02 15:14:54] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-02-02 15:14:54] Adjusted REQUEST_URI to: /wp_6_9/accounting/
+[2026-02-02 15:14:54] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-02-02 15:14:54] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-02-02 14:14:55] Proxy execution finished
+[2026-02-02 15:18:39] Request received: GLANG=gu GURL=accounting/
+[2026-02-02 15:18:39] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-02-02 15:18:39] Adjusted REQUEST_URI to: /wp_6_9/accounting/
+[2026-02-02 15:18:39] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-02-02 15:18:39] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-02-02 14:18:40] Proxy execution finished
+[2026-02-02 15:18:41] Request received: GLANG=gu GURL=accounting/
+[2026-02-02 15:18:41] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-02-02 15:18:41] Adjusted REQUEST_URI to: /wp_6_9/accounting/
+[2026-02-02 15:18:41] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-02-02 15:18:41] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-02-02 14:18:41] Proxy execution finished
+[2026-02-02 15:18:43] Request received: GLANG=ar GURL=accounting/
+[2026-02-02 15:18:43] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-02-02 15:18:43] Adjusted REQUEST_URI to: /wp_6_9/accounting/
+[2026-02-02 15:18:43] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-02-02 15:18:43] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-02-02 14:18:44] Proxy execution finished
+[2026-02-02 15:18:45] Request received: GLANG=ar GURL=accounting/
+[2026-02-02 15:18:45] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-02-02 15:18:45] Adjusted REQUEST_URI to: /wp_6_9/accounting/
+[2026-02-02 15:18:45] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-02-02 15:18:45] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-02-02 14:18:45] Proxy execution finished
+[2026-02-02 15:18:49] Request received: GLANG=bn GURL=accounting/
+[2026-02-02 15:18:49] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-02-02 15:18:49] Adjusted REQUEST_URI to: /wp_6_9/accounting/
+[2026-02-02 15:18:49] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-02-02 15:18:49] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-02-02 14:18:49] Proxy execution finished
+[2026-02-02 15:18:50] Request received: GLANG=bn GURL=accounting/
+[2026-02-02 15:18:50] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-02-02 15:18:50] Adjusted REQUEST_URI to: /wp_6_9/accounting/
+[2026-02-02 15:18:50] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-02-02 15:18:50] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-02-02 14:18:51] Proxy execution finished
+[2026-02-02 15:19:03] Request received: GLANG=en GURL=accounting/
+[2026-02-02 15:19:03] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-02-02 15:19:03] Adjusted REQUEST_URI to: /wp_6_9/accounting/
+[2026-02-02 15:19:03] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-02-02 15:19:03] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-02-02 14:19:03] Proxy execution finished
+[2026-02-02 15:19:10] Request received: GLANG=en GURL=accounting/
+[2026-02-02 15:19:10] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-02-02 15:19:10] Adjusted REQUEST_URI to: /wp_6_9/accounting/
+[2026-02-02 15:19:10] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-02-02 15:19:10] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-02-02 14:19:10] Proxy execution finished
+[2026-02-02 15:19:12] Request received: GLANG=en GURL=accounting/
+[2026-02-02 15:19:12] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-02-02 15:19:12] Adjusted REQUEST_URI to: /wp_6_9/accounting/
+[2026-02-02 15:19:12] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-02-02 15:19:12] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-02-02 14:19:13] Proxy execution finished
+[2026-02-02 15:19:41] Request received: GLANG=ar GURL=inventory-dashboard/
+[2026-02-02 15:19:41] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-02-02 15:19:41] Adjusted REQUEST_URI to: /wp_6_9/inventory-dashboard/
+[2026-02-02 15:19:41] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-02-02 15:19:41] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-02-02 14:19:41] Proxy execution finished
+[2026-02-02 15:19:42] Request received: GLANG=ar GURL=inventory-dashboard/
+[2026-02-02 15:19:42] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-02-02 15:19:42] Adjusted REQUEST_URI to: /wp_6_9/inventory-dashboard/
+[2026-02-02 15:19:42] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-02-02 15:19:42] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-02-02 15:19:42] Request received: GLANG=ar GURL=inventory-dashboard/
+[2026-02-02 15:19:42] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-02-02 15:19:42] Adjusted REQUEST_URI to: /wp_6_9/inventory-dashboard/
+[2026-02-02 15:19:42] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-02-02 15:19:42] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-02-02 14:19:43] Proxy execution finished
+[2026-02-02 14:19:43] Proxy execution finished
+[2026-02-02 15:19:45] Request received: GLANG=de GURL=inventory-dashboard/
+[2026-02-02 15:19:45] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-02-02 15:19:45] Adjusted REQUEST_URI to: /wp_6_9/inventory-dashboard/
+[2026-02-02 15:19:45] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-02-02 15:19:45] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-02-02 14:19:46] Proxy execution finished
+[2026-02-02 15:19:46] Request received: GLANG=de GURL=inventory-dashboard/
+[2026-02-02 15:19:46] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-02-02 15:19:46] Adjusted REQUEST_URI to: /wp_6_9/inventory-dashboard/
+[2026-02-02 15:19:46] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-02-02 15:19:46] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-02-02 15:19:46] Request received: GLANG=de GURL=inventory-dashboard/
+[2026-02-02 15:19:46] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-02-02 15:19:46] Adjusted REQUEST_URI to: /wp_6_9/inventory-dashboard/
+[2026-02-02 15:19:46] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-02-02 15:19:46] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-02-02 14:19:47] Proxy execution finished
+[2026-02-02 14:19:47] Proxy execution finished
+[2026-02-02 15:19:51] Request received: GLANG=gu GURL=inventory-dashboard/
+[2026-02-02 15:19:51] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-02-02 15:19:51] Adjusted REQUEST_URI to: /wp_6_9/inventory-dashboard/
+[2026-02-02 15:19:51] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-02-02 15:19:51] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-02-02 14:19:52] Proxy execution finished
+[2026-02-02 15:20:03] Request received: GLANG=ja GURL=inventory-dashboard/
+[2026-02-02 15:20:03] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-02-02 15:20:03] Adjusted REQUEST_URI to: /wp_6_9/inventory-dashboard/
+[2026-02-02 15:20:03] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-02-02 15:20:03] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-02-02 14:20:04] Proxy execution finished
+[2026-02-02 15:20:04] Request received: GLANG=ja GURL=inventory-dashboard/
+[2026-02-02 15:20:04] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-02-02 15:20:04] Adjusted REQUEST_URI to: /wp_6_9/inventory-dashboard/
+[2026-02-02 15:20:04] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-02-02 15:20:04] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-02-02 15:20:04] Request received: GLANG=ja GURL=inventory-dashboard/
+[2026-02-02 15:20:04] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-02-02 15:20:04] Adjusted REQUEST_URI to: /wp_6_9/inventory-dashboard/
+[2026-02-02 15:20:04] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-02-02 15:20:04] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-02-02 14:20:05] Proxy execution finished
+[2026-02-02 14:20:05] Proxy execution finished
+[2026-02-02 15:20:08] Request received: GLANG=gu GURL=inventory-dashboard/
+[2026-02-02 15:20:08] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-02-02 15:20:08] Adjusted REQUEST_URI to: /wp_6_9/inventory-dashboard/
+[2026-02-02 15:20:08] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-02-02 15:20:08] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-02-02 14:20:09] Proxy execution finished
+[2026-02-02 15:20:09] Request received: GLANG=gu GURL=inventory-dashboard/
+[2026-02-02 15:20:09] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-02-02 15:20:09] Adjusted REQUEST_URI to: /wp_6_9/inventory-dashboard/
+[2026-02-02 15:20:09] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-02-02 15:20:09] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-02-02 15:20:09] Request received: GLANG=gu GURL=inventory-dashboard/
+[2026-02-02 15:20:09] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-02-02 15:20:09] Adjusted REQUEST_URI to: /wp_6_9/inventory-dashboard/
+[2026-02-02 15:20:09] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-02-02 15:20:09] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-02-02 14:20:10] Proxy execution finished
+[2026-02-02 14:20:10] Proxy execution finished
+[2026-02-02 15:20:14] Request received: GLANG=th GURL=inventory-dashboard/
+[2026-02-02 15:20:14] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-02-02 15:20:14] Adjusted REQUEST_URI to: /wp_6_9/inventory-dashboard/
+[2026-02-02 15:20:14] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-02-02 15:20:14] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-02-02 14:20:15] Proxy execution finished
+[2026-02-02 15:20:15] Request received: GLANG=th GURL=inventory-dashboard/
+[2026-02-02 15:20:15] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-02-02 15:20:15] Adjusted REQUEST_URI to: /wp_6_9/inventory-dashboard/
+[2026-02-02 15:20:15] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-02-02 15:20:15] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-02-02 15:20:15] Request received: GLANG=th GURL=inventory-dashboard/
+[2026-02-02 15:20:15] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-02-02 15:20:15] Adjusted REQUEST_URI to: /wp_6_9/inventory-dashboard/
+[2026-02-02 15:20:15] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-02-02 15:20:15] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-02-02 14:20:16] Proxy execution finished
+[2026-02-02 14:20:16] Proxy execution finished
+[2026-02-02 15:20:19] Request received: GLANG=bn GURL=inventory-dashboard/
+[2026-02-02 15:20:19] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-02-02 15:20:19] Adjusted REQUEST_URI to: /wp_6_9/inventory-dashboard/
+[2026-02-02 15:20:19] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-02-02 15:20:19] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-02-02 14:20:20] Proxy execution finished
+[2026-02-02 15:20:20] Request received: GLANG=bn GURL=inventory-dashboard/
+[2026-02-02 15:20:20] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-02-02 15:20:20] Adjusted REQUEST_URI to: /wp_6_9/inventory-dashboard/
+[2026-02-02 15:20:20] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-02-02 15:20:20] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-02-02 15:20:20] Request received: GLANG=bn GURL=inventory-dashboard/
+[2026-02-02 15:20:20] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-02-02 15:20:20] Adjusted REQUEST_URI to: /wp_6_9/inventory-dashboard/
+[2026-02-02 15:20:20] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-02-02 15:20:20] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-02-02 14:20:21] Proxy execution finished
+[2026-02-02 14:20:21] Proxy execution finished
+[2026-02-02 15:21:15] Request received: GLANG=bn GURL=inventory-dashboard/
+[2026-02-02 15:21:15] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-02-02 15:21:15] Adjusted REQUEST_URI to: /wp_6_9/inventory-dashboard/
+[2026-02-02 15:21:15] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-02-02 15:21:15] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-02-02 14:21:16] Proxy execution finished
+[2026-02-02 15:21:17] Request received: GLANG=bn GURL=inventory-dashboard/
+[2026-02-02 15:21:17] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-02-02 15:21:17] Adjusted REQUEST_URI to: /wp_6_9/inventory-dashboard/
+[2026-02-02 15:21:17] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-02-02 15:21:17] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-02-02 14:21:17] Proxy execution finished
+[2026-02-02 15:21:21] Request received: GLANG=bn GURL=inventory-dashboard/
+[2026-02-02 15:21:21] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-02-02 15:21:21] Adjusted REQUEST_URI to: /wp_6_9/inventory-dashboard/
+[2026-02-02 15:21:21] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-02-02 15:21:21] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-02-02 14:21:21] Proxy execution finished
+[2026-02-02 15:21:22] Request received: GLANG=bn GURL=inventory-dashboard/
+[2026-02-02 15:21:22] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-02-02 15:21:22] Adjusted REQUEST_URI to: /wp_6_9/inventory-dashboard/
+[2026-02-02 15:21:22] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-02-02 15:21:22] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-02-02 15:21:22] Request received: GLANG=bn GURL=inventory-dashboard/
+[2026-02-02 15:21:22] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-02-02 15:21:22] Adjusted REQUEST_URI to: /wp_6_9/inventory-dashboard/
+[2026-02-02 15:21:22] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-02-02 15:21:22] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-02-02 14:21:22] Proxy execution finished
+[2026-02-02 14:21:23] Proxy execution finished
+[2026-02-02 15:21:39] Request received: GLANG=ar GURL=inventory-dashboard/
+[2026-02-02 15:21:39] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-02-02 15:21:39] Adjusted REQUEST_URI to: /wp_6_9/inventory-dashboard/
+[2026-02-02 15:21:39] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-02-02 15:21:39] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-02-02 14:21:39] Proxy execution finished
+[2026-02-02 15:21:40] Request received: GLANG=ar GURL=inventory-dashboard/
+[2026-02-02 15:21:40] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-02-02 15:21:40] Adjusted REQUEST_URI to: /wp_6_9/inventory-dashboard/
+[2026-02-02 15:21:40] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-02-02 15:21:40] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-02-02 15:21:40] Request received: GLANG=ar GURL=inventory-dashboard/
+[2026-02-02 15:21:40] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-02-02 15:21:40] Adjusted REQUEST_URI to: /wp_6_9/inventory-dashboard/
+[2026-02-02 15:21:40] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-02-02 15:21:40] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-02-02 14:21:41] Proxy execution finished
+[2026-02-02 14:21:41] Proxy execution finished
+[2026-02-02 15:21:45] Request received: GLANG=gu GURL=inventory-dashboard/
+[2026-02-02 15:21:45] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-02-02 15:21:45] Adjusted REQUEST_URI to: /wp_6_9/inventory-dashboard/
+[2026-02-02 15:21:45] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-02-02 15:21:45] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-02-02 14:21:46] Proxy execution finished
+[2026-02-02 15:21:47] Request received: GLANG=gu GURL=inventory-dashboard/
+[2026-02-02 15:21:47] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-02-02 15:21:47] Adjusted REQUEST_URI to: /wp_6_9/inventory-dashboard/
+[2026-02-02 15:21:47] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-02-02 15:21:47] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-02-02 15:21:47] Request received: GLANG=gu GURL=inventory-dashboard/
+[2026-02-02 15:21:47] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-02-02 15:21:47] Adjusted REQUEST_URI to: /wp_6_9/inventory-dashboard/
+[2026-02-02 15:21:47] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-02-02 15:21:47] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-02-02 14:21:47] Proxy execution finished
+[2026-02-02 14:21:48] Proxy execution finished
+[2026-02-02 15:28:00] Request received: GLANG=gu GURL=inventory-dashboard/
+[2026-02-02 15:28:00] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-02-02 15:28:00] Adjusted REQUEST_URI to: /wp_6_9/inventory-dashboard/
+[2026-02-02 15:28:00] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-02-02 15:28:00] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-02-02 14:28:00] Proxy execution finished
+[2026-02-02 15:28:02] Request received: GLANG=gu GURL=inventory-dashboard/
+[2026-02-02 15:28:02] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-02-02 15:28:02] Adjusted REQUEST_URI to: /wp_6_9/inventory-dashboard/
+[2026-02-02 15:28:02] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-02-02 15:28:02] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-02-02 14:28:03] Proxy execution finished
+[2026-02-02 15:28:29] Request received: GLANG=gu GURL=inventory-dashboard/
+[2026-02-02 15:28:29] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-02-02 15:28:29] Adjusted REQUEST_URI to: /wp_6_9/inventory-dashboard/
+[2026-02-02 15:28:29] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-02-02 15:28:29] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-02-02 14:28:30] Proxy execution finished
+[2026-02-02 15:28:30] Request received: GLANG=gu GURL=inventory-dashboard/
+[2026-02-02 15:28:30] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-02-02 15:28:30] Adjusted REQUEST_URI to: /wp_6_9/inventory-dashboard/
+[2026-02-02 15:28:30] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-02-02 15:28:30] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-02-02 14:28:31] Proxy execution finished
+[2026-02-02 15:28:35] Request received: GLANG=en GURL=accounting/
+[2026-02-02 15:28:35] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-02-02 15:28:35] Adjusted REQUEST_URI to: /wp_6_9/accounting/
+[2026-02-02 15:28:35] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-02-02 15:28:35] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-02-02 15:28:35] Request received: GLANG=en GURL=accounting/
+[2026-02-02 15:28:35] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-02-02 15:28:35] Adjusted REQUEST_URI to: /wp_6_9/accounting/
+[2026-02-02 15:28:35] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-02-02 15:28:35] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-02-02 15:28:36] Request received: GLANG=en GURL=accounting/
+[2026-02-02 15:28:36] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-02-02 15:28:36] Adjusted REQUEST_URI to: /wp_6_9/accounting/
+[2026-02-02 15:28:36] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-02-02 15:28:36] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-02-02 14:28:36] Proxy execution finished
+[2026-02-02 14:28:36] Proxy execution finished
+[2026-02-02 14:28:36] Proxy execution finished
+[2026-02-02 15:31:39] Request received: GLANG=en GURL=accounting/
+[2026-02-02 15:31:39] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-02-02 15:31:39] Adjusted REQUEST_URI to: /wp_6_9/accounting/
+[2026-02-02 15:31:39] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-02-02 15:31:39] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-02-02 15:31:40] Request received: GLANG=en GURL=accounting/
+[2026-02-02 15:31:40] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-02-02 15:31:40] Adjusted REQUEST_URI to: /wp_6_9/accounting/
+[2026-02-02 15:31:40] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-02-02 15:31:40] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-02-02 14:31:40] Proxy execution finished
+[2026-02-02 14:31:40] Proxy execution finished
+[2026-02-02 15:31:45] Request received: GLANG=ar GURL=accounting/
+[2026-02-02 15:31:45] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-02-02 15:31:45] Adjusted REQUEST_URI to: /wp_6_9/accounting/
+[2026-02-02 15:31:45] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-02-02 15:31:45] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-02-02 14:31:46] Proxy execution finished
+[2026-02-02 15:31:47] Request received: GLANG=ar GURL=accounting/
+[2026-02-02 15:31:47] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-02-02 15:31:47] Adjusted REQUEST_URI to: /wp_6_9/accounting/
+[2026-02-02 15:31:47] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-02-02 15:31:47] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-02-02 14:31:47] Proxy execution finished
+[2026-02-02 15:31:51] Request received: GLANG=bn GURL=accounting/
+[2026-02-02 15:31:51] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-02-02 15:31:51] Adjusted REQUEST_URI to: /wp_6_9/accounting/
+[2026-02-02 15:31:51] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-02-02 15:31:51] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-02-02 14:31:51] Proxy execution finished
+[2026-02-02 15:31:52] Request received: GLANG=bn GURL=accounting/
+[2026-02-02 15:31:52] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-02-02 15:31:52] Adjusted REQUEST_URI to: /wp_6_9/accounting/
+[2026-02-02 15:31:52] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-02-02 15:31:52] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-02-02 14:31:53] Proxy execution finished
+[2026-02-02 15:31:59] Request received: GLANG=fr GURL=accounting/
+[2026-02-02 15:31:59] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-02-02 15:31:59] Adjusted REQUEST_URI to: /wp_6_9/accounting/
+[2026-02-02 15:31:59] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-02-02 15:31:59] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-02-02 14:31:59] Proxy execution finished
+[2026-02-02 15:32:00] Request received: GLANG=fr GURL=accounting/
+[2026-02-02 15:32:00] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-02-02 15:32:00] Adjusted REQUEST_URI to: /wp_6_9/accounting/
+[2026-02-02 15:32:00] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-02-02 15:32:00] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-02-02 14:32:01] Proxy execution finished
+[2026-02-02 15:32:04] Request received: GLANG=th GURL=accounting/
+[2026-02-02 15:32:04] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-02-02 15:32:04] Adjusted REQUEST_URI to: /wp_6_9/accounting/
+[2026-02-02 15:32:04] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-02-02 15:32:04] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-02-02 14:32:04] Proxy execution finished
+[2026-02-02 15:32:05] Request received: GLANG=th GURL=accounting/
+[2026-02-02 15:32:05] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-02-02 15:32:05] Adjusted REQUEST_URI to: /wp_6_9/accounting/
+[2026-02-02 15:32:05] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-02-02 15:32:05] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-02-02 14:32:06] Proxy execution finished
+[2026-02-02 15:32:11] Request received: GLANG=en GURL=accounting/
+[2026-02-02 15:32:11] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-02-02 15:32:11] Adjusted REQUEST_URI to: /wp_6_9/accounting/
+[2026-02-02 15:32:11] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-02-02 15:32:11] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-02-02 14:32:12] Proxy execution finished
+[2026-02-14 05:50:24] Request received: GLANG=bn GURL=
+[2026-02-14 05:50:24] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-02-14 05:50:24] Adjusted REQUEST_URI to: /wp_6_9/
+[2026-02-14 05:50:24] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-02-14 05:50:24] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-02-14 04:50:24] Proxy execution finished
+[2026-02-14 05:50:25] Request received: GLANG=bn GURL=
+[2026-02-14 05:50:25] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-02-14 05:50:25] Adjusted REQUEST_URI to: /wp_6_9/
+[2026-02-14 05:50:25] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-02-14 05:50:25] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-02-14 04:50:25] Proxy execution finished
+[2026-02-14 05:50:26] Request received: GLANG=bn GURL=
+[2026-02-14 05:50:26] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-02-14 05:50:26] Adjusted REQUEST_URI to: /wp_6_9/
+[2026-02-14 05:50:26] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-02-14 05:50:26] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-02-14 04:50:26] Proxy execution finished
+[2026-02-14 05:50:27] Request received: GLANG=bn GURL=
+[2026-02-14 05:50:27] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-02-14 05:50:27] Adjusted REQUEST_URI to: /wp_6_9/
+[2026-02-14 05:50:27] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-02-14 05:50:27] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-02-14 04:50:28] Proxy execution finished
+[2026-02-14 05:50:28] Request received: GLANG=bn GURL=
+[2026-02-14 05:50:28] WordPress found at: E:\xampp-8.2.12\htdocs\wp_6_9\wp-load.php
+[2026-02-14 05:50:28] Adjusted REQUEST_URI to: /wp_6_9/
+[2026-02-14 05:50:28] Mimicking SCRIPT_NAME: /wp_6_9/index.php
+[2026-02-14 05:50:28] Loading WordPress via: E:\xampp-8.2.12\htdocs\wp_6_9\wp-blog-header.php
+[2026-02-14 04:50:29] Proxy execution finished

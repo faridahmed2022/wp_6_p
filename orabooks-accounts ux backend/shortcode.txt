@@ -1,0 +1,152 @@
+# Shortcodes.php - Reorganized Structure
+
+## Organization Pattern
+All shortcodes are now organized sequentially by page name following the pattern:
+**List → Add → Edit**
+
+This makes it much easier to find and maintain related functions.
+
+## File Structure
+
+### SETTINGS (4 pages, 12 shortcodes)
+
+#### Currency
+1. `orabooks_currency_list_shortcode()`
+2. `orabooks_add_currency_shortcode()`
+3. `orabooks_edit_currency_shortcode($atts)`
+
+#### Payment Types
+4. `orabooks_payment_types_list_shortcode()`
+5. `orabooks_add_payment_type_shortcode()`
+6. `orabooks_edit_payment_type_shortcode($atts)`
+
+#### Tax
+7. `orabooks_tax_list_shortcode()`
+8. `orabooks_add_tax_shortcode()`
+9. `orabooks_edit_tax_shortcode($atts)`
+
+#### Warehouse
+10. `orabooks_warehouse_list_shortcode()`
+11. `orabooks_add_warehouse_shortcode()`
+12. `orabooks_edit_warehouse_shortcode($atts)`
+
+---
+
+### ITEMS (4 pages, 6 shortcodes)
+
+#### Items
+13. `orabooks_items_list_shortcode()`
+14. `orabooks_add_item_shortcode()`
+15. `orabooks_edit_item_shortcode($atts)`
+
+#### Categories
+16. `orabooks_categories_list_shortcode()` (List only)
+
+#### Brands
+17. `orabooks_brands_list_shortcode()` (List only)
+
+#### Units
+18. `orabooks_units_list_shortcode()` (List only)
+
+---
+
+### CONTACT (2 pages, 6 shortcodes)
+
+#### Customers
+19. `orabooks_customers_list_shortcode()`
+20. `orabooks_add_customer_shortcode()`
+21. `orabooks_edit_customer_shortcode($atts)`
+
+#### Suppliers
+22. `orabooks_suppliers_list_shortcode()`
+23. `orabooks_add_supplier_shortcode()`
+24. `orabooks_edit_supplier_shortcode($atts)`
+
+---
+
+### SALES (1 page, 3 shortcodes)
+
+25. `orabooks_add_sale_shortcode()`
+26. `orabooks_edit_sale_shortcode($atts)`
+27. `orabooks_sales_invoice_shortcode($atts)`
+
+---
+
+### ADVANCE (1 page, 3 shortcodes)
+
+28. `orabooks_advance_list_shortcode()`
+29. `orabooks_add_advance_shortcode()`
+30. `orabooks_edit_advance_shortcode($atts)`
+
+---
+
+### QUOTATION (1 page, 4 shortcodes)
+
+31. `orabooks_quotations_list_shortcode()`
+32. `orabooks_add_quotation_shortcode()`
+33. `orabooks_edit_quotation_shortcode($atts)`
+34. `orabooks_quotation_invoice_shortcode($atts)`
+
+---
+
+### PURCHASE (1 page, 3 shortcodes)
+
+35. `orabooks_add_purchase_shortcode()`
+36. `orabooks_edit_purchase_shortcode($atts)`
+37. `orabooks_purchase_invoice_shortcode($atts)`
+
+---
+
+### EXPENSES (2 shortcodes)
+
+38. `orabooks_expenses_list_shortcode()`
+39. `orabooks_expense_categories_list_shortcode()`
+
+---
+
+### ACCOUNTS (2 pages, 6 shortcodes)
+
+#### Accounts
+40. `orabooks_accounts_list_shortcode()`
+41. `orabooks_add_account_shortcode()`
+42. `orabooks_edit_account_shortcode($atts)`
+
+#### Deposit
+43. `orabooks_deposit_list_shortcode()`
+44. `orabooks_add_deposit_shortcode()`
+45. `orabooks_edit_deposit_shortcode($atts)`
+
+---
+
+### REPORTS (2 shortcodes)
+
+46. `orabooks_sales_report_shortcode()`
+47. `orabooks_purchase_report_shortcode()`
+
+---
+
+### USERS (1 page, 3 shortcodes)
+
+48. `orabooks_users_list_shortcode()`
+49. `orabooks_add_user_shortcode()`
+50. `orabooks_edit_user_shortcode($atts)`
+
+---
+
+## Benefits of This Organization
+
+1. ✅ **Easy to Find**: Related functions are grouped together
+2. ✅ **Consistent Pattern**: List → Add → Edit (when applicable)
+3. ✅ **Better Maintainability**: Changes to a page's shortcodes are in one place
+4. ✅ **Clear Structure**: Categories clearly separated with comment headers
+5. ✅ **Scalable**: Easy to add new pages following the same pattern
+
+## Total: 50 Functions
+
+- List/View functions: 17
+- Add/Create functions: 15
+- Edit functions: 14  
+- Invoice functions: 3
+- Report functions: 2
+
+**File**: `include/shortcodes.php` - Completely reorganized and optimized!

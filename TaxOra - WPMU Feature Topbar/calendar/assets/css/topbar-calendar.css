@@ -1,0 +1,18 @@
+/* Calendar styles integrated into TaxOra Topbar */
+.taxora-calendar-wrapper{display:inline-block;margin-right:8px;vertical-align:middle;translate:no!important}
+.taxora-calendar-wrapper *{translate:no!important}
+.taxora-calendar-toggle{background:#0b74de;color:#fff;border:0;padding:6px 10px;border-radius:6px;display:flex;gap:8px;align-items:center;cursor:pointer;box-shadow:0 6px 18px rgba(11,116,222,0.12);transition:none!important}
+.taxora-calendar-date{font-weight:600;transition:none!important}
+.taxora-calendar-time{font-size:0.82em;opacity:0.95;transition:none!important}
+.taxora-calendar-popup{position:absolute;top:52px;right:12px;background:#fff;border-radius:8px;box-shadow:0 10px 30px rgba(0,0,0,0.12);padding:12px;width:300px;display:none;color:#222}
+.taxora-calendar-popup[aria-hidden="false"]{display:block}
+.taxora-calendar-header{display:flex;align-items:center;justify-content:space-between;margin-bottom:8px}
+.cal-nav{background:transparent;border:0;font-size:1.1em;color:#333;cursor:pointer;padding:6px}
+.cal-month{font-weight:700}
+.cal-table{width:100%;border-collapse:collapse}
+.cal-table th{font-size:0.78em;color:#666;padding:6px;text-align:center}
+.cal-table td{width:14.28%;height:36px;text-align:center;padding:6px;border-radius:6px}
+.cal-table td:hover{background:#f4f6fb;cursor:pointer}
+.cal-today{background:#0b74de;color:#fff;font-weight:700}
+.cal-other{color:#aaa}
+@media (max-width:480px){.taxora-calendar-popup{width:260px}}

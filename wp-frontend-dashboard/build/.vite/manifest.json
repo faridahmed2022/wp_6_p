@@ -1,0 +1,11 @@
+{
+  "src/main.tsx": {
+    "file": "assets/main-QZhpcJWV.js",
+    "name": "main",
+    "src": "src/main.tsx",
+    "isEntry": true,
+    "css": [
+      "assets/main-Dcl_JFBo.css"
+    ]
+  }
+}

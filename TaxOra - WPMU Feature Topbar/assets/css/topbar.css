@@ -1,0 +1,1327 @@
+/**
+ * TaxOra Feature Topbar - Clean & Simple Design
+ * Minimal, clean navigation topbar for easy feature access
+ */
+
+/* Reset and Base Styles */
+#taxora-feature-topbar * {
+    box-sizing: border-box;
+}
+
+/* Main Topbar Container - Maximum specificity to avoid conflicts */
+body #taxora-feature-topbar.taxora-topbar,
+#taxora-feature-topbar.taxora-topbar {
+    position: fixed !important;
+    top: 0 !important;
+    left: 0 !important;
+    right: 0 !important;
+    height: 56px !important;
+    background: #ffffff !important;
+    border-bottom: 1px solid #e5e7eb !important;
+    z-index: 999999 !important;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif !important;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05) !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    width: 100% !important;
+    display: block !important;
+    visibility: visible !important;
+    opacity: 1 !important;
+    transform: none !important;
+}
+
+.taxora-topbar-container {
+    display: flex !important;
+    align-items: center !important;
+    justify-content: space-between !important;
+    height: 100% !important;
+    max-width: 1200px !important;
+    margin: 0 auto !important;
+    padding: 0 24px !important;
+    position: relative !important;
+}
+
+/* Left Section - Logo and Home */
+.taxora-topbar-left {
+    display: flex !important;
+    align-items: center !important;
+    gap: 32px !important;
+    flex: 0 0 auto !important;
+}
+
+.taxora-mobile-menu-toggle {
+    display: none !important;
+    background: none !important;
+    border: none !important;
+    color: #4b5563 !important;
+    font-size: 24px !important;
+    cursor: pointer !important;
+    padding: 8px !important;
+    margin-right: -12px !important;
+    align-items: center !important;
+    justify-content: center !important;
+    transition: all 0.2s ease !important;
+}
+
+.taxora-mobile-menu-toggle:hover {
+    color: #1f2937 !important;
+    background: #f3f4f6 !important;
+    border-radius: 6px !important;
+}
+
+.taxora-topbar-logo {
+    display: flex !important;
+    align-items: center !important;
+    gap: 8px !important;
+    text-decoration: none !important;
+    color: #1f2937 !important;
+    font-weight: 600 !important;
+    font-size: 16px !important;
+    transition: opacity 0.2s ease !important;
+}
+
+.taxora-topbar-logo:hover {
+    opacity: 0.7 !important;
+}
+
+.taxora-logo-icon {
+    font-size: 20px !important;
+}
+
+.taxora-logo-text {
+    font-size: 15px !important;
+    letter-spacing: -0.025em !important;
+}
+
+.taxora-topbar-home {
+    display: flex !important;
+    align-items: center !important;
+    gap: 6px !important;
+    padding: 8px 12px !important;
+    text-decoration: none !important;
+    color: #6b7280 !important;
+    border-radius: 6px !important;
+    transition: all 0.2s ease !important;
+    font-size: 14px !important;
+    font-weight: 500 !important;
+    border: none !important;
+    background: transparent !important;
+}
+
+.taxora-topbar-home:hover {
+    background: #f3f4f6 !important;
+    color: #374151 !important;
+}
+
+/* Center Section - Current Feature */
+.taxora-topbar-center {
+    position: absolute !important;
+    left: 50% !important;
+    transform: translateX(-50%) !important;
+    display: flex !important;
+    align-items: center !important;
+    pointer-events: none !important;
+}
+
+.taxora-current-feature {
+    display: flex !important;
+    align-items: center !important;
+    gap: 8px !important;
+    padding: 6px 16px !important;
+    background: #f8fafc !important;
+    border: 1px solid #e2e8f0 !important;
+    border-radius: 8px !important;
+    color: #475569 !important;
+    font-size: 14px !important;
+    font-weight: 500 !important;
+}
+
+.taxora-current-feature .taxora-feature-icon {
+    font-size: 16px !important;
+}
+
+/* Right Section - Language, Features and Actions */
+.taxora-topbar-right {
+    display: flex !important;
+    align-items: center !important;
+    gap: 8px !important;
+    flex: 0 0 auto !important;
+}
+
+/* Language Dropdown */
+.taxora-language-dropdown {
+    position: relative !important;
+}
+
+.taxora-language-toggle {
+    display: flex !important;
+    align-items: center !important;
+    gap: 4px !important;
+    padding: 6px 10px !important;
+    background: #ffffff !important;
+    border: 1px solid #d1d5db !important;
+    border-radius: 6px !important;
+    color: #374151 !important;
+    cursor: pointer !important;
+    font-size: 12px !important;
+    font-weight: 600 !important;
+    transition: all 0.2s ease !important;
+    min-width: 44px !important;
+    justify-content: center !important;
+    text-decoration: none !important;
+    outline: none !important;
+}
+
+.taxora-language-toggle:hover {
+    background: #f9fafb !important;
+    border-color: #9ca3af !important;
+}
+
+.taxora-language-toggle:focus {
+    border-color: #3b82f6 !important;
+    box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.1) !important;
+}
+
+.taxora-current-lang {
+    font-size: 11px !important;
+    letter-spacing: 0.5px !important;
+}
+
+.taxora-language-toggle .taxora-arrow {
+    font-size: 8px !important;
+    transition: transform 0.2s ease !important;
+    color: #9ca3af !important;
+}
+
+.taxora-language-toggle.active .taxora-arrow {
+    transform: rotate(180deg) !important;
+}
+
+/* Language Menu Dropdown */
+.taxora-language-menu {
+    position: absolute !important;
+    top: calc(100% + 8px) !important;
+    right: 0 !important;
+    width: 280px !important;
+    background: #ffffff !important;
+    border: 1px solid #e5e7eb !important;
+    border-radius: 8px !important;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1) !important;
+    opacity: 0 !important;
+    visibility: hidden !important;
+    transform: translateY(-8px) !important;
+    transition: all 0.2s ease !important;
+    overflow: hidden !important;
+    z-index: 999998 !important;
+    margin: 0 !important;
+    padding: 0 !important;
+}
+
+.taxora-language-menu.show {
+    opacity: 1 !important;
+    visibility: visible !important;
+    transform: translateY(0) !important;
+}
+
+.taxora-language-list {
+    padding: 4px !important;
+    margin: 0 !important;
+    border-bottom: 1px solid #f3f4f6 !important;
+}
+
+.taxora-language-header {
+    padding: 12px 16px 8px !important;
+    border-bottom: 1px solid #f3f4f6 !important;
+    margin: 0 !important;
+}
+
+.taxora-language-header h4 {
+    margin: 0 !important;
+    font-size: 14px !important;
+    font-weight: 600 !important;
+    color: #111827 !important;
+}
+
+.taxora-translator-section {
+    padding: 12px 16px !important;
+    background: #f8fafc !important;
+    border-top: 1px solid #f3f4f6 !important;
+}
+
+.taxora-translator-label {
+    display: block !important;
+    font-size: 12px !important;
+    font-weight: 600 !important;
+    color: #374151 !important;
+    margin-bottom: 6px !important;
+    text-transform: uppercase !important;
+    letter-spacing: 0.5px !important;
+}
+
+.taxora-google-translate {
+    margin-bottom: 8px !important;
+}
+
+/* Google Translate Widget Styling */
+.goog-te-combo {
+    font-family: inherit !important;
+    color: #374151 !important;
+    font-size: 14px !important;
+    padding: 8px 12px !important;
+    border: 1px solid #d1d5db !important;
+    border-radius: 6px !important;
+    width: 100% !important;
+    background-color: #ffffff !important;
+}
+
+.goog-te-combo:focus {
+    outline: none !important;
+    border-color: #3b82f6 !important;
+    box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.1) !important;
+}
+
+.taxora-google-translate {
+    margin-bottom: 8px !important;
+}
+
+.taxora-google-translate .goog-te-combo {
+    width: 100% !important;
+    padding: 8px 12px !important;
+    border: 1px solid #d1d5db !important;
+    border-radius: 6px !important;
+    font-size: 14px !important;
+    background: #ffffff !important;
+    color: #374151 !important;
+    font-family: inherit !important;
+}
+
+.taxora-google-translate .goog-te-combo:focus {
+    outline: none !important;
+    border-color: #3b82f6 !important;
+    box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.1) !important;
+}
+
+.taxora-translator-info {
+    text-align: center !important;
+}
+
+.taxora-translator-info small {
+    color: #6b7280 !important;
+    font-size: 11px !important;
+}
+
+.taxora-offline-notice {
+    text-align: center !important;
+    padding: 8px !important;
+    color: #6b7280 !important;
+    font-size: 12px !important;
+    background: #f9fafb !important;
+    border-radius: 4px !important;
+    border: 1px solid #e5e7eb !important;
+}
+
+.taxora-lang-option {
+    display: flex !important;
+    align-items: center !important;
+    gap: 8px !important;
+    width: 100% !important;
+    padding: 8px 12px !important;
+    background: transparent !important;
+    border: none !important;
+    border-radius: 6px !important;
+    cursor: pointer !important;
+    font-size: 13px !important;
+    font-weight: 500 !important;
+    text-align: left !important;
+    transition: all 0.2s ease !important;
+    margin: 0 !important;
+    color: #374151 !important;
+}
+
+.taxora-lang-option:hover {
+    background: #f3f4f6 !important;
+}
+
+.taxora-lang-option.active {
+    background: #eff6ff !important;
+    color: #1d4ed8 !important;
+}
+
+.taxora-flag {
+    font-size: 16px !important;
+    width: 20px !important;
+    text-align: center !important;
+}
+
+.taxora-lang-name {
+    flex: 1 !important;
+    font-size: 13px !important;
+}
+
+.taxora-check {
+    color: #10b981 !important;
+    font-size: 12px !important;
+    font-weight: 600 !important;
+}
+
+.taxora-language-toggle.loading {
+    opacity: 0.6 !important;
+    pointer-events: none !important;
+}
+
+.taxora-language-toggle.loading::after {
+    content: '' !important;
+    position: absolute !important;
+    top: 50% !important;
+    left: 50% !important;
+    width: 12px !important;
+    height: 12px !important;
+    margin: -6px 0 0 -6px !important;
+    border: 2px solid #d1d5db !important;
+    border-top: 2px solid #3b82f6 !important;
+    border-radius: 50% !important;
+    animation: spin 1s linear infinite !important;
+}
+
+@keyframes spin {
+    0% {
+        transform: rotate(0deg);
+    }
+
+    100% {
+        transform: rotate(360deg);
+    }
+}
+
+/* Features Dropdown */
+.taxora-features-dropdown {
+    position: relative !important;
+}
+
+.taxora-features-toggle {
+    display: flex !important;
+    align-items: center !important;
+    gap: 6px !important;
+    padding: 8px 16px !important;
+    background: #ffffff !important;
+    border: 1px solid #d1d5db !important;
+    border-radius: 6px !important;
+    color: #374151 !important;
+    cursor: pointer !important;
+    font-size: 14px !important;
+    font-weight: 500 !important;
+    transition: all 0.2s ease !important;
+    text-decoration: none !important;
+    outline: none !important;
+}
+
+.taxora-features-toggle:hover {
+    background: #f9fafb !important;
+    border-color: #9ca3af !important;
+}
+
+.taxora-features-toggle:focus {
+    border-color: #3b82f6 !important;
+    box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.1) !important;
+}
+
+.taxora-arrow {
+    font-size: 10px !important;
+    transition: transform 0.2s ease !important;
+    color: #9ca3af !important;
+}
+
+.taxora-features-toggle.active .taxora-arrow {
+    transform: rotate(180deg) !important;
+}
+
+/* Features Menu Dropdown */
+.taxora-features-menu {
+    position: absolute !important;
+    top: calc(100% + 8px) !important;
+    right: 0 !important;
+    width: 280px !important;
+    max-height: 400px !important;
+    background: #ffffff !important;
+    border: 1px solid #e5e7eb !important;
+    border-radius: 8px !important;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1) !important;
+    opacity: 0 !important;
+    visibility: hidden !important;
+    transform: translateY(-8px) !important;
+    transition: all 0.2s ease !important;
+    overflow: hidden !important;
+    z-index: 999998 !important;
+}
+
+.taxora-features-menu.show {
+    opacity: 1 !important;
+    visibility: visible !important;
+    transform: translateY(0) !important;
+}
+
+.taxora-features-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 16px 20px;
+    border-bottom: 1px solid #f3f4f6;
+}
+
+.taxora-features-header h3 {
+    margin: 0;
+    font-size: 14px;
+    font-weight: 600;
+    color: #111827;
+}
+
+.taxora-close-menu {
+    background: none;
+    border: none;
+    font-size: 18px;
+    color: #9ca3af;
+    cursor: pointer;
+    padding: 4px;
+    border-radius: 4px;
+    transition: all 0.2s ease;
+}
+
+.taxora-close-menu:hover {
+    background: #f3f4f6;
+    color: #6b7280;
+}
+
+.taxora-features-list {
+    max-height: 300px;
+    overflow-y: auto;
+}
+
+.taxora-feature-item {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 12px 20px;
+    text-decoration: none;
+    color: #374151;
+    transition: background 0.2s ease;
+    border-bottom: 1px solid #f9fafb;
+}
+
+.taxora-feature-item:hover {
+    background: #f8fafc;
+}
+
+.taxora-feature-item:last-child {
+    border-bottom: none;
+}
+
+.taxora-feature-item .taxora-feature-icon {
+    font-size: 18px;
+    flex-shrink: 0;
+    width: 24px;
+    text-align: center;
+}
+
+.taxora-feature-info {
+    flex: 1;
+    min-width: 0;
+}
+
+.taxora-feature-item .taxora-feature-name {
+    display: block;
+    font-weight: 500;
+    font-size: 14px;
+    line-height: 1.3;
+    color: #111827;
+}
+
+.taxora-feature-item .taxora-feature-desc {
+    display: block;
+    font-size: 12px;
+    color: #6b7280;
+    margin-top: 2px;
+    line-height: 1.3;
+}
+
+.taxora-current-indicator {
+    color: #10b981;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.taxora-locked-feature {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+.taxora-locked-feature:hover {
+    background: #fef2f2;
+}
+
+.taxora-lock-icon {
+    color: #ef4444;
+    font-size: 12px;
+}
+
+.taxora-features-cta {
+    padding: 16px 20px;
+    text-align: center;
+    border-top: 1px solid #f3f4f6;
+}
+
+.taxora-login-btn {
+    display: inline-block;
+    padding: 8px 16px;
+    background: #3b82f6;
+    color: #ffffff;
+    text-decoration: none;
+    border-radius: 6px;
+    font-size: 13px;
+    font-weight: 500;
+    transition: background 0.2s ease;
+}
+
+.taxora-login-btn:hover {
+    background: #2563eb;
+}
+
+.taxora-features-footer {
+    padding: 12px 20px;
+    border-top: 1px solid #f3f4f6;
+    background: #f8fafc;
+    text-align: center;
+}
+
+.taxora-upgrade-link {
+    color: #3b82f6;
+    text-decoration: none;
+    font-size: 12px;
+    font-weight: 500;
+    transition: color 0.2s ease;
+}
+
+.taxora-upgrade-link:hover {
+    color: #2563eb;
+    text-decoration: underline;
+}
+
+/* Quick Access */
+.taxora-quick-actions {
+    position: relative;
+}
+
+.taxora-quick-toggle {
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    width: 36px !important;
+    height: 36px !important;
+    background: #ffffff !important;
+    border: 1px solid #d1d5db !important;
+    border-radius: 6px !important;
+    color: #4b5563 !important;
+    cursor: pointer !important;
+    font-size: 14px !important;
+    transition: all 0.2s ease !important;
+    text-align: center !important;
+}
+
+.taxora-quick-toggle .taxora-icon {
+    color: #4b5563 !important;
+    font-size: 16px !important;
+    line-height: 1 !important;
+}
+
+.taxora-quick-toggle:hover {
+    background: #f9fafb !important;
+    border-color: #9ca3af !important;
+    color: #1f2937 !important;
+}
+
+.taxora-quick-toggle:hover .taxora-icon {
+    color: #1f2937 !important;
+}
+
+.taxora-quick-toggle:focus {
+    outline: none;
+    border-color: #3b82f6;
+    box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.1);
+}
+
+.taxora-quick-menu {
+    position: absolute;
+    top: calc(100% + 8px);
+    right: 0;
+    width: 160px;
+    background: #ffffff;
+    border: 1px solid #e5e7eb;
+    border-radius: 8px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(-8px);
+    transition: all 0.2s ease;
+    overflow: hidden;
+}
+
+.taxora-quick-menu.show {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+}
+
+.taxora-quick-item {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 10px 16px;
+    text-decoration: none;
+    color: #374151;
+    font-size: 13px;
+    font-weight: 500;
+    transition: background 0.2s ease;
+    border-bottom: 1px solid #f9fafb;
+}
+
+.taxora-quick-item:hover {
+    background: #f8fafc;
+}
+
+.taxora-quick-item:last-child {
+    border-bottom: none;
+}
+
+.taxora-quick-item .taxora-icon {
+    font-size: 14px;
+    width: 16px;
+    text-align: center;
+}
+
+.taxora-logout {
+    color: #dc2626;
+}
+
+.taxora-logout:hover {
+    background: #fef2f2;
+    color: #b91c1c;
+}
+
+/* Mobile Responsive */
+@media (max-width: 1024px) {
+    .taxora-mobile-menu-toggle {
+        display: flex !important;
+    }
+
+    #inventory-mobile-header {
+        display: none !important;
+    }
+}
+
+@media (max-width: 768px) {
+
+    /* Adjust container padding for tablets */
+    .taxora-topbar-container {
+        padding: 0 16px !important;
+    }
+
+    .taxora-topbar-left {
+        gap: 12px !important;
+    }
+
+    /* Hide text labels on smaller screens */
+    .taxora-logo-text {
+        display: none !important;
+    }
+
+    .taxora-topbar-home .taxora-label {
+        display: none !important;
+    }
+
+    .taxora-topbar-center {
+        display: none !important;
+    }
+
+    /* Hide original feature-specific mobile headers/hamburgers to avoid redundancy */
+    .obn-hamburger,
+    .obn-top-bar {
+        display: none !important;
+    }
+
+    /* Ensure accounting content still has space if top bar is hidden */
+    .obn-content-area {
+        padding-top: 1rem !important;
+    }
+
+    /* Adjust dropdown widths */
+    .taxora-language-menu {
+        width: 240px !important;
+        right: 0 !important;
+    }
+
+    .taxora-features-menu {
+        width: calc(100vw - 32px) !important;
+        max-width: 320px !important;
+        right: 0 !important;
+    }
+
+    .taxora-features-toggle .taxora-label {
+        display: none !important;
+    }
+
+    .taxora-features-toggle {
+        padding: 8px 12px !important;
+        min-width: auto !important;
+    }
+
+    .taxora-lang-name {
+        display: none !important;
+    }
+
+    /* Adjust right section spacing */
+    .taxora-topbar-right {
+        gap: 6px !important;
+    }
+
+    /* Make language switcher more compact */
+    .taxora-ls-selected {
+        padding: 6px 10px !important;
+        min-width: auto !important;
+    }
+
+    .taxora-ls-selected span {
+        font-size: 12px !important;
+    }
+
+    .taxora-ls-dropdown {
+        width: 200px !important;
+    }
+}
+
+@media (max-width: 640px) {
+
+    /* Further adjustments for larger phones */
+    .taxora-topbar-container {
+        padding: 0 12px !important;
+    }
+
+    body #taxora-feature-topbar.taxora-topbar,
+    #taxora-feature-topbar.taxora-topbar {
+        height: 52px !important;
+    }
+
+    .taxora-topbar-left {
+        gap: 8px !important;
+    }
+
+    /* Make all dropdowns full width on mobile */
+    .taxora-language-menu {
+        width: calc(100vw - 24px) !important;
+        right: 12px !important;
+        left: auto !important;
+    }
+
+    .taxora-features-menu {
+        width: calc(100vw - 24px) !important;
+        right: 12px !important;
+        left: auto !important;
+    }
+
+    .taxora-ls-dropdown {
+        width: calc(100vw - 24px) !important;
+        max-width: 280px !important;
+        right: 0 !important;
+    }
+
+    .taxora-quick-menu {
+        width: 160px !important;
+        right: 0 !important;
+    }
+
+    /* Compact buttons */
+    .taxora-language-toggle,
+    .taxora-features-toggle,
+    .taxora-ls-selected {
+        padding: 6px 10px !important;
+        font-size: 12px !important;
+    }
+
+    .taxora-topbar-home {
+        padding: 6px 10px !important;
+    }
+
+    /* Hide home icon on very small screens */
+    .taxora-topbar-home .taxora-icon {
+        font-size: 16px !important;
+    }
+}
+
+@media (max-width: 480px) {
+
+    /* Extra small phones */
+    .taxora-topbar-container {
+        padding: 0 8px !important;
+    }
+
+    body #taxora-feature-topbar.taxora-topbar,
+    #taxora-feature-topbar.taxora-topbar {
+        height: 50px !important;
+    }
+
+    .taxora-topbar-left {
+        gap: 6px !important;
+    }
+
+    .taxora-topbar-right {
+        gap: 4px !important;
+    }
+
+    /* Full width dropdowns */
+    .taxora-language-menu {
+        width: calc(100vw - 16px) !important;
+        left: 8px !important;
+        right: 8px !important;
+    }
+
+    .taxora-features-menu {
+        width: calc(100vw - 16px) !important;
+        left: 8px !important;
+        right: 8px !important;
+    }
+
+    .taxora-ls-dropdown {
+        width: calc(100vw - 16px) !important;
+        max-width: none !important;
+        left: 8px !important;
+        right: 8px !important;
+    }
+
+    .taxora-quick-menu {
+        width: calc(100vw - 80px) !important;
+        max-width: 200px !important;
+        right: 0 !important;
+    }
+
+    /* Make logo icon smaller */
+    .taxora-logo-icon {
+        font-size: 18px !important;
+    }
+
+    /* Ultra compact buttons */
+    .taxora-language-toggle,
+    .taxora-features-toggle,
+    .taxora-ls-selected,
+    .taxora-quick-toggle {
+        padding: 6px 8px !important;
+        font-size: 11px !important;
+    }
+
+    .taxora-topbar-home {
+        padding: 6px 8px !important;
+    }
+
+    /* Reduce font sizes in dropdowns */
+    .taxora-feature-item .taxora-feature-name {
+        font-size: 13px !important;
+    }
+
+    .taxora-feature-item .taxora-feature-desc {
+        font-size: 11px !important;
+    }
+
+    .taxora-ls-item {
+        font-size: 12px !important;
+        padding: 8px 10px !important;
+    }
+
+    .taxora-quick-item {
+        font-size: 12px !important;
+        padding: 8px 12px !important;
+    }
+
+    /* Adjust feature list max height */
+    .taxora-features-list {
+        max-height: 250px !important;
+    }
+
+    .taxora-ls-dropdown {
+        max-height: 280px !important;
+    }
+}
+
+/* Scroll behavior */
+.taxora-topbar.scrolled-down {
+    transform: translateY(-100%);
+}
+
+.taxora-topbar.scrolled {
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.taxora-topbar {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Current feature highlight */
+.taxora-feature-item.current {
+    background: #f0f9ff;
+    border-left: 3px solid #3b82f6;
+    padding-left: 17px;
+}
+
+.taxora-feature-item.current .taxora-feature-name {
+    color: #1e40af;
+    font-weight: 600;
+}
+
+/* Scrollbar styling */
+.taxora-features-list::-webkit-scrollbar {
+    width: 4px;
+}
+
+.taxora-features-list::-webkit-scrollbar-track {
+    background: #f9fafb;
+}
+
+.taxora-features-list::-webkit-scrollbar-thumb {
+    background: #d1d5db;
+    border-radius: 2px;
+}
+
+.taxora-features-list::-webkit-scrollbar-thumb:hover {
+    background: #9ca3af;
+}
+
+/* Loading state */
+.taxora-topbar.loading {
+    opacity: 0.8;
+}
+
+.taxora-topbar.loading::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 2px;
+    background: #3b82f6;
+    animation: loading 1.5s ease-in-out infinite;
+}
+
+@keyframes loading {
+    0% {
+        transform: translateX(-100%);
+    }
+
+    100% {
+        transform: translateX(100%);
+    }
+}
+
+/* Focus states for accessibility */
+.taxora-feature-item:focus,
+.taxora-quick-item:focus {
+    outline: none;
+    background: #f0f9ff;
+    box-shadow: inset 0 0 0 2px #3b82f6;
+}
+
+/* High contrast mode support */
+@media (prefers-contrast: high) {
+    body #taxora-feature-topbar.taxora-topbar {
+        border-bottom: 2px solid #000000;
+    }
+
+    .taxora-features-toggle,
+    .taxora-quick-toggle,
+    .taxora-language-toggle {
+        border-width: 2px;
+    }
+
+    .taxora-features-menu,
+    .taxora-quick-menu,
+    .taxora-language-menu {
+        border-width: 2px;
+    }
+}
+
+/* Body padding adjustment to prevent content overlap */
+body.has-taxora-topbar,
+body #taxora-feature-topbar.taxora-topbar~*,
+body.taxora-topbar-active,
+html body.has-taxora-topbar {
+    padding-top: 56px !important;
+    margin-top: 0 !important;
+}
+
+/* Force body padding for all scenarios */
+body:has(#taxora-feature-topbar) {
+    padding-top: 56px !important;
+}
+
+/* Fallback for browsers without :has support */
+@media screen {
+    body.has-taxora-topbar {
+        padding-top: 56px !important;
+    }
+}
+
+/* Ensure topbar is always visible */
+body #taxora-feature-topbar.taxora-topbar,
+#taxora-feature-topbar.taxora-topbar {
+    display: block !important;
+    visibility: visible !important;
+    opacity: 1 !important;
+}
+
+/* Override any hidden styles */
+#taxora-feature-topbar.taxora-topbar[style*="display: none"],
+#taxora-feature-topbar.taxora-topbar[style*="visibility: hidden"] {
+    display: block !important;
+    visibility: visible !important;
+}
+
+/* Custom Page Translator Dropdown */
+.taxora-page-translator {
+    font-family: inherit !important;
+    font-size: 14px !important;
+    padding: 8px 12px !important;
+    border: 1px solid #d1d5db !important;
+    border-radius: 6px !important;
+    width: 100% !important;
+    background-color: #ffffff !important;
+    color: #374151 !important;
+    margin: 0 !important;
+    appearance: none !important;
+    background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='0 0 20 20'%3e%3cpath stroke='%236b7280' stroke-linecap='round' stroke-linejoin='round' stroke-width='1.5' d='m6 8 4 4 4-4'/%3e%3c/svg%3e") !important;
+    background-position: right 0.5rem center !important;
+    background-repeat: no-repeat !important;
+    background-size: 1.5em 1.5em !important;
+    padding-right: 2.5rem !important;
+}
+
+.taxora-page-translator:focus {
+    outline: none !important;
+    border-color: #3b82f6 !important;
+    box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.1) !important;
+}
+
+.taxora-translator-info {
+    margin-top: 8px !important;
+}
+
+.taxora-translator-info small {
+    font-size: 12px !important;
+    color: #6b7280 !important;
+    font-style: italic !important;
+}
+
+.taxora-translator-info small.loading {
+    color: #3b82f6 !important;
+}
+
+.taxora-translator-info small.success {
+    color: #059669 !important;
+}
+
+.taxora-translator-info small.error {
+    color: #dc2626 !important;
+}
+
+/* Hide any remaining Google Translate elements */
+.goog-te-banner-frame,
+.goog-te-menu-frame,
+.goog-logo-link,
+.goog-te-gadget-icon,
+.goog-te-gadget span:not(.goog-te-menu-value),
+.goog-te-gadget-simple .goog-te-menu-value span:first-child,
+iframe.goog-te-banner-frame,
+iframe.goog-te-menu-frame,
+.goog-te-combo>option[value=""] {
+    display: none !important;
+    visibility: hidden !important;
+    opacity: 0 !important;
+}
+
+/* Loading state for translator */
+.taxora-language-toggle.loading .taxora-translator-info small {
+    color: #6b7280 !important;
+    font-style: italic !important;
+}
+
+/* Responsive adjustments for translator */
+@media (max-width: 768px) {
+    .taxora-language-menu {
+        width: 240px !important;
+    }
+
+    .taxora-translator-section {
+        padding: 10px 12px !important;
+    }
+
+    .goog-te-combo {
+        font-size: 13px !important;
+        padding: 7px 10px !important;
+    }
+}
+
+@media (max-width: 640px) {
+    .taxora-language-menu {
+        width: calc(100vw - 24px) !important;
+        right: 12px !important;
+    }
+}
+
+@media (max-width: 480px) {
+    .taxora-language-menu {
+        width: calc(100vw - 16px) !important;
+        left: 8px !important;
+        right: 8px !important;
+    }
+
+    .taxora-translator-section {
+        padding: 8px 10px !important;
+    }
+
+    .taxora-language-header {
+        padding: 10px 12px 6px !important;
+    }
+
+    .taxora-language-header h4 {
+        font-size: 13px !important;
+    }
+
+    .goog-te-combo {
+        font-size: 12px !important;
+        padding: 6px 8px !important;
+    }
+
+    .taxora-translator-label {
+        font-size: 11px !important;
+    }
+
+    .taxora-translator-info small {
+        font-size: 10px !important;
+    }
+}
+
+/* Integrated Language Switcher (OraBooks LS) */
+.taxora-language-switcher-wrapper {
+    position: relative !important;
+    display: inline-block !important;
+    vertical-align: middle !important;
+    margin-right: 8px !important;
+}
+
+.taxora-ls-selected {
+    display: flex !important;
+    align-items: center !important;
+    gap: 8px !important;
+    padding: 6px 12px !important;
+    background: #ffffff !important;
+    border: 1px solid #d1d5db !important;
+    border-radius: 6px !important;
+    color: #374151 !important;
+    cursor: pointer !important;
+    font-size: 13px !important;
+    font-weight: 500 !important;
+    transition: all 0.2s ease !important;
+    min-width: 80px !important;
+}
+
+.taxora-ls-selected:hover {
+    background: #f9fafb !important;
+    border-color: #9ca3af !important;
+}
+
+.taxora-ls-selected.active {
+    border-color: #3b82f6 !important;
+    box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.1) !important;
+}
+
+.taxora-ls-selected img {
+    width: 20px !important;
+    height: auto !important;
+    border-radius: 2px !important;
+}
+
+.taxora-ls-selected .taxora-arrow {
+    font-size: 9px !important;
+    color: #9ca3af !important;
+    transition: transform 0.2s ease !important;
+}
+
+.taxora-ls-selected.active .taxora-arrow {
+    transform: rotate(180deg) !important;
+}
+
+.taxora-ls-dropdown {
+    position: absolute !important;
+    top: calc(100% + 8px) !important;
+    right: 0 !important;
+    width: 180px !important;
+    background: #ffffff !important;
+    border: 1px solid #e5e7eb !important;
+    border-radius: 8px !important;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1) !important;
+    opacity: 0 !important;
+    visibility: hidden !important;
+    transform: translateY(-8px) !important;
+    transition: all 0.2s ease !important;
+    padding: 6px !important;
+    z-index: 999998 !important;
+    display: flex !important;
+    flex-direction: column !important;
+    gap: 2px !important;
+    max-height: 320px !important;
+    overflow-y: auto !important;
+    scrollbar-width: thin !important;
+    scrollbar-color: #d1d5db transparent !important;
+}
+
+.taxora-ls-dropdown::-webkit-scrollbar {
+    width: 6px !important;
+}
+
+.taxora-ls-dropdown::-webkit-scrollbar-track {
+    background: transparent !important;
+}
+
+.taxora-ls-dropdown::-webkit-scrollbar-thumb {
+    background-color: #d1d5db !important;
+    border-radius: 10px !important;
+}
+
+.taxora-ls-dropdown.show {
+    opacity: 1 !important;
+    visibility: visible !important;
+    transform: translateY(0) !important;
+}
+
+.taxora-ls-item {
+    display: flex !important;
+    align-items: center !important;
+    gap: 10px !important;
+    padding: 8px 12px !important;
+    text-decoration: none !important;
+    color: #374151 !important;
+    border-radius: 6px !important;
+    font-size: 13px !important;
+    transition: all 0.2s ease !important;
+}
+
+.taxora-ls-item:hover {
+    background: #f3f4f6 !important;
+    color: #111827 !important;
+}
+
+.taxora-ls-item.active {
+    background: #eff6ff !important;
+    color: #1d4ed8 !important;
+    font-weight: 600 !important;
+}
+
+.taxora-ls-item img {
+    width: 20px !important;
+    height: auto !important;
+    border-radius: 2px !important;
+}
